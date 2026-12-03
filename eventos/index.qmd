@@ -1,62 +1,84 @@
 ---
-title: EVENTOS de Capacitação E DISSEMINACAO CIENTÍFICA
+title: Eventos
+page-layout: full
 format: html
 ---
 
 <style>
-body {
-  text-align: justify;
-}
-
-table {
-  width: 100%;
-  border-collapse: collapse;
-}
-
-/* Borda padrão */
-th, td {
-  border: 1px solid #ddd;
-  padding: 8px;
-  vertical-align: top;
-  word-wrap: break-word;
-}
-
-th {
-  background-color: #f2f2f2;
-}
-
-/* Colunas Dia e Período: borda fina e centralização */
-th:nth-child(1),
-th:nth-child(2),
-td:nth-child(1),
-td:nth-child(2) {
-  border-width: 0.5px;
-  border-color: #ccc;
-  width: 8%;
-  text-align: center;
-}
-
-/* Coluna Atividade: largura maior */
-th:nth-child(3),
-td:nth-child(3) {
-  width: 70%;
-}
-
-/* Coluna Facilitador: restante */
-th:nth-child(4),
-td:nth-child(4) {
-  width: 21%;
-}
+/* Tabelas de programação dos workshops de 2024 */
+.ws table { width: 100%; border-collapse: collapse; }
+.ws th, .ws td { border: 1px solid #ddd; padding: 8px; vertical-align: top; word-wrap: break-word; }
+.ws th { background-color: #f2f2f2; }
+.ws th:nth-child(1), .ws th:nth-child(2), .ws td:nth-child(1), .ws td:nth-child(2) { border-width: 0.5px; border-color: #ccc; width: 8%; text-align: center; }
+.ws th:nth-child(3), .ws td:nth-child(3) { width: 70%; }
+.ws th:nth-child(4), .ws td:nth-child(4) { width: 21%; }
+/* Calendário de eventos */
+.cal th:nth-child(1), .cal td:nth-child(1) { width: 17%; white-space: nowrap; }
+.cal th:nth-child(3), .cal td:nth-child(3) { width: 14%; }
+.cal th:nth-child(4), .cal td:nth-child(4) { width: 22%; }
 </style>
 
-## ANO 2025
+<img src="eventos-banner.png" alt="Eventos da Rede REVIGEN" style="width: 100%; max-width: 900px; display: block; margin: auto; border-radius: 8px;" />
 
-**Webinário - Dia Mudial de Combate à Tuberculose** 31 de março de 2025: Link para a gravação do evento (em andamento).
+<div style="text-align: justify">
 
-**Treinamento continuado computacional em Bionformática** - 24 encontros online - em andamento.
+Calendário dos eventos organizados pela rede ou com participação de seus membros. Fotos e detalhes estão em [Novidades](../novidades/index.qmd). Para os cursos e treinamentos, veja também [Capacitação](../capacitacao/index.qmd).
 
+</div>
 
-## ANO 2024
+## 2026
+
+::: {.cal}
+| Data | Evento | Tipo | Local |
+|:-----|:-------|:-----|:------|
+| 27/02 | 2º Webinar Internacional REVIGET: o sequenciamento do genoma completo no cuidado de pacientes com TB resistente | Webinar | On-line |
+| 21, 22, 28 e 29/05 | Curso *Sistema REDCap – Introdução e Conceitos para Gestores* | Curso | IEC, presencial e EAD |
+| 01 a 12/06 | 1ª Capacitação em Sequenciamento de Genoma Completo (WGS) da REVIGEN | Capacitação | IEC, Ananindeua (PA) |
+| 13 e 14/08 | Workshop REDCap – 2ª edição | Workshop | On-line |
+| 16 a 19/08 | MEDTROP 2026 – Congresso da Sociedade Brasileira de Medicina Tropical | Congresso | Brasília (DF) |
+| 29/09 a 01/10 | XXXI Seminário do PIBIC IEC/CENP | Seminário | IEC, Ananindeua (PA) |
+| 03 e 04/11 | Curso *Revisão Sistemática da Literatura: da pergunta ao PRISMA* | Curso | CCBS/UEPA, Belém (PA), e on-line |
+| 09 e 10/11 | Workshop *NTM Genomics and NTM-Profiler* | Workshop | CESUPA, Belém (PA) |
+| 11 e 12/11 | Congresso Científico de 90 anos do Instituto Evandro Chagas | Congresso | Belém (PA) |
+| 17 a 20/11 | The Union – *World Conference on Lung Health 2026* | Congresso | Rio de Janeiro (RJ) |
+:::
+
+## 2025
+
+::: {.cal}
+| Data | Evento | Tipo | Local |
+|:-----|:-------|:-----|:------|
+| 11/02 | Início da capacitação continuada em bioinformática da REVIGET (24 encontros) | Capacitação | On-line |
+| 31/03 | Webinar Dia Mundial de Combate à Tuberculose | Webinar | On-line |
+| 13/08 | Congresso Brasileiro de Genética (CBG 2025) | Congresso | — |
+| 05/09 | Bon Odori: divulgação científica sobre TB e genômica | Divulgação científica | Salvador (BA) |
+| 29/09 | Ação social REVIGET com população em situação de rua | Ação social | Fortaleza (CE) |
+| 09/10 | Workshop GEN-TB PróCura: resistência antimicrobiana e diagnóstico genômico da TB | Workshop | São Paulo (SP) |
+| 20/10 | Webinar REVIGET: TB multidrogarresistente e sequenciamento genômico | Webinar | On-line |
+| 02/11 | MEDTROP 2025 | Congresso | — |
+| 10/11 | COP30 | Conferência | Belém (PA) |
+| 17/12 | Workshop Clínico REVIGET: *Da Genômica à Clínica* | Workshop | — |
+| 18/12 | **Marco Zero da REVIGEN** | Lançamento | IEC, Ananindeua (PA) |
+:::
+
+## 2024
+
+::: {.cal}
+| Data | Evento | Tipo | Local |
+|:-----|:-------|:-----|:------|
+| 13/06 | **Marco Zero da REVIGET** | Lançamento | Brasília (DF) |
+| 23 a 26/06 | 44º Congresso Anual da Sociedade Europeia de Micobacteriologia (ESM) | Congresso | Bruges, Bélgica |
+| 09/07 | Treinamento em laboratório NB3 | Capacitação | Stellenbosch University, África do Sul |
+| 22 a 25/09 | 59º MEDTROP | Congresso | São Paulo (SP) |
+| 11 a 14/11 | Workshop e treinamento REVIGET – Amazonas | Workshop e capacitação | Manaus (AM) |
+| 18 a 22/11 | Workshop e treinamento REVIGET – Ceará | Workshop e capacitação | Fortaleza (CE) |
+| 25 a 29/11 | Workshop e treinamento REVIGET – Pará | Workshop e capacitação | LACEN-PA, Belém (PA) |
+| 02 a 06/12 | Workshop e treinamento REVIGET – Bahia | Workshop e capacitação | Fiocruz Bahia, Salvador (BA) |
+:::
+
+### Programação dos workshops e treinamentos REVIGET nos estados (novembro e dezembro de 2024)
+
+::: {.ws}
 
 ### ESTADO DO AMAZONAS
 
@@ -150,3 +172,5 @@ td:nth-child(4) {
 | 4   | Manhã   | Bioinformática: Introdução a computadores.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 | Hendor                    |
 |     | Tarde   | Bioinformática: Pipelines e sessão interativa.                                                                                                                                                                                                                                                                                                                                                                                                                                                                             | Hendor                    |
 | 5   | Manhã   | Bioinformática: Pipeline MAGMA.  
+
+:::

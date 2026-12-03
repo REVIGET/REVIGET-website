@@ -447,3 +447,14 @@ div.gradient-text {
 .funder-row p { display: contents; }
 .funder-row img { height: 70px; width: auto; max-width: 320px; object-fit: contain; }
 .funder-row .partner-logo-text { height: 70px; margin: 0; font-size: 2rem; }
+
+/* -- publicações: figura do artigo -- */
+.pub-figure, img.pub-figure {
+  display: block;
+  max-width: 100%;
+  max-height: 560px;
+  margin: 1rem auto 0.3rem auto;
+  border: 1px solid #e3e3e3;
+  border-radius: 6px;
+}
+.quarto-figure figcaption, figcaption { font-size: 0.85rem; color: #5c6b68; text-align: center; }
