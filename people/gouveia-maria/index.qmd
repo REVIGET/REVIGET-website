@@ -8,6 +8,7 @@ email: isabelmontoril13@gmail.com
 education:
   - Graduação | Ciências Biológicas, Universidade do Estado do Pará (UEPA) <br> Mestrado | Epidemiologia e Vigilância em Saúde, Instituto Evandro Chagas (IEC)
 subtitle: "Mestra em Epidemiologia e Vigilância em Saúde | Instituto Evandro Chagas"
+pct: "Colíder do PCT1"
 description: "Bolsista FIOTEC"
 image: avatar.jpg
 listing:

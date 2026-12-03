@@ -6,6 +6,7 @@ people_group: "stellenbosch"
 group: "coordenacao"
 email: "emilyncosta@sun.ac.za"
 subtitle: "Vice-coordenadora da REVIGEN | Pesquisadora sênior e líder do Programa de Resistência Antimicrobiana (AMR) do CERI, Stellenbosch University"
+pct: "Líder do PCT9"
 affiliation: Stellenbosch University
 education:
   - Doutorado em Microbiologia | Universidade Federal do Rio de Janeiro, com período sanduíche na Université Paris-Sud <br> Mestrado | Universidade do Estado do Pará <br> Graduação em Ciências Biológicas | Universidade Federal do Pará

@@ -188,3 +188,18 @@ Original em alta resolução: Drive `REVIGEN 46-2024 / 10_modelos_templates_marc
 - [ ] `quarto publish gh-pages` sem erros
 - [ ] Commit e `git push` do código-fonte no `main`
 - [ ] ✅ verde em GitHub → Actions e site conferido em www.reviget.org
+
+## Regras de ordem dos nomes
+
+- Cite nomes sempre em ordem alfabética (A–Z) pelo primeiro nome, em listas, tabelas e textos.
+- Exceção: na coordenação, a Dra. Karla Valéria Batista Lima (Coordenadora Geral) vem sempre antes da Dra. Emilyn Costa Conceição (Vice-coordenadora).
+- Nos cards de Pessoas, a ordem é automática (`sort: title`). Não é preciso mexer.
+
+## Liderança dos PCTs
+
+- A tabela de lideranças fica em `about.qmd` e em `people/index.qmd` (seção "Liderança dos Pacotes de Trabalho"). Atualize as duas.
+- No perfil de cada pessoa, o campo `pct:` mostra o selo amarelo no card. Exemplo: `pct: "Líder do PCT4"`. Para tirar o selo, apague a linha.
+
+## Publicações
+
+- Os artigos são numerados em ordem cronológica: o mais novo recebe o maior número e fica no topo. O próximo será o Artigo 4.

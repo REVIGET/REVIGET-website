@@ -458,3 +458,18 @@ div.gradient-text {
   border-radius: 6px;
 }
 .quarto-figure figcaption, figcaption { font-size: 0.85rem; color: #5c6b68; text-align: center; }
+
+/* Destaque de liderança em PCT nos cards de Pessoas */
+.listing-box-pct {
+  display: inline-block;
+  margin: 0.35rem 0 0.5rem;
+  padding: 0.15rem 0.55rem;
+  border-radius: 999px;
+  background: #E8C634;
+  color: #00403A;
+  font-size: 0.72rem;
+  font-weight: 700;
+  line-height: 1.4;
+}
+
+.pct-table td:first-child { font-weight: 700; color: #005F57; text-align: center; }

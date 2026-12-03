@@ -9,6 +9,7 @@ education:
   - Doutorado em Biologia Parasitária na Amazônia (Universidade do Estado do Pará/Instituto Evandro Chagas) <br> Mestrado em Doenças Tropicais (Universidade Federal do Pará) <br> Especialização em Educação em Saúde (Faculdade de Medicina da Universidade de São Paulo) <br> Bacharelado em Farmácia (Centro Universitário do Estado do Pará)
 description: "Analista de estatística no projeto REVIGET"
 subtitle: "Docente do curso de medicina do Centro Universitário do Estado do Pará"
+pct: "Colíder do PCT3"
 image: avatar.jpg
 listing:
   id: pubs

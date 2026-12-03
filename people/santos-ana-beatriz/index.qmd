@@ -5,6 +5,7 @@ first: Ana Beatriz
 people_group: "revigen"
 group: "equipe"
 subtitle: "Mestranda | Análise de dados epidemiológicos da tuberculose"
+pct: "Líder do PCT10"
 description: ""
 image: avatar.jpg
 listing:

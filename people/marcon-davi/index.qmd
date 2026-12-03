@@ -8,6 +8,7 @@ email: davijosuemarcon@gmail.com
 education:
   - Graduação | Biotecnologia, Universidade Federal do Pará <br> Mestrado e Doutorado (em andamento) | Biologia Parasitária na Amazônia, Universidade do Estado do Pará
 subtitle: "Doutorando em Biologia Parasitária na Amazônia | Universidade do Estado do Pará"
+pct: "Líder dos PCTs 5, 6 e 7"
 description: "Bioinformata do Projeto REVIGET e instrutor dos treinamentos"
 image: avatar.jpg
 listing:

@@ -16,28 +16,28 @@ listing:
       group: "consorcio"
     template: ../_ejs/people-box.ejs
     type: grid
-    sort: last
+    sort: title
   - id: equipe
     contents: "*/index.qmd"
     include:
       group: "equipe"
     template: ../_ejs/people-box.ejs
     type: grid
-    sort: last
+    sort: title
   - id: pesquisadores
     contents: "*/index.qmd"
     include:
       group: "pesquisadores"
     template: ../_ejs/people-box.ejs
     type: grid
-    sort: last
+    sort: title
   - id: reviget
     contents: "*/index.qmd"
     include:
       group: "reviget"
     template: ../_ejs/people-box.ejs
     type: grid
-    sort: last
+    sort: title
 ---
 
 A REVIGEN reúne pesquisadores, profissionais de saúde, gestores e estudantes de instituições do Norte, do Nordeste e de outras regiões do Brasil, em parceria com a Stellenbosch University (África do Sul) e a London School of Hygiene & Tropical Medicine (Reino Unido). Clique em um perfil para ver a formação e as publicações.
@@ -45,6 +45,27 @@ A REVIGEN reúne pesquisadores, profissionais de saúde, gestores e estudantes d
 ## Coordenação Geral
 
 ::: {#coordenacao}
+:::
+
+## Liderança dos Pacotes de Trabalho (PCTs)
+
+Cada pacote de trabalho tem uma liderança e uma colíder ou um colíder, que conduzem as reuniões mensais dos grupos e as entregas do PCT.
+
+::: {.pct-table}
+
+| PCT | Tema | Liderança | Colíder |
+|:---:|:-----|:-----|:-----|
+| 1 | Gerenciamento do projeto e bancos de dados | Layana Rufino Ribeiro | Maria Isabel Montoril Gouveia |
+| 2 | Requisitos éticos e epidemiológicos | Luciana Damascena da Silva | Danielle Murici Brasiliense |
+| 3 | Ecossistema clínico | Karla Valéria Batista Lima e Maria Cleonice Aguiar Justino | Ismari Perini Furlaneto |
+| 4 | Ecossistema laboratorial | Danna Karen Corrêa dos Santos | Alex Brito Souza |
+| 5 | Bioinformática e ferramentas digitais | Davi Josué Marcon | Sandro Patroca da Silva |
+| 6 | Análise de dados | Davi Josué Marcon | Adriano Felipe Barbosa Castro |
+| 7 | Integração do sequenciamento genômico à RNDS e plataformas | Davi Josué Marcon | A definir |
+| 8 | Produção de recursos didáticos | Adriano Felipe Barbosa Castro | Layana Rufino Ribeiro |
+| 9 | Capacitação, disseminação e comunicação científica | Emilyn Costa Conceição | Bianca Tamires Silva dos Santos |
+| 10 | Engajamento político-social | Ana Beatriz Henrique dos Santos e Bianca Tamires Silva dos Santos | José Anderson Monteiro Pantoja |
+
 :::
 
 ## Consórcio internacional
@@ -74,50 +95,50 @@ Lista dos 99 participantes que se cadastraram nos formulários da REVIGEN em 202
 
 | Nome | Função · Instituição |
 |:--|:--|
-| Karla Valéria Batista Lima | Coordenadora Geral da REVIGEN · IEC |
-| Adriano Felipe Barbosa Castro | Biólogo |
-| Alex Brito Souza | Técnico em Pesquisa e Investigação Biomédica · IEC |
+| Adriano Felipe Barbosa Castro | Biólogo · **Líder do PCT8 · Colíder do PCT6** |
+| Alex Brito Souza | Técnico em Pesquisa e Investigação Biomédica · IEC · **Colíder do PCT4** |
 | Aline Holanda Sousa Jucá | Técnica em Pesquisa e Investigação Biomédica · IEC |
-| Ana Beatriz Henrique dos Santos | Mestranda |
+| Ana Beatriz Henrique dos Santos | Mestranda · **Líder do PCT10** |
 | Ana Cecília Ribeiro Cruz | Pesquisadora · IEC |
 | Arnaldo Jorge Martins Filho | Pesquisador em Saúde Pública · IEC |
-| Bianca Tamires Silva dos Santos | Bióloga, professora e pesquisadora |
+| Bianca Tamires Silva dos Santos | Bióloga, professora e pesquisadora · **Líder do PCT10 · Colíder do PCT9** |
 | Blenda Gonçalves Cabral | Bolsista CNPq · IEC |
 | Carlos Augusto Abreu Alberio | Professor e médico · UFPA |
 | Cintya de Oliveira Souza | Pesquisadora em Saúde Pública · IEC |
-| Cledson Fonseca Sampaio | Vice-presidente · Grupo de Apoio Solidariedade (GAS) |
 | Cláudia Regina Navas Pereira Loureiro | Enfermeira · Referência Secundária de Tuberculose |
+| Cledson Fonseca Sampaio | Vice-presidente · Grupo de Apoio Solidariedade (GAS) |
 | Daniel dos Santos Caldas | Mestrando |
 | Daniela Cristina Soares Vieira da Silva | Tecnologista em Vigilância de Doenças Transmissíveis · IEC |
 | Daniele Melo Sardinha | Enfermeira, coordenação · SESPA |
-| Danielle Murici Brasiliense | Pesquisadora · IEC |
-| Danna Karen Corrêa dos Santos | Mestranda · PPGBPA/UEPA/IEC |
-| Davi Josué Marcon | Doutorando · PPGBPA/UEPA |
-| Diana da Costa Lobato | Enfermeira · SESPA |
+| Danielle Murici Brasiliense | Pesquisadora · IEC · **Colíder do PCT2** |
+| Danna Karen Corrêa dos Santos | Mestranda · PPGBPA/UEPA/IEC · **Líder do PCT4** |
+| Davi Josué Marcon | Doutorando · PPGBPA/UEPA · **Líder dos PCTs 5, 6 e 7** |
 | Débora Oliveira Onuma | Médica infectologista |
+| Diana da Costa Lobato | Enfermeira · SESPA |
 | Evelyn Gomes Figueiredo | Graduanda em Ciências Biológicas · UEPA |
 | Gabriel Silas Marinho Sousa | Doutorando |
 | Gabriela Santos da Cruz | Mestranda · UFPA |
 | Gleissy Adriane Lima Borges | Farmacêutica Bioquímica |
 | Igor Brasil Costa | Pesquisador Titular · IEC |
-| Ismari Perini Furlaneto | Docente · CESUPA |
+| Ismari Perini Furlaneto | Docente · CESUPA · **Colíder do PCT3** |
 | Jeanne Gonçalves Cabral | Técnica em Pesquisa e Investigação Biomédica · IEC |
-| José Anderson Monteiro Pantoja | Mestrando · PPGBPA/UEPA |
-| José Eudes de Carvalho Neri | Médico infectologista · Ebserh |
 | João Vitor Tavares Pamplona | Bolsista CNPq (DTI) |
+| José Anderson Monteiro Pantoja | Mestrando · PPGBPA/UEPA · **Colíder do PCT10** |
+| José Eudes de Carvalho Neri | Médico infectologista · Ebserh |
 | Juliana Conceição Dias Garcez | Docente de graduação e pós-graduação |
 | Juliana Silva Cassoli | Professora Adjunta · UFPA |
-| Layana Rufino Ribeiro | Bolsista REVIGEN · IEC |
+| Karla Valéria Batista Lima | Coordenadora Geral da REVIGEN · IEC · **Líder do PCT3** |
+| Layana Rufino Ribeiro | Bolsista REVIGEN · IEC · **Líder do PCT1 · Colíder do PCT8** |
 | Leni Célia Reis Monteiro | Técnica em Pesquisa e Investigação Biomédica · IEC |
 | Liliane Souza da Silva | Enfermeira · Hospital Universitário João de Barros Barreto |
+| Lívia Maria Guimarães Dutra Guerra | Técnica em Pesquisa e Investigação Biomédica · IEC |
 | Livia Medeiros Neves Casseb | Pesquisadora em Saúde Pública · IEC |
 | Lizandra Caroline dos Santos Souto | Bolsista · LACEN-PA |
-| Luciana Damascena da Silva | Tecnologista |
-| Lívia Maria Guimarães Dutra Guerra | Técnica em Pesquisa e Investigação Biomédica · IEC |
+| Luciana Damascena da Silva | Tecnologista · **Líder do PCT2** |
 | Marcia Cristina Corrêa Vasconcelos | Médica · Hospital Universitário João de Barros Barreto |
-| Maria Cleonice Aguiar Justino | Coordenadora do Núcleo de Pesquisa Clínica (SAVIR) · IEC |
+| Maria Cleonice Aguiar Justino | Coordenadora do Núcleo de Pesquisa Clínica (SAVIR) · IEC · **Líder do PCT3** |
 | Maria Eduarda Souza do Amaral | Graduanda em Ciências Biológicas · UEPA |
-| Maria Isabel Montoril Gouveia | Fiotec · IEC |
+| Maria Isabel Montoril Gouveia | Fiotec · IEC · **Colíder do PCT1** |
 | Marliane Batista Campos | Pesquisadora em Saúde Pública · IEC |
 | Nelson Veiga Gonçalves | Professor · UEPA |
 | Patricia Danielle Lima de Lima | Coordenação do PPGBPA · UEPA |
@@ -125,7 +146,7 @@ Lista dos 99 participantes que se cadastraram nos formulários da REVIGEN em 202
 | Rafael Ribeiro Barata | Biólogo molecular · IEC |
 | Rafaella Bonfim Barros | Farmacêutica Bioquímica |
 | Rodrigo Santos de Oliveira | Pesquisador auxiliar · Fiotec |
-| Sandro Patroca da Silva | Bolsista de Produção Científica · Fiotec/IEC |
+| Sandro Patroca da Silva | Bolsista de Produção Científica · Fiotec/IEC · **Colíder do PCT5** |
 | Sintia Silva de Almeida | Bolsista de pós-doutorado · IEC |
 | Sônia Elenita Lopes Valente | Médica pneumologista |
 | Tinara Leila de Souza Aarão | Docente · UFPA |
@@ -199,7 +220,7 @@ Lista dos 99 participantes que se cadastraram nos formulários da REVIGEN em 202
 
 | Nome | Função · Instituição |
 |:--|:--|
-| Emilyn Costa Conceição | Vice-coordenadora da REVIGEN · CERI, Stellenbosch University |
+| Emilyn Costa Conceição | Vice-coordenadora da REVIGEN · CERI, Stellenbosch University · **Líder do PCT9** |
 | Jody Phelan | LSHTM, Reino Unido |
 | Rob Warren | TBG, Stellenbosch University |
 | Tulio de Oliveira | CERI, Stellenbosch University |

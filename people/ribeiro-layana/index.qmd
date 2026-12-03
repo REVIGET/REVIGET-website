@@ -8,6 +8,7 @@ email: layanarufinoribeiro@gmail.com
 education:
   - Graduação | Ciências Biológicas, Universidade do Estado do Pará <br> Mestrado | Programa de Pós-graduação em Epidemiologia e Vigilância em Saúde, Instituto Evandro Chagas
 subtitle: "Mestra em Epidemiologia e Vigilância em Saúde e bolsista REVIGET"
+pct: "Líder do PCT1 · Colíder do PCT8"
 description: "Bolsista REVIGET"
 image: avatar.jpg
 listing:

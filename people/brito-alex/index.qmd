@@ -8,6 +8,7 @@ email: alexbritosouza@yahoo.com.br
 education:
   - Doutorado em andamento | PPG-BPA-IEC <br> Mestrado | PPG-BPA-IEC <br> Graduação | Universidade Federal do Pará, 1998 <br> Especialização | Análises Clínicas com Ênfase no Diagnóstico Laboratorial de Doenças Tropicais, UFPA, 2005 <br> Especialização | Gestão de Assistência Farmacêutica, UFSC, 2012
 subtitle: "Técnico em sequenciamento e Doutorando"
+pct: "Colíder do PCT4"
 description: "Doutorando e técnico responsável pelo sequenciamento Sanger e pela identificação de MNT na Seção de Bacteriologia do IEC"
 image: avatar.jpg
 listing:

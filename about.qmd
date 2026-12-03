@@ -54,25 +54,29 @@ Consolidar uma rede genômica no Norte e Nordeste para fortalecer a medicina de 
 
 ## Pacotes de trabalho (PCTs)
 
-| PCT | Tema |
-|:---:|:-----|
-| 1 | Gerenciamento do projeto e bancos de dados |
-| 2 | Requisitos éticos e epidemiológicos |
-| 3 | Ecossistema clínico |
-| 4 | Ecossistema laboratorial |
-| 5 | Bioinformática e ferramentas digitais |
-| 6 | Análise de dados |
-| 7 | Integração do sequenciamento genômico à RNDS e plataformas |
-| 8 | Produção de recursos didáticos |
-| 9 | Capacitação, disseminação e comunicação científica |
-| 10 | Engajamento político-social |
+::: {.pct-table}
+
+| PCT | Tema | Liderança | Colíder |
+|:---:|:-----|:-----|:-----|
+| 1 | Gerenciamento do projeto e bancos de dados | Layana Rufino Ribeiro | Maria Isabel Montoril Gouveia |
+| 2 | Requisitos éticos e epidemiológicos | Luciana Damascena da Silva | Danielle Murici Brasiliense |
+| 3 | Ecossistema clínico | Karla Valéria Batista Lima e Maria Cleonice Aguiar Justino | Ismari Perini Furlaneto |
+| 4 | Ecossistema laboratorial | Danna Karen Corrêa dos Santos | Alex Brito Souza |
+| 5 | Bioinformática e ferramentas digitais | Davi Josué Marcon | Sandro Patroca da Silva |
+| 6 | Análise de dados | Davi Josué Marcon | Adriano Felipe Barbosa Castro |
+| 7 | Integração do sequenciamento genômico à RNDS e plataformas | Davi Josué Marcon | A definir |
+| 8 | Produção de recursos didáticos | Adriano Felipe Barbosa Castro | Layana Rufino Ribeiro |
+| 9 | Capacitação, disseminação e comunicação científica | Emilyn Costa Conceição | Bianca Tamires Silva dos Santos |
+| 10 | Engajamento político-social | Ana Beatriz Henrique dos Santos e Bianca Tamires Silva dos Santos | José Anderson Monteiro Pantoja |
+
+:::
 
 ## Coordenação
 
 - **Dra. Karla Valéria Batista Lima** — Coordenadora Geral (Instituto Evandro Chagas)
 - **Dra. Emilyn Costa Conceição** — Vice-coordenadora (líder do Programa de AMR do CERI, Stellenbosch University)
 
-Consórcio: Instituto Evandro Chagas, Universidade do Estado do Pará, Stellenbosch University (CERI — Prof. Tulio de Oliveira e Dra. Emilyn Costa Conceição; Tuberculosis Genomics — Prof. Rob Warren) e London School of Hygiene & Tropical Medicine (Dr. Jody Phelan).
+Consórcio: Instituto Evandro Chagas, Universidade do Estado do Pará, Stellenbosch University (CERI — Dra. Emilyn Costa Conceição e Prof. Tulio de Oliveira; Tuberculosis Genomics — Prof. Rob Warren) e London School of Hygiene & Tropical Medicine (Dr. Jody Phelan).
 
 ## Origem
 

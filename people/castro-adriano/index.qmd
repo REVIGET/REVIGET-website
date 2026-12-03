@@ -5,6 +5,7 @@ first: Adriano Felipe
 people_group: "revigen"
 group: "equipe"
 subtitle: "Biólogo | Vigilância epidemiológica e análise de dados"
+pct: "Líder do PCT8 · Colíder do PCT6"
 description: ""
 image: avatar.jpg
 listing:

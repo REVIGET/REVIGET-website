@@ -8,6 +8,7 @@ email: dannakcsantos@gmail.com
 education:
   - Graduação | Biomedicina, Universidade do Estado do Pará (UEPA) <br> Mestrado (em andamento) | Biologia Parasitária na Amazônia, Universidade do Estado do Pará
 subtitle: "Graduada em Biomedicina | Instituto Evandro Chagas"
+pct: "Líder do PCT4"
 description: "Bolsista REVIGET"
 image: avatar.jpg
 listing:

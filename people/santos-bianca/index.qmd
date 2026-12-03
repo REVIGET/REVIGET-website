@@ -5,6 +5,7 @@ first: Bianca Tamires
 people_group: "revigen"
 group: "equipe"
 subtitle: "Bióloga, professora e pesquisadora"
+pct: "Líder do PCT10 · Colíder do PCT9"
 description: ""
 image: avatar.jpg
 listing:

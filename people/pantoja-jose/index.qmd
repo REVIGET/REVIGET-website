@@ -8,6 +8,7 @@ email: monteiropantoja954@gmail.com
 education:
   - Graduação | Ciências Biológicas, Universidade do Estado do Pará (UEPA) <br> Mestrado (em andamento) | Biologia Parasitária na Amazônia, Universidade do Estado do Pará
 subtitle: "Mestrando em Biologia Parasitária na Amazônia | Universidade do Estado do Pará"
+pct: "Colíder do PCT10"
 description: "Bolsista REVIGET"
 image: avatar.jpg
 listing:
