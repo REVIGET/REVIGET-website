@@ -1,29 +1,57 @@
 ---
-title: Quem são os protagonistas em capacitação?
+title: Capacitação
 page-layout: full
 format: html
 ---
-<img src="capacitacao.png" style="width: 100%; display: block; margin-left: auto; margin-right: auto;" />
+<img src="capacitacao-banner.png" alt="Capacitação na Rede REVIGEN" style="width: 100%; max-width: 900px; display: block; margin: auto; border-radius: 8px;" />
 
 <div style="text-align: justify">
 
-## Visão Geral
+A formação de pessoas é um dos eixos da REVIGEN (pacotes de trabalho PCT8 e PCT9). A rede capacita profissionais do SUS, estudantes e pesquisadores em sequenciamento genômico, bioinformática, gestão de dados e métodos de pesquisa. O objetivo é levar a genômica para a rotina de diagnóstico e vigilância nas regiões Norte e Nordeste.
 
-### Capacitando talentos em Bioinformática para a Vigilância Genômica da Tuberculose
+</div>
 
-O programa de capacitação do REVIGET N/NE em Bioinformática é uma jornada de formação de longo prazo, pensada para fortalecer as competências técnicas e analíticas de profissionais que atuam na linha de frente da vigilância genômica da tuberculose no Brasil. Iniciado em 2024 com um encontro presencial marcante, o programa segue ao longo de 2025 com uma intensa agenda de 24 encontros virtuais, promovendo o aprendizado contínuo e colaborativo.
+## Capacitações da REVIGEN em 2026
 
-Atualmente, 29 profissionais participam ativamente dessa trajetória de formação, representando quatro estados estratégicos das regiões Norte e Nordeste: Amazonas (8), Pará (8), Ceará (7) e Bahia (6). Cada um traz sua experiência, saberes e perspectivas, contribuindo para a construção de uma rede regional sólida e comprometida com a inovação em saúde pública.
+| Data | Capacitação | Formato | Ministrantes | Público |
+|:-----|:------------|:--------|:-------------|:--------|
+| 21, 22, 28 e 29 de maio | **Sistema REDCap – Introdução e Conceitos para Gestores** (com o Setor de Tecnologia, Inovação e Comunicação do IEC) | Presencial e EAD | MSc. Davi Marcon | Subcoordenações do projeto |
+| 1 a 12 de junho | **1ª Capacitação em Sequenciamento de Genoma Completo (WGS)**: teoria, prática de laboratório e bioinformática | Presencial, IEC | MSc. Danna Santos, MSc. Layana Rufino, MSc. Alex Brito e MSc. Davi Marcon | LACEN-AP e Universidade Federal do Ceará |
+| 13 e 14 de agosto | **Workshop REDCap – 2ª edição** | On-line | MSc. Davi Marcon | Membros da rede |
+| 3 e 4 de novembro | **Revisão Sistemática da Literatura: da pergunta ao PRISMA** (com o PPGBPA/UEPA) | Presencial (CCBS/UEPA) e on-line | Dra. Emilyn Costa Conceição | Pós-graduandos e pesquisadores |
+| 9 e 10 de novembro | **NTM Genomics and NTM-Profiler: From Sequencing Data to Genomic Interpretation** (com o CESUPA) | Presencial (CESUPA) | Dra. Emilyn Costa Conceição e Dr. Jody Phelan, com apoio da Dra. Ismari Perini | Profissionais e pesquisadores em genômica de micobactérias |
 
-**Conheça abaixo o perfil dos nossos trainees — protagonistas dessa transformação!**
+Veja fotos e mais detalhes de cada atividade em [Novidades](../novidades/index.qmd).
+
+## Em planejamento: Turma Especial de Pós-Graduação
+
+<div style="text-align: justify">
+
+A REVIGEN está estruturando uma Turma Especial de Mestrado e Doutorado no Programa de Pós-Graduação em Biologia Parasitária na Amazônia (PPGBPA – UEPA/IEC). A turma é voltada a profissionais de instituições de saúde, principalmente das regiões Norte e Nordeste. Acompanhe em [Participe](../revigen/index.qmd).
 
 </div>
 
 ---
 
-## Trainees
+<div style="text-align: justify">
 
-### Estado do Amazonas
+## Programa de Bioinformática da REVIGET (2024–2025)
+
+*Capacitando talentos em bioinformática para a vigilância genômica da tuberculose.*
+
+O programa de capacitação do REVIGET N/NE em Bioinformática é uma jornada de formação de longo prazo, pensada para fortalecer as competências técnicas e analíticas de profissionais que atuam na linha de frente da vigilância genômica da tuberculose no Brasil. O programa começou em 2024 com um encontro presencial e seguiu ao longo de 2025 com 24 encontros virtuais, promovendo o aprendizado contínuo e colaborativo. Essa experiência é a base das capacitações da REVIGEN.
+
+Ao todo, 29 profissionais participaram dessa trajetória de formação, representando quatro estados estratégicos das regiões Norte e Nordeste: Amazonas (8), Pará (8), Ceará (7) e Bahia (6). Cada um traz sua experiência, saberes e perspectivas, contribuindo para a construção de uma rede regional sólida e comprometida com a inovação em saúde pública.
+
+**Conheça abaixo o perfil dos trainees — protagonistas dessa transformação!**
+
+</div>
+
+---
+
+### Trainees
+
+#### Estado do Amazonas
 <div style="text-align: justify">
 
 ::: {.card}
@@ -79,7 +107,7 @@ Profissional graduado em Farmácia e Bioquímica, com especializações em Docê
 
 ---
 
-### Estado da Bahia
+#### Estado da Bahia
 <div style="text-align: justify">
 
 ::: {.card}
@@ -120,7 +148,7 @@ Graduada em Ciências Biológicas pela Universidade Estadual do Sudoeste da Bahi
 </div>
 ---
 
-### Estado do Ceará
+#### Estado do Ceará
 <div style="text-align: justify">
 
 ::: {.card}
@@ -167,7 +195,7 @@ Possui graduação em Farmácia pela Universidade Federal do Ceará (2004); Espe
 </div>
 ---
 
-### Estado da Pará
+#### Estado do Pará
 <div style="text-align: justify">
 ::: {.card}
 <img src="images/dannakcs.jpeg" style="float: left; width: 25%; margin-right: 15px;" />
@@ -220,7 +248,7 @@ Possui graduação em Biomedicina pela Universidade Federal do Pará (2019). Pos
 
 ---
 
-## Equipe Capacitadora
+### Equipe capacitadora
 <div style="text-align: justify">
 
 A equipe responsável pelas capacitações teóricas e práticas em bioinformática atua na criação de conteúdos didáticos, organização dos eventos, preparação das aulas, elaboração de formulários avaliativos, publicação das aulas gravadas, compartilhamento de materiais e mediação da comunicação entre os participantes. O grupo se reúne periodicamente e é composto pelos seguintes membros.
@@ -228,7 +256,7 @@ A equipe responsável pelas capacitações teóricas e práticas em bioinformát
 ::: {.card}
 <img src="images/emilyncc.jpeg" style="float: left; width: 25%; margin-right: 15px;" />
 **Emilyn Costa Conceição**  
-Bióloga (Universidade Federal do Pará), com mestrado em Doenças Infecciosas (Universidade Estadual do Pará) e doutorado em Microbiologia (Universidade Federal do Rio de Janeiro/Universidade Paris-Sud). Emilyn tem experiência em ensaios clínicos e diagnósticos de rotina com foco em biologia molecular aplicada a MTBC, NTM e Mycobacterium leprae. Ela se interessa por epidemiologia, genômica, resistência a medicamentos, bioinformática e educação científica. Atualmente é pesquisadora de pós-doutorado no TB Genomics, na Universidade de Stellenbosch, Cidade do Cabo, África do Sul, desde 2021. Sua pesquisa atual se concentra em medicina personalizada por meio do WGS como parte do SMARTT-Trial e GenPath-Africa (PARR-TB).  
+Bióloga (Universidade Federal do Pará), com mestrado em Doenças Infecciosas (Universidade Estadual do Pará) e doutorado em Microbiologia (Universidade Federal do Rio de Janeiro/Universidade Paris-Sud). Emilyn tem experiência em ensaios clínicos e diagnósticos de rotina com foco em biologia molecular aplicada a MTBC, NTM e Mycobacterium leprae. Ela se interessa por epidemiologia, genômica, resistência a medicamentos, bioinformática e educação científica. Atualmente é pesquisadora sênior no Centre for Epidemic Response and Innovation (CERI) da Universidade de Stellenbosch, Cidade do Cabo, África do Sul, e colaboradora do grupo TB Genomics. É vice-coordenadora da REVIGEN. Sua pesquisa se concentra em medicina personalizada por meio do WGS, como no SMARTT-Trial e no GenPath-Africa (PARR-TB).  
 **Função: Capacitadora Principal em Laboratório e Interpretação dos Dados de Bioinformática**
 :::
 
