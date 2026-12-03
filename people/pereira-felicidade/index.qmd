@@ -3,7 +3,7 @@ title: &TITLE Felicidade Mota Pereira
 last: Pereira
 first: Felicidade Mota
 people_group: "graduate"
-group: "bahia"
+group: "pesquisadores"
 email: felicidade.pereira@saude.ba.gov.br
 education:
   - Graduação em Farmácia e Bioquímica <br> Doutorado em Ciências com ênfase em Biotecnologia em Saúde e Medicina Investigativa (Fiocruz-Bahia)
@@ -54,14 +54,14 @@ about:
 
 Felicidade é Farmacêutica Bioquímica e doutora em Ciências com ênfase em Biotecnologia em Saúde e Medicina Investigativa pela Fiocruz-Bahia. Atualmente, é servidora do LACEN-BA, coordenadora dos Laboratórios de Vigilância Epidemiológica e presidente da Comissão de Ensino e Pesquisa do LACEN-BA. Também é consultora da tecnologia de gestão Análise e Melhoria de Processos da Secretaria de Administração do Estado da Bahia.
 
-## Education
+## Formação
 {{< meta education >}}
 
 <br>
 
 :::
 
-## {{< meta first >}}'s Group Publications
+## Publicações
 
 :::{#pubs}
 :::

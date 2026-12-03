@@ -3,7 +3,7 @@ title: &TITLE Hendor Neves Ribeiro de Jesus
 last: Ribeiro de Jesus
 first: Hendor Neves
 people_group: "graduate"
-group: "bahia"
+group: "reviget"
 email: hendor.jesus@fiocruz.br
 education:
   - Bacharel em Biotecnologia (Universidade Federal da Bahia) <br> Mestrado em Bioquímica e Biologia Molecular (Universidade Federal da Bahia) <br> Doutorado em Bioquímica e Biologia Molecular (Universidade Federal da Bahia)
@@ -54,14 +54,14 @@ about:
 
 Hendor é bacharel em Biotecnologia pela Universidade Federal da Bahia, com mestrado e doutorado pelo Programa Multicêntrico em Bioquímica e Biologia Molecular pela mesma instituição. Possui experiência em microbiologia e bioinformática, com estudos focados em genômica estrutural, genômica comparativa de patógenos humanos e predição de genes de resistência a antibióticos e fatores de virulência. Também realiza identificação de microrganismos através de análises filogenéticas e filogenômicas.
 
-## Education
+## Formação
 {{< meta education >}}
 
 <br>
 
 :::
 
-## {{< meta first >}}'s Group Publications
+## Publicações
 
 :::{#pubs}
 :::

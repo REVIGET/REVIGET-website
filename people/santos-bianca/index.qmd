@@ -1,0 +1,44 @@
+---
+title: &TITLE Bianca Tamires Silva dos Santos
+last: Santos
+first: Bianca Tamires
+people_group: "revigen"
+group: "equipe"
+subtitle: "Bióloga, professora e pesquisadora"
+description: ""
+image: avatar.jpg
+listing:
+  id: pubs
+  template: ../../_ejs/publications-people.ejs
+  contents:
+    - "../../../publications/**/*.qmd"
+    - "!../../../publications/_template/"
+  sort: "pub_number desc"
+  filter-ui: true
+  include:
+    author: *TITLE
+  fields: [publication, title, categories, image, date, author]
+page-layout: full
+about:
+  id: about
+  template: trestles
+  image-shape: round
+  image: avatar.jpg
+---
+
+<hr>
+
+:::{#about}
+
+<div style="text-align: justify">
+
+Bianca é bióloga, professora e pesquisadora, com mestrado em Zoologia e doutorado na área de Educação.
+
+</div>
+
+:::
+
+## Publicações
+
+:::{#pubs}
+:::

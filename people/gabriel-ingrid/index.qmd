@@ -3,7 +3,7 @@ title: &TITLE Ingrid Pimentel Silva Gabriel
 last: Gabriel
 first: Ingrid Pimentel Silva
 people_group: "graduate"
-group: "bahia"
+group: "pesquisadores"
 email: ingridpsgabriel@gmail.com
 education:
   - Graduação em Biomedicina, União Metropolitana de Educação e Cultura (UNIME)
@@ -48,14 +48,14 @@ about:
 
 Ingrid é biomédica graduada pela União Metropolitana de Educação e Cultura (UNIME), com interesse em epidemiologia genômica. Atua na identificação de genes de resistência a antibióticos utilizando ferramentas de bioinformática, e realiza estudos com foco em M. tuberculosis na cidade de Salvador (Bahia).
 
-## Education
+## Formação
 {{< meta education >}}
 
 <br>
 
 :::
 
-## {{< meta first >}}'s Group Publications
+## Publicações
 
 :::{#pubs}
 :::

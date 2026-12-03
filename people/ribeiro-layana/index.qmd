@@ -3,7 +3,7 @@ title: &TITLE Layana Rufino Ribeiro
 last: Ribeiro
 first: Layana
 people_group: "graduate"
-group: "para"
+group: "equipe"
 email: layanarufinoribeiro@gmail.com
 education:
   - Graduação | Ciências Biológicas, Universidade do Estado do Pará <br> Mestrado | Programa de Pós-graduação em Epidemiologia e Vigilância em Saúde, Instituto Evandro Chagas
@@ -51,14 +51,14 @@ about:
 
 Layana é graduada em Ciências Biológicas (UEPA) e mestra pelo Programa de Pós-graduação em Epidemiologia e Vigilância em Saúde (PPGEVS) no Instituto Evandro Chagas (IEC). Layana possui experiência na prática e execução do sequenciamento do genoma completo de micobactérias, com ênfase em Mycobacterium tuberculosis. Atualmente, está envolvida em pesquisas e práticas laboratoriais em biologia molecular, aplicadas ao estudo de patógenos bacterianos, com especial interesse em doenças causadas por micobactérias, particularmente as relacionadas à tuberculose. Seu principal interesse reside nas áreas de resistência bacteriana, abordagens moleculares, epidemiológicas e genômicas para o estudo de patógenos.
 
-## Education
+## Formação
 {{< meta education >}}
 
 <br>
 
 :::
 
-## {{< meta first >}}'s Group Publications
+## Publicações
 
 :::{#pubs}
 :::

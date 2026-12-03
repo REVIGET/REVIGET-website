@@ -3,7 +3,7 @@ title: &TITLE Danna Karen Corrêa dos Santos
 last: Corrêa dos Santos
 first: Danna Karen
 people_group: "student"
-group: "para"
+group: "equipe"
 email: dannakcsantos@gmail.com
 education:
   - Graduação | Biomedicina, Universidade do Estado do Pará (UEPA) <br> Mestrado (em andamento) | Biologia Parasitária na Amazônia, Universidade do Estado do Pará
@@ -54,14 +54,14 @@ about:
 
 Danna é biomédica formada pela Universidade do Estado do Pará (UEPA) e ex-bolsista de iniciação científica no Instituto Evandro Chagas (IEC). Tem experiência em simulação computacional aplicada ao estudo da resistência bacteriana, especialmente em Mycobacterium tuberculosis, além de atuar com bioinformática e análises microbiológicas voltadas à detecção e caracterização de bactérias patogênicas. Participou de um inquérito nacional de representatividade, contribuindo para um estudo socioepidemiológico que avaliou o perfil clínico e os recursos diagnósticos e terapêuticos disponíveis a pacientes atendidos em um Hospital Universitário. Atualmente, é mestranda no Programa de Pós-Graduação em Biologia Parasitária na Amazônia (BPA/UEPA).
 
-## Education
+## Formação
 {{< meta education >}}
 
 <br>
 
 :::
 
-## {{< meta first >}}'s Group Publications
+## Publicações
 
 :::{#pubs}
 :::

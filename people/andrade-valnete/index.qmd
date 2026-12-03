@@ -3,7 +3,7 @@ title: &TITLE Valnete das Graças Dantas Andrade
 last: Andrade
 first: Valnete
 people_group: "para"
-group: "para"
+group: "reviget"
 email: "val.holanda@yahoo.com.br"
 education:
   - Farmácia (UFPA) <br> MBA em Gestão de Negócios-Saúde (FGV) <br> Especialista em Biossegurança para Laboratório de Saúde Pública (ENSP-FIOCRUZ) <br> Especialista em Gestão Pública (Centro Universitário Toledo)
@@ -45,14 +45,14 @@ about:
 <div style="text-align: justify">
 Graduação em Farmácia pela Universidade Federal do Pará (1995) com habilitação em Bioquímica. MBA em Gestão de Negócios-Saúde pela Fundação Getúlio Vargas (2017). Especialista em Biossegurança para Laboratório de Saúde Pública pela ENSP-FIOCRUZ (2014). Especialista em Gestão Pública pelo Centro Universitário Toledo (2013). Servidora pública municipal e estadual. Diretora técnica do Laboratório Central do Estado do Pará (LACEN-PA). Tem experiência na área de Gestão Pública, Gestão da Qualidade e Biossegurança e Vigilância Laboratorial, com ênfase em Saúde Pública.
 
-## Education
+## Formação
 {{< meta education >}}
 
 <br>
 
 :::
 
-## {{< meta first >}}'s Group Publications
+## Publicações
 
 :::{#pubs}
 :::

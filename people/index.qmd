@@ -1,122 +1,218 @@
 ---
-title: "Quem somos?"
+title: "Pessoas"
+subtitle: "Quem faz a REVIGEN"
+image: ../images/logo.revigen.png
 listing:
-  - id: pi
+  - id: coordenacao
+    contents: "*/index.qmd"
     include:
-      people_group: "pi"
-    exclude:
-      external: true
+      group: "coordenacao"
     template: ../_ejs/people-box.ejs
     type: grid
-  - id: para
+    sort: "title desc"
+  - id: consorcio
+    contents: "*/index.qmd"
     include:
-      group: "para"
-    exclude:
-      external: true
-      people_group: "pi"
+      group: "consorcio"
     template: ../_ejs/people-box.ejs
     type: grid
-  - id: amazonas
-    include:
-      group: "amazonas"
-    exclude:
-      external: true
-      people_group: "piregional"
-      group: "piregional"
-    template: ../_ejs/people-box.ejs
     sort: last
-    type: grid
-  - id: ceara
+  - id: equipe
+    contents: "*/index.qmd"
     include:
-      group: "ceara"
-    exclude:
-      external: true
-      people_group: "piregional"
-      group: "piregional"
+      group: "equipe"
     template: ../_ejs/people-box.ejs
+    type: grid
     sort: last
-    type: grid
-  - id: bahia
+  - id: pesquisadores
+    contents: "*/index.qmd"
     include:
-      group: "bahia"
-    exclude:
-      external: true
-      people_group: "piregional"
-      group: "piregional"
+      group: "pesquisadores"
     template: ../_ejs/people-box.ejs
+    type: grid
     sort: last
-    type: grid
-  - id: riodejaneiro
+  - id: reviget
+    contents: "*/index.qmd"
     include:
-      group: "riodejaneiro"
-    exclude:
-      external: true
-      people_group: "piregional"
-      group: "piregional"
+      group: "reviget"
     template: ../_ejs/people-box.ejs
+    type: grid
     sort: last
-    type: grid
-  - id: capacitadores
-    include:
-      group: "capacitadores"
-    exclude:
-      external: true
-    template: ../_ejs/people-box.ejs
-    sort: last
-    type: grid
-  - id: colaboradores
-    include:
-      group: "colaboradores"
-    exclude:
-      external: true
-    template: ../_ejs/people-box.ejs
-    sort: last
-    type: grid
-  - id: piregional
-    include:
-      people_group: "piregional"
-      group: "piregional"
-    exclude:
-      external: true
-    template: ../_ejs/people-box.ejs
-    type: grid
 ---
 
+A REVIGEN reúne pesquisadores, profissionais de saúde, gestores e estudantes de instituições do Norte, do Nordeste e de outras regiões do Brasil, em parceria com a Stellenbosch University (África do Sul) e a London School of Hygiene & Tropical Medicine (Reino Unido). Clique em um perfil para ver a formação e as publicações.
 
-## Coordenação Geral 🇧🇷
-::: {#pi}
+## Coordenação Geral
+
+::: {#coordenacao}
 :::
 
+## Consórcio internacional
 
-## Capacitadores 🇿🇦 🇧🇷 🇮🇳
-::: {#capacitadores}
+Pesquisadores do Centre for Epidemic Response and Innovation (CERI) e do grupo de Genômica da Tuberculose (TBG) da Stellenbosch University, e da London School of Hygiene & Tropical Medicine (LSHTM).
+
+::: {#consorcio}
 :::
 
+## Equipe executiva e estudantes
 
-## Amazonas 🇧🇷
-::: {#amazonas}
+::: {#equipe}
 :::
 
+## Pesquisadores e parceiros
 
-## Para 🇧🇷
-::: {#para}
+::: {#pesquisadores}
 :::
 
+## Membros da rede por região
 
-## Ceara 🇧🇷
+Lista dos 99 participantes que se cadastraram nos formulários da REVIGEN em 2026. As instituições brasileiras ainda estão em consolidação. Para atualizar seus dados, escreva para [revigenbrasil@gmail.com](mailto:revigenbrasil@gmail.com).
 
-::: {#ceara}
+::: {.panel-tabset}
+
+## Pará (57)
+
+| Nome | Função · Instituição |
+|:--|:--|
+| Karla Valéria Batista Lima | Coordenadora Geral da REVIGEN · IEC |
+| Adriano Felipe Barbosa Castro | Biólogo |
+| Alex Brito Souza | Técnico em Pesquisa e Investigação Biomédica · IEC |
+| Aline Holanda Sousa Jucá | Técnica em Pesquisa e Investigação Biomédica · IEC |
+| Ana Beatriz Henrique dos Santos | Mestranda |
+| Ana Cecília Ribeiro Cruz | Pesquisadora · IEC |
+| Arnaldo Jorge Martins Filho | Pesquisador em Saúde Pública · IEC |
+| Bianca Tamires Silva dos Santos | Bióloga, professora e pesquisadora |
+| Blenda Gonçalves Cabral | Bolsista CNPq · IEC |
+| Carlos Augusto Abreu Alberio | Professor e médico · UFPA |
+| Cintya de Oliveira Souza | Pesquisadora em Saúde Pública · IEC |
+| Cledson Fonseca Sampaio | Vice-presidente · Grupo de Apoio Solidariedade (GAS) |
+| Cláudia Regina Navas Pereira Loureiro | Enfermeira · Referência Secundária de Tuberculose |
+| Daniel dos Santos Caldas | Mestrando |
+| Daniela Cristina Soares Vieira da Silva | Tecnologista em Vigilância de Doenças Transmissíveis · IEC |
+| Daniele Melo Sardinha | Enfermeira, coordenação · SESPA |
+| Danielle Murici Brasiliense | Pesquisadora · IEC |
+| Danna Karen Corrêa dos Santos | Mestranda · PPGBPA/UEPA/IEC |
+| Davi Josué Marcon | Doutorando · PPGBPA/UEPA |
+| Diana da Costa Lobato | Enfermeira · SESPA |
+| Débora Oliveira Onuma | Médica infectologista |
+| Evelyn Gomes Figueiredo | Graduanda em Ciências Biológicas · UEPA |
+| Gabriel Silas Marinho Sousa | Doutorando |
+| Gabriela Santos da Cruz | Mestranda · UFPA |
+| Gleissy Adriane Lima Borges | Farmacêutica Bioquímica |
+| Igor Brasil Costa | Pesquisador Titular · IEC |
+| Ismari Perini Furlaneto | Docente · CESUPA |
+| Jeanne Gonçalves Cabral | Técnica em Pesquisa e Investigação Biomédica · IEC |
+| José Anderson Monteiro Pantoja | Mestrando · PPGBPA/UEPA |
+| José Eudes de Carvalho Neri | Médico infectologista · Ebserh |
+| João Vitor Tavares Pamplona | Bolsista CNPq (DTI) |
+| Juliana Conceição Dias Garcez | Docente de graduação e pós-graduação |
+| Juliana Silva Cassoli | Professora Adjunta · UFPA |
+| Layana Rufino Ribeiro | Bolsista REVIGEN · IEC |
+| Leni Célia Reis Monteiro | Técnica em Pesquisa e Investigação Biomédica · IEC |
+| Liliane Souza da Silva | Enfermeira · Hospital Universitário João de Barros Barreto |
+| Livia Medeiros Neves Casseb | Pesquisadora em Saúde Pública · IEC |
+| Lizandra Caroline dos Santos Souto | Bolsista · LACEN-PA |
+| Luciana Damascena da Silva | Tecnologista |
+| Lívia Maria Guimarães Dutra Guerra | Técnica em Pesquisa e Investigação Biomédica · IEC |
+| Marcia Cristina Corrêa Vasconcelos | Médica · Hospital Universitário João de Barros Barreto |
+| Maria Cleonice Aguiar Justino | Coordenadora do Núcleo de Pesquisa Clínica (SAVIR) · IEC |
+| Maria Eduarda Souza do Amaral | Graduanda em Ciências Biológicas · UEPA |
+| Maria Isabel Montoril Gouveia | Fiotec · IEC |
+| Marliane Batista Campos | Pesquisadora em Saúde Pública · IEC |
+| Nelson Veiga Gonçalves | Professor · UEPA |
+| Patricia Danielle Lima de Lima | Coordenação do PPGBPA · UEPA |
+| Pedro Henrique Oliveira Favacho |  |
+| Rafael Ribeiro Barata | Biólogo molecular · IEC |
+| Rafaella Bonfim Barros | Farmacêutica Bioquímica |
+| Rodrigo Santos de Oliveira | Pesquisador auxiliar · Fiotec |
+| Sandro Patroca da Silva | Bolsista de Produção Científica · Fiotec/IEC |
+| Sintia Silva de Almeida | Bolsista de pós-doutorado · IEC |
+| Sônia Elenita Lopes Valente | Médica pneumologista |
+| Tinara Leila de Souza Aarão | Docente · UFPA |
+| Victor Cezar Gomes Melo | Biomédico |
+| Wellington Caldas do Carmo | Enfermeiro · SESPA |
+
+## Amapá (14)
+
+| Nome | Função · Instituição |
+|:--|:--|
+| Aldo Aparecido Proietti Junior | Professor Associado · UNIFAP |
+| Diuliana dos Santos Mendes | Farmacêutica, chefe do Laboratório de Virologia · LACEN-AP |
+| Edcelha Soares D'Athaide Ribeiro | Farmacêutica · LACEN-AP |
+| Francis Christian da Silva Pereira | Biomédico · LACEN-AP |
+| Gelmires de Queiroz da Silva | Biomédico · Governo do Amapá |
+| Julia Pantoja Marques | Diagnóstico molecular de arboviroses · LACEN-AP |
+| Mario Cardoso Rodrigues | Farmacêutico-bioquímico · LACEN-AP |
+| Márlisson Octávio da Silva Rêgo | Farmacêutico-bioquímico · LACEN-AP |
+| Patrícia Andrade Viégas | Médica veterinária · LACEN-AP |
+| Rivelton Riverson Pereira de Almeida | Biomédico · LACEN-AP |
+| Roberto Rangel Chaves Silva | Gerente de núcleo · LACEN-AP |
+| Robson Gonçalves Sabath Figueiredo | Diretor · LACEN-AP |
+| Thaís Priscila Máximo Silva | Biomédica · LACEN-AP |
+| Vitor Silva Rodrigues | Enfermeiro · HU-UNIFAP |
+
+## Acre (6)
+
+| Nome | Função · Instituição |
+|:--|:--|
+| Brenda Machado Moura | Gerente de assistência à saúde · LACEN-AC |
+| Fábio Guilherme Mesquita Lima | Farmacêutico, analista em biologia molecular · LACEN-AC |
+| Janete Taynã Nascimento Rodrigues | Gerente geral · LACEN-AC |
+| Leticia Pinto Hoffmann Cezarotto | Farmacêutica · LACEN-AC |
+| Luciana Maia Farias de Carvalho | Biomédica · LACEN-AC |
+| Mariana Araújo Costa | Coordenadora de Biologia Molecular · LACEN-AC |
+
+## Rondônia e Tocantins (2)
+
+| Nome | Função · Instituição |
+|:--|:--|
+| Alice Ruthe Mazutti | Médica pneumologista e professora · Unirg (TO) |
+| Glaucilene da Silva Costa | Bióloga · LACEN-RO |
+
+## Nordeste (11)
+
+| Nome | Função · Instituição |
+|:--|:--|
+| Alysson Fellipe Costa Telles | Biomédico · LACEN-SE |
+| Anderson Brandão Leite | Gerente · LACEN-AL |
+| Cristiane Cunha Frota | Professora Titular · UFC |
+| Felicidade Mota Pereira | Coordenadora técnica · LACEN-BA |
+| Gabriela Sant'Ana Menezes de Andrade | Farmacêutica, analista clínica · LACEN-BA |
+| Ludmila Oliveira Carvalho Sena | Responsável técnica de Biologia Molecular e Sequenciamento · LACEN-SE |
+| Marcela Kelly Astete Gómez | Analista clínica · LACEN-BA |
+| Maria Luiza Aguiar Martins Moraes | Bolsista de doutorado · UFS/LACEN-SE |
+| Thiago Pinto Brasil | Pesquisador · UFC |
+| Vanessa Brandão Nardy | Bióloga, analista clínica · LACEN-BA |
+| Victor Santana Santos | Professor |
+
+## Sudeste (5)
+
+| Nome | Função · Instituição |
+|:--|:--|
+| Anderson Fernandes de Brito | Coordenador Científico · ITpS |
+| Barbara Aparecida Chaves | Pesquisadora científica · ITpS |
+| Filipe Romero Rebello Moreira | Pesquisador científico · ITpS |
+| Matheus de Andrade Silva | Cientista de dados · ITpS |
+| Philip Noel Suffys | Pesquisador em Saúde Pública · IOC/Fiocruz |
+
+## Internacional (4)
+
+| Nome | Função · Instituição |
+|:--|:--|
+| Emilyn Costa Conceição | Vice-coordenadora da REVIGEN · CERI, Stellenbosch University |
+| Jody Phelan | LSHTM, Reino Unido |
+| Rob Warren | TBG, Stellenbosch University |
+| Tulio de Oliveira | CERI, Stellenbosch University |
+
 :::
 
-## Bahia 🇧🇷
-::: {#bahia}
+## Participaram do REVIGET
+
+::: {.callout-note collapse="true"}
+## Pessoas que integraram o projeto REVIGET (2023–2025)
+
+Agradecemos a todas as pessoas que construíram o REVIGET, a rede que deu origem à REVIGEN.
+
+::: {#reviget}
 :::
-
-## Coordenação Regional 🇧🇷
-::: {#piregional}
-:::
-
-## Rio de Janeiro 🇧🇷
-
-::: {#colaboradores}
 :::

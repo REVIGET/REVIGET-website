@@ -3,7 +3,7 @@ title: &TITLE Marcela Kelly Astete Gómez
 last: Astete Gómez
 first: Marcela Kelly
 people_group: "graduate"
-group: "bahia"
+group: "pesquisadores"
 email: marcelagomez@fesfsus.ba.gov.br
 education:
   - Graduação | Biomedicina, Universidade Tiradentes (UNIT), Aracaju, Sergipe (2003) <br> Especialização | Citogenética Humana, Universidade Católica do Salvador (UCSAL) (2007) <br> Mestrado | Biotecnologia em Saúde e Medicina Investigativa (PgBSMI), Fundação Oswaldo Cruz (FIOCRUZ-BA) (2011)
@@ -53,14 +53,14 @@ about:
 
 Marcela Kelly Astete Gómez é graduada em Biomedicina pela Universidade Tiradentes (UNIT), com especialização em Citogenética Humana pela UCSAL e mestrado em Biotecnologia em Saúde e Medicina Investigativa pela Fiocruz-BA. Com mais de 13 anos de experiência, trabalhou em Santiago, Chile, com diversas plataformas de sequenciamento de nova geração, incluindo PGM, Ion GeneStudio S5, Miseq (Illumina) e MinION (Nanopore). Atuou como analista especialista em sequenciamento, gerente de laboratório e responsável pelo Global Client Service LATAM e Brasil.
 
-## Education
+## Formação
 {{< meta education >}}
 
 <br>
 
 :::
 
-## {{< meta first >}}'s Group Publications
+## Publicações
 
 :::{#pubs}
 :::

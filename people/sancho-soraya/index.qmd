@@ -3,7 +3,7 @@ title: &TITLE Soraya de Oliveira Sancho
 last: Sancho
 first: Soraya de Oliveira
 people_group: "graduate"
-group: "ceara"
+group: "reviget"
 email: soraya.sancho@ufc.br
 education:
   - Graduação | Engenharia de Alimentos, Universidade Federal do Ceará (UFC) <br> Especialização | Vigilância Sanitária de Alimentos, Universidade Estadual do Ceará (UECE) <br> Mestrado | Tecnologia de Alimentos, Universidade Federal do Ceará (UFC) <br> Doutorado | Biotecnologia, Rede Nordeste de Biotecnologia (Renorbio) - UFC <br> Pós-doutorado | Biotecnologia, Universidade Federal do Ceará (UFC) <br> Pós-doutorado | Tecnologia de Alimentos, Universidade Federal do Ceará (UFC) <br> Pós-doutorado | Ciência e Tecnologia de Alimentos, Universidade Federal do Ceará (UFC)
@@ -54,14 +54,14 @@ about:
 
 Soraya é pós-doutora em Biotecnologia pela Universidade Federal do Ceará (UFC), com experiência em microbiologia, biologia molecular e processos biotecnológicos. Ela tem vasta experiência em Tecnologia de Alimentos, atuando como responsável técnica do Laboratório de Micobactérias da Faculdade de Medicina da UFC. No REVIGET, Soraya participa da capacitação para Sequenciamento Genômico e Bioinformática e no gerenciamento das amostras clínicas.
 
-## Education
+## Formação
 {{< meta education >}}
 
 <br>
 
 :::
 
-## {{< meta first >}}'s Group Publications
+## Publicações
 
 :::{#pubs}
 :::

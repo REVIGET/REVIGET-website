@@ -3,7 +3,7 @@ title: &TITLE Theolis Costa Barbosa Bessa
 last: Barbosa Bessa
 first: Theolis Costa
 people_group: "piregional"
-group: "piregional"
+group: "reviget"
 email: theolis.bessa@fiocruz.br
 education:
   - Bióloga (Universidade Federal da Bahia) <br> Mestrado em Imunologia (Universidade Federal da Bahia) <br> Doutorado em Patologia Humana (Universidade Federal da Bahia)
@@ -52,7 +52,7 @@ about:
 <div style="text-align: justify">
 Theolis é bióloga pela Universidade Federal da Bahia, com mestrado em Imunologia e doutorado em Patologia Humana pela mesma instituição. Atualmente, é Tecnologista em Saúde Pública no Instituto Gonçalo Moniz - Fiocruz e vice-líder do Grupo de Pesquisa Clínica Fiocruz em Tuberculose, que integra a Rede Brasileira de Pesquisa em Tuberculose (REDE-TB). Sua pesquisa foca na caracterização genética das cepas de micobactérias, com ênfase em epidemiologia molecular e interação patógeno-hospedeiro.
 
-## Education
+## Formação
 {{< meta education >}}
 
 <br>

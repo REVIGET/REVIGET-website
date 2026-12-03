@@ -3,7 +3,7 @@ title: &TITLE Emmily Oliveira Amador
 last: Amador
 first: Emmily
 people_group: "graduate"
-group: "para"
+group: "reviget"
 email: emmily.oamador@gmail.com
 education:
   - Graduação | Farmácia, Universidade da Amazônia <br> Mestrado | Biologia Parasitária na Amazônia, Universidade do Estado do Pará
@@ -52,14 +52,14 @@ about:
 <div style="text-align: justify">
 Emmily é farmacêutica (Universidade da Amazônia), mestre em Biologia Parasitária na Amazônia (Universidade do Estado do Pará) e doutoranda pelo mesmo programa, e atua como docente. Atua em áreas relacionadas a farmácia clínica, farmacoeconomia e epidemiologia. Atualmente, dentro do presente projeto, trabalha com análise de custos.
 
-## Education
+## Formação
 {{< meta education >}}
 
 <br>
 
 :::
 
-## {{< meta first >}}'s Group Publications
+## Publicações
 
 :::{#pubs}
 :::

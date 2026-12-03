@@ -3,14 +3,14 @@ title: &TITLE Emilyn Costa Conceição
 last: Costa Conceição
 first: Emilyn
 people_group: "stellenbosch"
-group: "capacitadores"
+group: "coordenacao"
 email: "emilyncosta@sun.ac.za"
-subtitle: "Vice-coordenadora da REVIGEN. Capacitadora em WGS e Análise de Dados."
+subtitle: "Vice-coordenadora da REVIGEN | Pesquisadora sênior e líder do Programa de Resistência Antimicrobiana (AMR) do CERI, Stellenbosch University"
 affiliation: Stellenbosch University
 education:
-  - Doutorado em Microbiologia | Universidade Federal do Rio de Janeiro e Universidade Paris-Sud <br> Mestrado em Doenças Infecciosas | Universidade Estadual do Pará) <br> Graduada em Bióloga | Universidade Federal do Pará
+  - Doutorado em Microbiologia | Universidade Federal do Rio de Janeiro, com período sanduíche na Université Paris-Sud <br> Mestrado | Universidade do Estado do Pará <br> Graduação em Ciências Biológicas | Universidade Federal do Pará
 
-image: avatar.jpeg
+image: avatar.jpg
 listing:
   id: pubs
   template: ../../_ejs/publications-people.ejs
@@ -28,7 +28,7 @@ about:
   id: about
   template: trestles
   image-shape: round
-  image: avatar.jpeg
+  image: avatar.jpg
   links:
     - icon: envelope
       text: Email
@@ -42,9 +42,6 @@ about:
     - icon: mortarboard
       text: ORCID
       href: https://orcid.org/0000-0002-7445-6620
-    - icon: mortarboard
-      text: ResearchGate
-      href: https://www.linkedin.com/in/emilyncosta/
 
 ---
 
@@ -53,16 +50,22 @@ about:
 
 :::{#about}
 <div style="text-align: justify">
-Emilyn é bióloga (Universidade Federal do Pará), com mestrado em Doenças Infecciosas (Universidade Estadual do Pará) e doutorado em Microbiologia (Universidade Federal do Rio de Janeiro/Universidade Paris-Sud). Emilyn tem experiência em ensaios clínicos e diagnósticos de rotina com foco em biologia molecular aplicada a MTBC, NTM e Mycobacterium leprae. Ela se interessa por epidemiologia, genômica, resistência a medicamentos, bioinformática e educação científica. Atualmente é pesquisadora de pós-doutorado no TB Genomics, na Universidade de Stellenbosch, Cidade do Cabo, África do Sul, desde 2021. Sua pesquisa atual se concentra em medicina personalizada por meio do WGS como parte do “Sequencing Mycobacteria and Algorithm-Determined Resistant Tuberculosis Treatment (Smartt) Trial” e “Precision Action for Rifampicin Resistant Tuberculosis (PARR-TB).
+Emilyn é bióloga pela Universidade Federal do Pará (UFPA), mestre pela Universidade do Estado do Pará (UEPA) e doutora em Microbiologia pela Universidade Federal do Rio de Janeiro (UFRJ), com período sanduíche na Université Paris-Sud, na França.
 
-## Education
+Desde 2026, é pesquisadora sênior no Centre for Epidemic Response and Innovation (CERI) da Stellenbosch University, na Cidade do Cabo, África do Sul, onde lidera o Programa de Resistência Antimicrobiana (AMR), com foco em genômica de patógenos e tuberculose. Também colabora com o grupo de Genômica da Tuberculose (TBG). Antes, foi pesquisadora de pós-doutorado na Stellenbosch University (2021–2026), onde atuou nos estudos SMARTT e PARR-TB sobre tratamento personalizado da tuberculose guiado por sequenciamento genômico.
+
+É vice-coordenadora da REVIGEN, coordenou o projeto REVIGET e é professora visitante do Programa de Pós-Graduação em Biologia Parasitária na Amazônia (PPGBPA/UEPA). Seus interesses incluem epidemiologia genômica, resistência a medicamentos, bioinformática e formação de pessoas no Sul Global.
+
+</div>
+
+## Formação
 {{< meta education >}}
 
 <br>
 
 :::
 
-## {{< meta first >}}'s Group Publications
+## Publicações
 
 :::{#pubs}
 :::

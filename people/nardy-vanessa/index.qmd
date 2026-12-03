@@ -3,7 +3,7 @@ title: &TITLE Vanessa Brandão Nardy
 last: Nardy
 first: Vanessa Brandão
 people_group: "graduate"
-group: "bahia"
+group: "pesquisadores"
 email: vanessanardy@gmail.com
 education:
   - Graduação em Ciências Biológicas, Universidade Estadual do Sudoeste da Bahia <br> Mestrado em Biotecnologia em Saúde e Medicina Investigativa, Fundação Oswaldo Cruz (FIOCRUZ)
@@ -54,14 +54,14 @@ about:
 
 Vanessa é graduada em Ciências Biológicas pela Universidade Estadual do Sudoeste da Bahia e mestre em Biotecnologia em Saúde e Medicina Investigativa pela Fundação Oswaldo Cruz. Atualmente, é analista clínica no Laboratório Central de Saúde Pública da Bahia (LACEN-BA), com atuação no setor de Vigilância Genômica. Possui vasta experiência em diagnóstico molecular de microrganismos de relevância para a saúde pública.
 
-## Education
+## Formação
 {{< meta education >}}
 
 <br>
 
 :::
 
-## {{< meta first >}}'s Group Publications
+## Publicações
 
 :::{#pubs}
 :::

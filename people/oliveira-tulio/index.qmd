@@ -3,11 +3,11 @@ title: &TITLE Tulio de Oliveira
 last: de Oliveira
 first: Tulio
 people_group: "stellenbosch"
-group: "capacitadores"
+group: "consorcio"
 email: tulio@sun.ac.za
 education:
   - Graduação | Ciências Biológicas, Universidade Federal do Rio Grande do Sul (UFRGS) <br> Mestrado | Nelson R Mandela School of Medicine, África do Sul <br> Doutorado | Nelson R Mandela School of Medicine, África do Sul
-subtitle: "Consultor para Análise e Interpretação de Dados"
+subtitle: "Diretor do CERI (Centre for Epidemic Response and Innovation) | Stellenbosch University"
 description: "Pesquisador colaborador"
 image: avatar.png
 listing:
@@ -53,14 +53,14 @@ about:
 
 O Prof. Tulio de Oliveira é diretor do Centre for Epidemic Response and Innovation (CERI) e da KwaZulu-Natal Research Innovation and Sequencing Platform (KRISP). Ele é professor de Bioinformática na Universidade de Stellenbosch e atua no College of Health Sciences da Universidade de KwaZulu-Natal (UKZN). Com uma carreira acadêmica destacada, foi bolsista Marie Curie na Universidade de Oxford e Newton Advanced Fellow no Wellcome Trust Sanger Institute. Seu trabalho se concentra no uso da bioinformática para entender e combater vírus e epidemias globais.
 
-## Education
+## Formação
 {{< meta education >}}
 
 <br>
 
 :::
 
-## {{< meta first >}}'s Group Publications
+## Publicações
 
 :::{#pubs}
 :::

@@ -1,0 +1,44 @@
+---
+title: &TITLE Jody Phelan
+last: Phelan
+first: Jody
+people_group: "revigen"
+group: "consorcio"
+subtitle: "Bioinformática e genômica de patógenos | London School of Hygiene & Tropical Medicine (LSHTM), Reino Unido"
+description: ""
+image: avatar.jpg
+listing:
+  id: pubs
+  template: ../../_ejs/publications-people.ejs
+  contents:
+    - "../../../publications/**/*.qmd"
+    - "!../../../publications/_template/"
+  sort: "pub_number desc"
+  filter-ui: true
+  include:
+    author: *TITLE
+  fields: [publication, title, categories, image, date, author]
+page-layout: full
+about:
+  id: about
+  template: trestles
+  image-shape: round
+  image: avatar.jpg
+---
+
+<hr>
+
+:::{#about}
+
+<div style="text-align: justify">
+
+Jody Phelan é pesquisador da London School of Hygiene & Tropical Medicine (LSHTM), onde desenvolve ferramentas de bioinformática para genômica de patógenos, como o TB-Profiler e o NTM-Profiler. Na REVIGEN, apoia as capacitações e as análises de dados genômicos.
+
+</div>
+
+:::
+
+## Publicações
+
+:::{#pubs}
+:::

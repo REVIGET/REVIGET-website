@@ -3,7 +3,7 @@ title: &TITLE Abhinav Sharma
 last: Sharma
 first: Abhinav
 people_group: "stellenbosch"
-group: "capacitadores"
+group: "reviget"
 email: abhinavsharma@sun.ac.za
 education:
   - PhD Candidate | Bioinformática, Stellenbosch University
@@ -53,14 +53,14 @@ about:
 
 Abhinav Sharma é um Bioinformata e candidato a PhD na Stellenbosch University, com especialização no desenvolvimento de ferramentas para análise de dados de sequenciamento de *M. tuberculosis* por técnicas de Machine Learning. Ele também é membro ativo das comunidades Nextflow e nf-core, e dedica-se a programas de capacitação em países de baixa e média renda para aprimorar a pesquisa e o diagnóstico.
 
-## Education
+## Formação
 {{< meta education >}}
 
 <br>
 
 :::
 
-## {{< meta first >}}'s Group Publications
+## Publicações
 
 :::{#pubs}
 :::

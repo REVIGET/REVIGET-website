@@ -3,7 +3,7 @@ title: &TITLE Leonardo Bruno Paz Ferreira Barreto
 last: Barreto
 first: Leonardo Bruno Paz Ferreira
 people_group: "riodejaneiro"
-group: "colaboradores"
+group: "pesquisadores"
 email: leonardo.barreto@ini.fiocruz.br
 education:
   - Graduação | Farmácia com Habilitação em Bioquímica: Análises Clínicas, Universidade Federal do Rio de Janeiro (UFRJ) <br> Mestrado | Pesquisa Clínica em Doenças Infecciosas, Instituto Nacional de Infectologia Evandro Chagas (INI) - FIOCRUZ
@@ -45,14 +45,14 @@ about:
 <div style="text-align: justify">
 Leonardo Bruno Paz Ferreira Barreto é graduado em Farmácia com Habilitação em Bioquímica pela Universidade Federal do Rio de Janeiro (UFRJ), com mestrado em Pesquisa Clínica em Doenças Infecciosas pelo Instituto Nacional de Infectologia Evandro Chagas (INI) - FIOCRUZ. Ele tem experiência na área de Microbiologia Clínica com ênfase em Micobactérias e também atua na área de Gestão da Qualidade em laboratórios de análises clínicas. Atualmente, é Tecnologista em Saúde Pública no Laboratório de Bacteriologia e Bioensaios do INI - FIOCRUZ, realizando atividades de diagnóstico laboratorial e pesquisas clínicas, com ênfase em bioensaios para atividade antimicrobiana.
 
-## Education
+## Formação
 {{< meta education >}}
 
 <br>
 
 :::
 
-## {{< meta first >}}'s Group Publications
+## Publicações
 
 :::{#pubs}
 :::

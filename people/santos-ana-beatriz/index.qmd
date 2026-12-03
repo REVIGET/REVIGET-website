@@ -1,0 +1,44 @@
+---
+title: &TITLE Ana Beatriz Henrique dos Santos
+last: Santos
+first: Ana Beatriz
+people_group: "revigen"
+group: "equipe"
+subtitle: "Mestranda | Análise de dados epidemiológicos da tuberculose"
+description: ""
+image: avatar.jpg
+listing:
+  id: pubs
+  template: ../../_ejs/publications-people.ejs
+  contents:
+    - "../../../publications/**/*.qmd"
+    - "!../../../publications/_template/"
+  sort: "pub_number desc"
+  filter-ui: true
+  include:
+    author: *TITLE
+  fields: [publication, title, categories, image, date, author]
+page-layout: full
+about:
+  id: about
+  template: trestles
+  image-shape: round
+  image: avatar.jpg
+---
+
+<hr>
+
+:::{#about}
+
+<div style="text-align: justify">
+
+Ana Beatriz é mestranda e trabalha com a análise de bancos de dados de vigilância, como o SINAN e o SITE-TB, aplicada ao monitoramento da tuberculose.
+
+</div>
+
+:::
+
+## Publicações
+
+:::{#pubs}
+:::

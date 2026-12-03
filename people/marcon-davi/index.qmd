@@ -3,7 +3,7 @@ title: &TITLE Davi Josué Marcon
 last: Marcon
 first: Davi Josué
 people_group: "graduate"
-group: "para"
+group: "equipe"
 email: davijosuemarcon@gmail.com
 education:
   - Graduação | Biotecnologia, Universidade Federal do Pará <br> Mestrado e Doutorado (em andamento) | Biologia Parasitária na Amazônia, Universidade do Estado do Pará
@@ -54,14 +54,14 @@ about:
 
 Davi é Biotecnologista graduado pela Universidade Federal do Pará (UFPA), mestre e atualmente doutorando no Programa de Pós-Graduação em Biologia Parasitária na Amazônia pela Universidade do Estado do Pará (UEPA). Com foco em epidemiologia genômica, seus principais interesses incluem a busca por variantes de resistência, especialmente para novas drogas anti-TB, simulação computacional de proteínas e computação de alto desempenho utilizando pipelines desenvolvidos em Nextflow. Davi possui experiência em projetos de metagenômica e genômica, voltados para a análise de perfis de resistência, mineração de compostos de interesse biotecnológico e estudos de transmissão e perfis epidemiológicos.
 
-## Education
+## Formação
 {{< meta education >}}
 
 <br>
 
 :::
 
-## {{< meta first >}}'s Group Publications
+## Publicações
 
 :::{#pubs}
 :::

@@ -3,7 +3,7 @@ title: &TITLE Carlos Augusto Abreu Alberio
 last: Alberio
 first: Carlos Augusto Abreu
 people_group: "para"
-group: "para"
+group: "pesquisadores"
 email: alberio@ufpa.br
 education:
   - Doutor em Doenças Tropicais (UFPA) <br> Especialista em Pneumologia e Tisiologia (UNIFESP) <br> Médico (UFPA)
@@ -52,14 +52,14 @@ about:
 <div style="text-align: justify">
 Carlos é Médico Pneumologista e Tisiologista, Professor Adjunto I na UFPA e Consultor em Análise de Dados Clínicos. Também é preceptor de internato médico e das Residências Médicas em Pneumologia, Clínica Médica e Infectologia no Hospital Universitário João de Barros Barreto (UFPA/EBSERH).
 
-## Education
+## Formação
 {{< meta education >}}
 
 <br>
 
 :::
 
-## {{< meta first >}}'s Group Publications
+## Publicações
 
 :::{#pubs}
 :::

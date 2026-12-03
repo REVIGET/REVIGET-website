@@ -3,7 +3,7 @@ title: &TITLE José Anderson Monteiro Pantoja
 last: Monteiro Pantoja
 first: José Anderson
 people_group: "student"
-group: "para"
+group: "equipe"
 email: monteiropantoja954@gmail.com
 education:
   - Graduação | Ciências Biológicas, Universidade do Estado do Pará (UEPA) <br> Mestrado (em andamento) | Biologia Parasitária na Amazônia, Universidade do Estado do Pará
@@ -54,14 +54,14 @@ about:
 
 José é biólogo e mestrando no Programa de Pós-Graduação em Biologia Parasitária na Amazônia da Universidade do Estado do Pará (UEPA). Foi bolsista de iniciação científica no Instituto Evandro Chagas (IEC). Possui experiência em análise de dados epidemiológicos, com foco na epidemiologia da tuberculose e das micobactérias não tuberculosas.
 
-## Education
+## Formação
 {{< meta education >}}
 
 <br>
 
 :::
 
-## {{< meta first >}}'s Group Publications
+## Publicações
 
 :::{#pubs}
 :::
