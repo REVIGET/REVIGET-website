@@ -66,5 +66,6 @@ format:
     link-external-newwindow: true
     date-format: "MMM YYYY"
     smooth-scroll: true
+    include-after-body: _includes/traduzir.html
     resources:
       - images
