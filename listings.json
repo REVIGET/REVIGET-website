@@ -4,127 +4,39 @@
     "items": []
   },
   {
-    "listing": "/publications/index.html",
+    "listing": "/people/warren-rob/index.html",
     "items": []
   },
   {
-    "listing": "/people/suffys-philip/index.html",
+    "listing": "/people/sharma-abhinav/index.html",
     "items": []
   },
   {
-    "listing": "/people/santos-danna/index.html",
+    "listing": "/people/sancho-soraya/index.html",
     "items": []
   },
   {
-    "listing": "/people/ribeiro-layana/index.html",
+    "listing": "/people/quaresma-ana/index.html",
     "items": []
   },
   {
-    "listing": "/people/pereira-felicidade/index.html",
+    "listing": "/people/pantoja-jose/index.html",
     "items": []
   },
   {
-    "listing": "/people/oliveira-tulio/index.html",
+    "listing": "/people/oliveira-erivelton/index.html",
     "items": []
   },
   {
-    "listing": "/people/nardy-vanessa/index.html",
+    "listing": "/people/monteiro-lucia/index.html",
     "items": []
   },
   {
-    "listing": "/people/marcon-davi/index.html",
+    "listing": "/people/lourenco-cristina/index.html",
     "items": []
   },
   {
-    "listing": "/people/lima-karla/index.html",
-    "items": []
-  },
-  {
-    "listing": "/people/jesus-hendor/index.html",
-    "items": []
-  },
-  {
-    "listing": "/people/guimaraes-ricardo/index.html",
-    "items": []
-  },
-  {
-    "listing": "/people/gomez-marcela/index.html",
-    "items": []
-  },
-  {
-    "listing": "/people/furlaneto-ismari/index.html",
-    "items": []
-  },
-  {
-    "listing": "/people/ferreira-adriana/index.html",
-    "items": []
-  },
-  {
-    "listing": "/people/dias-emilly/index.html",
-    "items": []
-  },
-  {
-    "listing": "/people/brito-alex/index.html",
-    "items": []
-  },
-  {
-    "listing": "/people/bessa-theolis/index.html",
-    "items": []
-  },
-  {
-    "listing": "/people/barreto-leonardo/index.html",
-    "items": []
-  },
-  {
-    "listing": "/people/amador-emmily/index.html",
-    "items": []
-  },
-  {
-    "listing": "/dmref/publications/index.html",
-    "items": []
-  },
-  {
-    "listing": "/dmref/people/index.html",
-    "items": []
-  },
-  {
-    "listing": "/instituicoes/index.html",
-    "items": []
-  },
-  {
-    "listing": "/people/alberio-carlos/index.html",
-    "items": []
-  },
-  {
-    "listing": "/people/andrade-valnete/index.html",
-    "items": []
-  },
-  {
-    "listing": "/people/barros-rafaella/index.html",
-    "items": []
-  },
-  {
-    "listing": "/people/brasil-thiago/index.html",
-    "items": []
-  },
-  {
-    "listing": "/people/costa-emilyn/index.html",
-    "items": []
-  },
-  {
-    "listing": "/people/duarte-tonya/index.html",
-    "items": []
-  },
-  {
-    "listing": "/people/frota-cristiane/index.html",
-    "items": []
-  },
-  {
-    "listing": "/people/gabriel-ingrid/index.html",
-    "items": []
-  },
-  {
-    "listing": "/people/gouveia-maria/index.html",
+    "listing": "/people/junior-walter/index.html",
     "items": []
   },
   {
@@ -168,39 +80,127 @@
     ]
   },
   {
-    "listing": "/people/junior-walter/index.html",
+    "listing": "/people/gouveia-maria/index.html",
     "items": []
   },
   {
-    "listing": "/people/lourenco-cristina/index.html",
+    "listing": "/people/gabriel-ingrid/index.html",
     "items": []
   },
   {
-    "listing": "/people/monteiro-lucia/index.html",
+    "listing": "/people/frota-cristiane/index.html",
     "items": []
   },
   {
-    "listing": "/people/oliveira-erivelton/index.html",
+    "listing": "/people/duarte-tonya/index.html",
     "items": []
   },
   {
-    "listing": "/people/pantoja-jose/index.html",
+    "listing": "/people/costa-emilyn/index.html",
     "items": []
   },
   {
-    "listing": "/people/quaresma-ana/index.html",
+    "listing": "/people/brasil-thiago/index.html",
     "items": []
   },
   {
-    "listing": "/people/sancho-soraya/index.html",
+    "listing": "/people/barros-rafaella/index.html",
     "items": []
   },
   {
-    "listing": "/people/sharma-abhinav/index.html",
+    "listing": "/people/andrade-valnete/index.html",
     "items": []
   },
   {
-    "listing": "/people/warren-rob/index.html",
+    "listing": "/people/alberio-carlos/index.html",
+    "items": []
+  },
+  {
+    "listing": "/instituicoes/index.html",
+    "items": []
+  },
+  {
+    "listing": "/dmref/people/index.html",
+    "items": []
+  },
+  {
+    "listing": "/dmref/publications/index.html",
+    "items": []
+  },
+  {
+    "listing": "/people/amador-emmily/index.html",
+    "items": []
+  },
+  {
+    "listing": "/people/barreto-leonardo/index.html",
+    "items": []
+  },
+  {
+    "listing": "/people/bessa-theolis/index.html",
+    "items": []
+  },
+  {
+    "listing": "/people/brito-alex/index.html",
+    "items": []
+  },
+  {
+    "listing": "/people/dias-emilly/index.html",
+    "items": []
+  },
+  {
+    "listing": "/people/ferreira-adriana/index.html",
+    "items": []
+  },
+  {
+    "listing": "/people/furlaneto-ismari/index.html",
+    "items": []
+  },
+  {
+    "listing": "/people/gomez-marcela/index.html",
+    "items": []
+  },
+  {
+    "listing": "/people/guimaraes-ricardo/index.html",
+    "items": []
+  },
+  {
+    "listing": "/people/jesus-hendor/index.html",
+    "items": []
+  },
+  {
+    "listing": "/people/lima-karla/index.html",
+    "items": []
+  },
+  {
+    "listing": "/people/marcon-davi/index.html",
+    "items": []
+  },
+  {
+    "listing": "/people/nardy-vanessa/index.html",
+    "items": []
+  },
+  {
+    "listing": "/people/oliveira-tulio/index.html",
+    "items": []
+  },
+  {
+    "listing": "/people/pereira-felicidade/index.html",
+    "items": []
+  },
+  {
+    "listing": "/people/ribeiro-layana/index.html",
+    "items": []
+  },
+  {
+    "listing": "/people/santos-danna/index.html",
+    "items": []
+  },
+  {
+    "listing": "/people/suffys-philip/index.html",
+    "items": []
+  },
+  {
+    "listing": "/publications/index.html",
     "items": []
   }
 ]

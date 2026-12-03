@@ -2,275 +2,520 @@
   {
     "objectID": "sites/index.html",
     "href": "sites/index.html",
-    "title": "Conheça os locais de estudo do REVIGET",
+    "title": "Conheça os locais de estudo da REVIGEN",
     "section": "",
-    "text": "No matching items"
+    "text": "Nenhum item correspondente"
   },
   {
-    "objectID": "publications/index.html",
-    "href": "publications/index.html",
-    "title": "Publicações",
+    "objectID": "revigen/index.html",
+    "href": "revigen/index.html",
+    "title": "Participe da REVIGEN",
     "section": "",
-    "text": "Vigilância genômica de tuberculose extensivamente resistente no Pará\nMarcon DJ, Sharma A, Souza AB, Barros RB, Andrade VDGD, Guimarães RJPS, Lima LNG, Monteiro LHMT, Quaresma AJPG, Ribeiro LR, Suffys PN, Warren RM, Alberio CAA, Lima KVB, Conceição EC. Comprehensive genomic surveillance reveals transmission profiles of extensively drug-resistant tuberculosis cases in Pará, Brazil. Frontiers in Microbiology. 2025.\nEste estudo descreve perfis de transmissão de casos de tuberculose extensivamente resistente no Pará, destacando o papel da vigilância genômica na compreensão da disseminação de cepas de alto impacto em saúde pública.\n🔗 Acesse o artigo\n\n\n\n\n\nProtocolo da rede REVIGET para vigilância epidemiológico-genômica da tuberculose\nConceição EC, Lima KVB, Frota CC, Bessa TCB, Ferreira AA, Sharma A, Marcon DJ, Ribeiro LR, Souza AB, Santos DKC, Alberio CAA, Guimarães RJPS, Furlaneto IP, Freitas LEO, Amador EO, Jesus HNR, Barreto LBPF, Lourenço MCS, de Oliveira T, Warren RM, e consórcio REVIGET. Consolidation of a genomic epidemiological surveillance network for tuberculosis (REVIGET) in northern and northeastern Brazil: a study protocol. Frontiers in Public Health. 2025.\nEste protocolo apresenta a consolidação da rede REVIGET no Norte e Nordeste do Brasil, integrando vigilância genômica, dados epidemiológicos e fortalecimento institucional para apoiar o controle da tuberculose e a tomada de decisão em saúde pública.\n🔗 Acesse o artigo :::"
+    "text": "Quer acompanhar ou participar das atividades da Rede REVIGEN? Veja abaixo as formas de se conectar com a rede. Para conhecer o projeto, acesse O que é a REVIGEN?."
   },
   {
-    "objectID": "publications/index.html#produção-científica",
-    "href": "publications/index.html#produção-científica",
-    "title": "Publicações",
+    "objectID": "revigen/index.html#entre-no-nosso-radar",
+    "href": "revigen/index.html#entre-no-nosso-radar",
+    "title": "Participe da REVIGEN",
+    "section": "Entre no nosso radar!",
+    "text": "Entre no nosso radar!\n\n\n\n📢 Gostou da palestra?\nQueremos contar com a sua presença nos próximos encontros e compartilhar mais sobre as iniciativas da REVIGEN.\nPreencha o formulário para:\n\ngarantir sua participação em futuras atividades;\nreceber conteúdos exclusivos;\nsaber mais sobre a pós-graduação REVIGEN.\n\n📝 Formulário 1: Frequência e Radar | 🔗 Acesse aqui"
+  },
+  {
+    "objectID": "revigen/index.html#turma-especial-de-pós-graduação-mestradodoutorado",
+    "href": "revigen/index.html#turma-especial-de-pós-graduação-mestradodoutorado",
+    "title": "Participe da REVIGEN",
+    "section": "Turma Especial de Pós-Graduação (Mestrado/Doutorado)",
+    "text": "Turma Especial de Pós-Graduação (Mestrado/Doutorado)\n\n\n\n✅ Consulta pública de interesse encerrada\nA Rede REVIGEN realizou uma consulta pública de interesse para mapear profissionais que desejam participar de uma Turma Especial de Pós-Graduação (Mestrado ou Doutorado). A turma será vinculada ao Programa de Pós-Graduação em Biologia Parasitária na Amazônia (PPGBPA - UEPA/IEC) e é voltada a profissionais de instituições de saúde, principalmente das regiões Norte e Nordeste do Brasil.\nO prazo para preenchimento encerrou em 06/05/2026. Obrigado a todos que responderam!\n📢 O edital do processo seletivo será divulgado em Novidades e nas redes sociais da REVIGEN."
+  },
+  {
+    "objectID": "people/warren-rob/index.html#education",
+    "href": "people/warren-rob/index.html#education",
+    "title": "Robin Warren",
+    "section": "Education",
+    "text": "Education\nDoutorado | Bioquímica, Universidade de Cape Town (1995)\n\n:::"
+  },
+  {
+    "objectID": "people/warren-rob/index.html#s-group-publications",
+    "href": "people/warren-rob/index.html#s-group-publications",
+    "title": "Robin Warren",
+    "section": "Robin’s Group Publications",
+    "text": "Robin’s Group Publications\n\n\n    \n      \n      \n    \n\n\n    \nNenhum item correspondente"
+  },
+  {
+    "objectID": "people/sharma-abhinav/index.html#education",
+    "href": "people/sharma-abhinav/index.html#education",
+    "title": "Abhinav Sharma",
+    "section": "Education",
+    "text": "Education\nPhD Candidate | Bioinformática, Stellenbosch University\n\n:::"
+  },
+  {
+    "objectID": "people/sharma-abhinav/index.html#s-group-publications",
+    "href": "people/sharma-abhinav/index.html#s-group-publications",
+    "title": "Abhinav Sharma",
+    "section": "Abhinav’s Group Publications",
+    "text": "Abhinav’s Group Publications\n\n\n    \n      \n      \n    \n\n\n    \nNenhum item correspondente"
+  },
+  {
+    "objectID": "people/sancho-soraya/index.html#education",
+    "href": "people/sancho-soraya/index.html#education",
+    "title": "Soraya de Oliveira Sancho",
+    "section": "Education",
+    "text": "Education\nGraduação | Engenharia de Alimentos, Universidade Federal do Ceará (UFC)  Especialização | Vigilância Sanitária de Alimentos, Universidade Estadual do Ceará (UECE)  Mestrado | Tecnologia de Alimentos, Universidade Federal do Ceará (UFC)  Doutorado | Biotecnologia, Rede Nordeste de Biotecnologia (Renorbio) - UFC  Pós-doutorado | Biotecnologia, Universidade Federal do Ceará (UFC)  Pós-doutorado | Tecnologia de Alimentos, Universidade Federal do Ceará (UFC)  Pós-doutorado | Ciência e Tecnologia de Alimentos, Universidade Federal do Ceará (UFC)\n\n:::"
+  },
+  {
+    "objectID": "people/sancho-soraya/index.html#s-group-publications",
+    "href": "people/sancho-soraya/index.html#s-group-publications",
+    "title": "Soraya de Oliveira Sancho",
+    "section": "Soraya de Oliveira’s Group Publications",
+    "text": "Soraya de Oliveira’s Group Publications\n\n\n    \n      \n      \n    \n\n\n    \nNenhum item correspondente"
+  },
+  {
+    "objectID": "people/quaresma-ana/index.html#education",
+    "href": "people/quaresma-ana/index.html#education",
+    "title": "Ana Judith Pires Garcia Quaresma",
+    "section": "Education",
+    "text": "Education\nMestrado | Biologia Parasitária na Amazônia, Universidade do Estado do Pará  Graduação | Farmácia, Centro Universitário do Estado do Pará  Especialização | Análises Clínicas com Ênfase no Diagnóstico de Doenças Tropicais, Universidade Federal do Pará\n\n:::"
+  },
+  {
+    "objectID": "people/quaresma-ana/index.html#s-group-publications",
+    "href": "people/quaresma-ana/index.html#s-group-publications",
+    "title": "Ana Judith Pires Garcia Quaresma",
+    "section": "Ana Judith’s Group Publications",
+    "text": "Ana Judith’s Group Publications\n\n\n    \n      \n      \n    \n\n\n    \nNenhum item correspondente"
+  },
+  {
+    "objectID": "people/pantoja-jose/index.html#education",
+    "href": "people/pantoja-jose/index.html#education",
+    "title": "José Anderson Monteiro Pantoja",
+    "section": "Education",
+    "text": "Education\nGraduação (em andamento) | Ciências Biológicas, Universidade do Estado do Pará (UEPA)\n\n:::"
+  },
+  {
+    "objectID": "people/pantoja-jose/index.html#s-group-publications",
+    "href": "people/pantoja-jose/index.html#s-group-publications",
+    "title": "José Anderson Monteiro Pantoja",
+    "section": "José Anderson’s Group Publications",
+    "text": "José Anderson’s Group Publications\n\n\n    \n      \n      \n    \n\n\n    \nNenhum item correspondente"
+  },
+  {
+    "objectID": "people/oliveira-erivelton/index.html#education",
+    "href": "people/oliveira-erivelton/index.html#education",
+    "title": "Erivelton Oliveira",
+    "section": "Education",
+    "text": "Education\nGraduação em Farmácia e Bioquímica (Universidade Federal da Bahia)  Especialização em Saúde Coletiva (ISC/UFBA)  Sanitarista (ESPBA)  Mestrado (Fiocruz/Bahia)\n\n:::"
+  },
+  {
+    "objectID": "people/oliveira-erivelton/index.html#s-group-publications",
+    "href": "people/oliveira-erivelton/index.html#s-group-publications",
+    "title": "Erivelton Oliveira",
+    "section": "Erivelton’s Group Publications",
+    "text": "Erivelton’s Group Publications\n\n\n    \n      \n      \n    \n\n\n    \nNenhum item correspondente"
+  },
+  {
+    "objectID": "people/monteiro-lucia/index.html#education",
+    "href": "people/monteiro-lucia/index.html#education",
+    "title": "Lúcia Helena Martins Tavares Monteiro",
+    "section": "Education",
+    "text": "Education\nGraduação em Medicina  Pós-graduação em Saúde Pública  Mestrado em Epidemiologia\n\n:::"
+  },
+  {
+    "objectID": "people/monteiro-lucia/index.html#s-group-publications",
+    "href": "people/monteiro-lucia/index.html#s-group-publications",
+    "title": "Lúcia Helena Martins Tavares Monteiro",
+    "section": "Lúcia Helena Martins Tavares’s Group Publications",
+    "text": "Lúcia Helena Martins Tavares’s Group Publications\n\n\n    \n      \n      \n    \n\n\n    \nNenhum item correspondente"
+  },
+  {
+    "objectID": "people/lourenco-cristina/index.html#education",
+    "href": "people/lourenco-cristina/index.html#education",
+    "title": "Maria Cristina da Silva Lourenço",
+    "section": "Education",
+    "text": "Education\nGraduação | Farmácia, Universidade Federal do Rio de Janeiro (UFRJ) (1977)  Mestrado  Microbiologia, Universidade Federal do Rio de Janeiro (UFRJ) (1998)  Especialização | Microbiologia Clínica, Universidade Federal do Rio de Janeiro (UFRJ)\n\n:::"
+  },
+  {
+    "objectID": "people/lourenco-cristina/index.html#maria-cristinas-group-publications",
+    "href": "people/lourenco-cristina/index.html#maria-cristinas-group-publications",
+    "title": "Maria Cristina da Silva Lourenço",
+    "section": "Maria Cristina’s Group Publications",
+    "text": "Maria Cristina’s Group Publications\n\n\n    \n      \n      \n    \n\n\n    \nNenhum item correspondente"
+  },
+  {
+    "objectID": "people/junior-walter/index.html#education",
+    "href": "people/junior-walter/index.html#education",
+    "title": "Walter André Junior",
+    "section": "Education",
+    "text": "Education\nFarmácia e Bioquímica (Universidade XYZ)  Especializações em Docência no Ensino Superior, Análises Clínicas, Sexologia, Citologia Clínica e Farmácia Hospitalar\n\n:::"
+  },
+  {
+    "objectID": "people/junior-walter/index.html#s-group-publications",
+    "href": "people/junior-walter/index.html#s-group-publications",
+    "title": "Walter André Junior",
+    "section": "Walter André’s Group Publications",
+    "text": "Walter André’s Group Publications\n\n\n    \n      \n      \n    \n\n\n    \nNenhum item correspondente"
+  },
+  {
+    "objectID": "people/index.html",
+    "href": "people/index.html",
+    "title": "Quem somos?",
     "section": "",
-    "text": "Vigilância genômica de tuberculose extensivamente resistente no Pará\nMarcon DJ, Sharma A, Souza AB, Barros RB, Andrade VDGD, Guimarães RJPS, Lima LNG, Monteiro LHMT, Quaresma AJPG, Ribeiro LR, Suffys PN, Warren RM, Alberio CAA, Lima KVB, Conceição EC. Comprehensive genomic surveillance reveals transmission profiles of extensively drug-resistant tuberculosis cases in Pará, Brazil. Frontiers in Microbiology. 2025.\nEste estudo descreve perfis de transmissão de casos de tuberculose extensivamente resistente no Pará, destacando o papel da vigilância genômica na compreensão da disseminação de cepas de alto impacto em saúde pública.\n🔗 Acesse o artigo\n\n\n\n\n\nProtocolo da rede REVIGET para vigilância epidemiológico-genômica da tuberculose\nConceição EC, Lima KVB, Frota CC, Bessa TCB, Ferreira AA, Sharma A, Marcon DJ, Ribeiro LR, Souza AB, Santos DKC, Alberio CAA, Guimarães RJPS, Furlaneto IP, Freitas LEO, Amador EO, Jesus HNR, Barreto LBPF, Lourenço MCS, de Oliveira T, Warren RM, e consórcio REVIGET. Consolidation of a genomic epidemiological surveillance network for tuberculosis (REVIGET) in northern and northeastern Brazil: a study protocol. Frontiers in Public Health. 2025.\nEste protocolo apresenta a consolidação da rede REVIGET no Norte e Nordeste do Brasil, integrando vigilância genômica, dados epidemiológicos e fortalecimento institucional para apoiar o controle da tuberculose e a tomada de decisão em saúde pública.\n🔗 Acesse o artigo :::"
+    "text": "Karla Valéria Batista Lima\n            \n\n            \n              Coordenadora Geral da REVIGEN e do REVIGET\n            \n\n              \n\n                \n                  Doutora em Genética e Biologia Molecular (UFPA)  Mestre em Farmacologia de Produtos Naturais (UFPA)  Graduada em Farmácia (UFPA) | 1994.\n                  \n\n              \n\n          \n        \n      \n\n    \n\n    \n\n\n\n\nNenhum item correspondente"
   },
   {
-    "objectID": "people/suffys-philip/index.html#education",
-    "href": "people/suffys-philip/index.html#education",
-    "title": "Philip Noel Suffys",
+    "objectID": "people/index.html#coordenação-geral",
+    "href": "people/index.html#coordenação-geral",
+    "title": "Quem somos?",
+    "section": "",
+    "text": "Karla Valéria Batista Lima\n            \n\n            \n              Coordenadora Geral da REVIGEN e do REVIGET\n            \n\n              \n\n                \n                  Doutora em Genética e Biologia Molecular (UFPA)  Mestre em Farmacologia de Produtos Naturais (UFPA)  Graduada em Farmácia (UFPA) | 1994.\n                  \n\n              \n\n          \n        \n      \n\n    \n\n    \n\n\n\n\nNenhum item correspondente"
+  },
+  {
+    "objectID": "people/index.html#capacitadores",
+    "href": "people/index.html#capacitadores",
+    "title": "Quem somos?",
+    "section": "Capacitadores 🇿🇦 🇧🇷 🇮🇳",
+    "text": "Capacitadores 🇿🇦 🇧🇷 🇮🇳\n\n\n\n\n  \n\n    \n\n    \n\n      \n        \n\n          \n            \n          \n\n          \n\n            \n              Emilyn Costa Conceição\n            \n\n            \n              Vice-coordenadora da REVIGEN. Capacitadora em WGS e Análise de Dados.\n            \n\n              \n\n                \n                  Doutorado em Microbiologia | Universidade Federal do Rio de Janeiro e Universidade Paris-Sud  Mestrado em Doenças Infecciosas | Universidade Estadual do Pará)  Graduada em Bióloga | Universidade Federal do Pará\n                  \n\n              \n\n          \n        \n      \n\n    \n\n    \n\n    \n\n      \n        \n\n          \n            \n          \n\n          \n\n            \n              Abhinav Sharma\n            \n\n            \n              Capacitador em WGS (Bioinformática) e Análise de Dados\n            \n\n              \n\n                \n                  PhD Candidate | Bioinformática, Stellenbosch University\n                  \n\n              \n\n          \n        \n      \n\n    \n\n    \n\n    \n\n      \n        \n\n          \n            \n          \n\n          \n\n            \n              Robin Warren\n            \n\n            \n              Consultor para Análise e Interpretação de Dados\n            \n\n              \n\n                \n                  Doutorado | Bioquímica, Universidade de Cape Town (1995)\n                  \n\n              \n\n          \n        \n      \n\n    \n\n    \n\n    \n\n      \n        \n\n          \n            \n          \n\n          \n\n            \n              Tulio de Oliveira\n            \n\n            \n              Consultor para Análise e Interpretação de Dados\n            \n\n              \n\n                \n                  Graduação | Ciências Biológicas, Universidade Federal do Rio Grande do Sul (UFRGS)  Mestrado | Nelson R Mandela School of Medicine, África do Sul  Doutorado | Nelson R Mandela School of Medicine, África do Sul\n                  \n\n              \n\n          \n        \n      \n\n    \n\n    \n\n\n\n\nNenhum item correspondente"
+  },
+  {
+    "objectID": "people/index.html#amazonas",
+    "href": "people/index.html#amazonas",
+    "title": "Quem somos?",
+    "section": "Amazonas 🇧🇷",
+    "text": "Amazonas 🇧🇷\n\n\n\n\n  \n\n    \n\n    \n\n      \n        \n\n          \n            \n          \n\n          \n\n            \n              Walter André Junior\n            \n\n            \n              Farmacêutico-Bioquímico | Laboratório Central de Saúde Pública do Amazonas\n            \n\n              \n\n                \n                  Farmácia e Bioquímica (Universidade XYZ)  Especializações em Docência no Ensino Superior, Análises Clínicas, Sexologia, Citologia Clínica e Farmácia Hospitalar\n                  \n\n              \n\n          \n        \n      \n\n    \n\n    \n\n\n\n\nNenhum item correspondente"
+  },
+  {
+    "objectID": "people/index.html#para",
+    "href": "people/index.html#para",
+    "title": "Quem somos?",
+    "section": "Para 🇧🇷",
+    "text": "Para 🇧🇷\n\n\n\n\n  \n\n    \n\n    \n\n      \n        \n\n          \n            \n          \n\n          \n\n            \n              Alex Brito\n            \n\n            \n              Técnico em sequenciamento e Doutorando\n            \n\n              \n\n                \n                  Doutorado em andamento | PPG-BPA-IEC  Mestrado | PPG-BPA-IEC  Graduação | Universidade Federal do Pará, 1998  Especialização | Análises Clínicas com Ênfase no Diagnóstico Laboratorial de Doenças Tropicais, UFPA, 2005  Especialização | Gestão de Assistência Farmacêutica, UFSC, 2012\n                  \n\n              \n\n          \n        \n      \n\n    \n\n    \n\n    \n\n      \n        \n\n          \n            \n          \n\n          \n\n            \n              Carlos Augusto Abreu Alberio\n            \n\n            \n              Consultor e Médico Pneumologista | Universidade Federal do Pará\n            \n\n              \n\n                \n                  Doutor em Doenças Tropicais (UFPA)  Especialista em Pneumologia e Tisiologia (UNIFESP)  Médico (UFPA)\n                  \n\n              \n\n          \n        \n      \n\n    \n\n    \n\n    \n\n      \n        \n\n          \n            \n          \n\n          \n\n            \n              Danna Karen Corrêa dos Santos\n            \n\n            \n              Graduanda em Biomedicina | Instituto Evandro Chagas\n            \n\n              \n\n                \n                  Graduação (em andamento) | Biomedicina, Universidade do Estado do Pará (UEPA)\n                  \n\n              \n\n          \n        \n      \n\n    \n\n    \n\n    \n\n      \n        \n\n          \n            \n          \n\n          \n\n            \n              Davi Josué Marcon\n            \n\n            \n              Mestrando em Biologia Parasitária na Amazônia | Universidade do Estado do Pará\n            \n\n              \n\n                \n                  Graduação | Biotecnologia, Universidade Federal do Pará  Mestrado (em andamento) | Biologia Parasitária na Amazônia, Universidade do Estado do Pará\n                  \n\n              \n\n          \n        \n      \n\n    \n\n    \n\n    \n\n      \n        \n\n          \n            \n          \n\n          \n\n            \n              Emilly Gabriele Ribeiro Dias\n            \n\n            \n              Pesquisadora em epidemiologia da tuberculose e analista de bigdata\n            \n\n              \n\n                \n                  Biomédica (Universidade da Amazônia)  Mestrado e Doutorado (em andamento) em Biologia Parasitária na Amazônia (Universidade do Estado do Pará/IEC)\n                  \n\n              \n\n          \n        \n      \n\n    \n\n    \n\n    \n\n      \n        \n\n          \n            \n          \n\n          \n\n            \n              Emmily Oliveira Amador\n            \n\n            \n              Doutoranda em Biologia Parasitária na Amazônia, UEPA | Docente\n            \n\n              \n\n                \n                  Graduação | Farmácia, Universidade da Amazônia  Mestrado | Biologia Parasitária na Amazônia, Universidade do Estado do Pará\n                  \n\n              \n\n          \n        \n      \n\n    \n\n    \n\n    \n\n      \n        \n\n          \n            \n          \n\n          \n\n            \n              Ismari Perini Furlaneto\n            \n\n            \n              Docente do curso de medicina do Centro Universitário do Estado do Pará\n            \n\n              \n\n                \n                  Doutorado em Biologia Parasitária na Amazônia (Universidade do Estado do Pará/Instituto Evandro Chagas)  Mestrado em Doenças Tropicais (Universidade Federal do Pará)  Especialização em Educação em Saúde (Faculdade de Medicina da Universidade de São Paulo)  Bacharelado em Farmácia (Centro Universitário do Estado do Pará)\n                  \n\n              \n\n          \n        \n      \n\n    \n\n    \n\n    \n\n      \n        \n\n          \n            \n          \n\n          \n\n            \n              José Anderson Monteiro Pantoja\n            \n\n            \n              Graduando em Ciências Biológicas | Instituto Evandro Chagas\n            \n\n              \n\n                \n                  Graduação (em andamento) | Ciências Biológicas, Universidade do Estado do Pará (UEPA)\n                  \n\n              \n\n          \n        \n      \n\n    \n\n    \n\n    \n\n      \n        \n\n          \n            \n          \n\n          \n\n            \n              Layana Rufino Ribeiro\n            \n\n            \n              Mestranda em Epidemiologia e Vigilância em Saúde e bolsista REVIGET\n            \n\n              \n\n                \n                  Graduação | Ciências Biológicas, Universidade do Estado do Pará  Mestrado (em andamento) | Programa de Pós-graduação em Epidemiologia e Vigilância em Saúde, Instituto Evandro Chagas\n                  \n\n              \n\n          \n        \n      \n\n    \n\n    \n\n    \n\n      \n        \n\n          \n            \n          \n\n          \n\n            \n              Lúcia Helena Martins Tavares Monteiro\n            \n\n            \n              Consultora do estado do Pará no projeto REVIGET\n            \n\n              \n\n                \n                  Graduação em Medicina  Pós-graduação em Saúde Pública  Mestrado em Epidemiologia\n                  \n\n              \n\n          \n        \n      \n\n    \n\n    \n\n    \n\n      \n        \n\n          \n            \n          \n\n          \n\n            \n              Maria Isabel Montoril Gouveia\n            \n\n            \n              Mestranda em Epidemiologia e Vigilância em Saúde | Instituto Evandro Chagas\n            \n\n              \n\n                \n                  Graduação | Ciências Biológicas, Universidade do Estado do Pará (UEPA)  Mestrado (em andamento) | Epidemiologia e Vigilância em Saúde, Instituto Evandro Chagas (IEC)\n                  \n\n              \n\n          \n        \n      \n\n    \n\n    \n\n    \n\n      \n        \n\n          \n            \n          \n\n          \n\n            \n              Rafaella Bonfim Barros\n            \n\n            \n              Responsável pelo setor de Micobactérias no Laboratório Central do Estado do Pará (LACEN-PA)\n            \n\n              \n\n                \n                  Farmácia com Habilitação em Bioquímica (Centro Universitário do Estado do Pará)  Especialização em Toxicologia (Universidade Federal do Pará)  Especialização em Atenção Farmacêutica (Centro Universitário do Estado do Pará)\n                  \n\n              \n\n          \n        \n      \n\n    \n\n    \n\n    \n\n      \n        \n\n          \n            \n          \n\n          \n\n            \n              Ricardo José de Paula Souza e Guimarães\n            \n\n            \n              Tecnologista em Geoprocessamento no projeto REVIGET\n            \n\n              \n\n                \n                  Ciências Biológicas (Universidade de Taubaté)  Especialização em Informática na Saúde (UFRN)  Mestrado em Sensoriamento Remoto (INPE)  Doutorado em Biomedicina (Instituto de Ensino e Pesquisa da Santa Casa de Belo Horizonte)  Pós-doutorado em Ciências da Saúde (Instituto René Rachou/Fiocruz-MG)\n                  \n\n              \n\n          \n        \n      \n\n    \n\n    \n\n    \n\n      \n        \n\n          \n            \n          \n\n          \n\n            \n              Valnete das Graças Dantas Andrade\n            \n\n            \n              Consultora do LACEN-PA no projeto REVIGET\n            \n\n              \n\n                \n                  Farmácia (UFPA)  MBA em Gestão de Negócios-Saúde (FGV)  Especialista em Biossegurança para Laboratório de Saúde Pública (ENSP-FIOCRUZ)  Especialista em Gestão Pública (Centro Universitário Toledo)\n                  \n\n              \n\n          \n        \n      \n\n    \n\n    \n\n\n\n\nNenhum item correspondente"
+  },
+  {
+    "objectID": "people/index.html#ceara",
+    "href": "people/index.html#ceara",
+    "title": "Quem somos?",
+    "section": "Ceara 🇧🇷",
+    "text": "Ceara 🇧🇷\n\n\n\n\n  \n\n    \n\n    \n\n      \n        \n\n          \n            \n          \n\n          \n\n            \n              Thiago Pinto Brasil\n            \n\n            \n              Mestre em Patologia | Universidade Federal do Ceará\n            \n\n              \n\n                \n                  Bacharelado | Biomedicina, Centro Universitário Christus (Unichristus)  Especialização | Microbiologia Clínica, Centro Universitário Christus (Unichristus)  Mestrado | Patologia, Faculdade de Medicina, Universidade Federal do Ceará (UFC)\n                  \n\n              \n\n          \n        \n      \n\n    \n\n    \n\n    \n\n      \n        \n\n          \n            \n          \n\n          \n\n            \n              Soraya de Oliveira Sancho\n            \n\n            \n              Pós-doutora em Biotecnologia | Universidade Federal do Ceará\n            \n\n              \n\n                \n                  Graduação | Engenharia de Alimentos, Universidade Federal do Ceará (UFC)  Especialização | Vigilância Sanitária de Alimentos, Universidade Estadual do Ceará (UECE)  Mestrado | Tecnologia de Alimentos, Universidade Federal do Ceará (UFC)  Doutorado | Biotecnologia, Rede Nordeste de Biotecnologia (Renorbio) - UFC  Pós-doutorado | Biotecnologia, Universidade Federal do Ceará (UFC)  Pós-doutorado | Tecnologia de Alimentos, Universidade Federal do Ceará (UFC)  Pós-doutorado | Ciência e Tecnologia de Alimentos, Universidade Federal do Ceará (UFC)\n                  \n\n              \n\n          \n        \n      \n\n    \n\n    \n\n\n\n\nNenhum item correspondente"
+  },
+  {
+    "objectID": "people/index.html#bahia",
+    "href": "people/index.html#bahia",
+    "title": "Quem somos?",
+    "section": "Bahia 🇧🇷",
+    "text": "Bahia 🇧🇷\n\n\n\n\n  \n\n    \n\n    \n\n      \n        \n\n          \n            \n          \n\n          \n\n            \n              Marcela Kelly Astete Gómez\n            \n\n            \n              Especialista em Biologia Molecular e Sequenciamento de Nova Geração\n            \n\n              \n\n                \n                  Graduação | Biomedicina, Universidade Tiradentes (UNIT), Aracaju, Sergipe (2003)  Especialização | Citogenética Humana, Universidade Católica do Salvador (UCSAL) (2007)  Mestrado | Biotecnologia em Saúde e Medicina Investigativa (PgBSMI), Fundação Oswaldo Cruz (FIOCRUZ-BA) (2011)\n                  \n\n              \n\n          \n        \n      \n\n    \n\n    \n\n    \n\n      \n        \n\n          \n            \n          \n\n          \n\n            \n              Tonya Azevedo Duarte\n            \n\n            \n              Professora Associada | UFBA\n            \n\n              \n\n                \n                  Graduação em Medicina Veterinária, Universidade Federal da Bahia (UFBA)  Mestrado em Patologia Experimental, Universidade Federal da Bahia (UFBA)  Doutorado em Ciências, Universidade Federal do Rio de Janeiro (UFRJ)\n                  \n\n              \n\n          \n        \n      \n\n    \n\n    \n\n    \n\n      \n        \n\n          \n            \n          \n\n          \n\n            \n              Ingrid Pimentel Silva Gabriel\n            \n\n            \n              Biomédica | Grupo de Pesquisa Clínica Fiocruz em Tuberculose\n            \n\n              \n\n                \n                  Graduação em Biomedicina, União Metropolitana de Educação e Cultura (UNIME)\n                  \n\n              \n\n          \n        \n      \n\n    \n\n    \n\n    \n\n      \n        \n\n          \n            \n          \n\n          \n\n            \n              Vanessa Brandão Nardy\n            \n\n            \n              Analista Clínica | LACEN-BA\n            \n\n              \n\n                \n                  Graduação em Ciências Biológicas, Universidade Estadual do Sudoeste da Bahia  Mestrado em Biotecnologia em Saúde e Medicina Investigativa, Fundação Oswaldo Cruz (FIOCRUZ)\n                  \n\n              \n\n          \n        \n      \n\n    \n\n    \n\n    \n\n      \n        \n\n          \n            \n          \n\n          \n\n            \n              Erivelton Oliveira\n            \n\n            \n              Farmacêutico Bioquímico | LACEN-BA\n            \n\n              \n\n                \n                  Graduação em Farmácia e Bioquímica (Universidade Federal da Bahia)  Especialização em Saúde Coletiva (ISC/UFBA)  Sanitarista (ESPBA)  Mestrado (Fiocruz/Bahia)\n                  \n\n              \n\n          \n        \n      \n\n    \n\n    \n\n    \n\n      \n        \n\n          \n            \n          \n\n          \n\n            \n              Felicidade Mota Pereira\n            \n\n            \n              Farmacêutica Bioquímica | LACEN-BA\n            \n\n              \n\n                \n                  Graduação em Farmácia e Bioquímica  Doutorado em Ciências com ênfase em Biotecnologia em Saúde e Medicina Investigativa (Fiocruz-Bahia)\n                  \n\n              \n\n          \n        \n      \n\n    \n\n    \n\n    \n\n      \n        \n\n          \n            \n          \n\n          \n\n            \n              Hendor Neves Ribeiro de Jesus\n            \n\n            \n              Pesquisador em Genômica e Bioinformática | Fiocruz\n            \n\n              \n\n                \n                  Bacharel em Biotecnologia (Universidade Federal da Bahia)  Mestrado em Bioquímica e Biologia Molecular (Universidade Federal da Bahia)  Doutorado em Bioquímica e Biologia Molecular (Universidade Federal da Bahia)\n                  \n\n              \n\n          \n        \n      \n\n    \n\n    \n\n\n\n\nNenhum item correspondente"
+  },
+  {
+    "objectID": "people/index.html#coordenação-regional",
+    "href": "people/index.html#coordenação-regional",
+    "title": "Quem somos?",
+    "section": "Coordenação Regional 🇧🇷",
+    "text": "Coordenação Regional 🇧🇷\n\n\n\n\n  \n\n    \n\n    \n\n      \n        \n\n          \n            \n          \n\n          \n\n            \n              Adriana Ayden Ferreira\n            \n\n            \n              Levantamento e processamento de amostras, obtenção de dados e liberação de diagnósticos\n            \n\n              \n\n                \n                  Farmácia com habilitação em Bioquímica (Universidade Federal do Amazonas)  Especialista em Epidemiologia Aplicada aos Serviços do SUS (Fiocruz)\n                  \n\n              \n\n          \n        \n      \n\n    \n\n    \n\n    \n\n      \n        \n\n          \n            \n          \n\n          \n\n            \n              Cristiane Cunha Frota\n            \n\n            \n              Professora Titular | Universidade Federal do Ceará\n            \n\n              \n\n                \n                  Graduação | Farmácia e Análises Clínicas, Universidade Federal do Ceará (UFC)  Mestrado | Patologia, Universidade Federal do Ceará (UFC)  Doutorado | Micobactérias, University College London - National Institute for Medical Research\n                  \n\n              \n\n          \n        \n      \n\n    \n\n    \n\n    \n\n      \n        \n\n          \n            \n          \n\n          \n\n            \n              Theolis Costa Barbosa Bessa\n            \n\n            \n              Tecnologista em Saúde Pública | Instituto Gonçalo Moniz - Fiocruz\n            \n\n              \n\n                \n                  Bióloga (Universidade Federal da Bahia)  Mestrado em Imunologia (Universidade Federal da Bahia)  Doutorado em Patologia Humana (Universidade Federal da Bahia)\n                  \n\n              \n\n          \n        \n      \n\n    \n\n    \n\n\n\n\nNenhum item correspondente"
+  },
+  {
+    "objectID": "people/index.html#rio-de-janeiro",
+    "href": "people/index.html#rio-de-janeiro",
+    "title": "Quem somos?",
+    "section": "Rio de Janeiro 🇧🇷",
+    "text": "Rio de Janeiro 🇧🇷\n\n\n\n\n  \n\n    \n\n    \n\n      \n        \n\n          \n            \n          \n\n          \n\n            \n              Leonardo Bruno Paz Ferreira Barreto\n            \n\n            \n              Tecnologista em Saúde Pública e Especialista em Micobactérias\n            \n\n              \n\n                \n                  [object Object]\n                  \n\n              \n\n          \n        \n      \n\n    \n\n    \n\n    \n\n      \n        \n\n          \n            \n          \n\n          \n\n            \n              Maria Cristina da Silva Lourenço\n            \n\n            \n              Pesquisadora em Saúde e Diretora do Laboratório de Bacteriologia e Bioensaios do INI\n            \n\n              \n\n                \n                  Graduação | Farmácia, Universidade Federal do Rio de Janeiro (UFRJ) (1977)  Mestrado  Microbiologia, Universidade Federal do Rio de Janeiro (UFRJ) (1998)  Especialização | Microbiologia Clínica, Universidade Federal do Rio de Janeiro (UFRJ)\n                  \n\n              \n\n          \n        \n      \n\n    \n\n    \n\n    \n\n      \n        \n\n          \n            \n          \n\n          \n\n            \n              Philip Noel Suffys\n            \n\n            \n              Chefe do Laboratório de Biologia Molecular Aplicada em Micobactérias (LABMAM) do Instituto Oswaldo Cruz da Fiocruz\n            \n\n              \n\n                \n                  Graduação | Biologia, Rijksuniversiteit te Gent (1985)  Doutorado | Biologia Molecular, Rijksuniversiteit te Gent (1989)\n                  \n\n              \n\n          \n        \n      \n\n    \n\n    \n\n\n\n\nNenhum item correspondente"
+  },
+  {
+    "objectID": "people/gouveia-maria/index.html#education",
+    "href": "people/gouveia-maria/index.html#education",
+    "title": "Maria Isabel Montoril Gouveia",
     "section": "Education",
-    "text": "Education\nGraduação | Biologia, Rijksuniversiteit te Gent (1985)  Doutorado | Biologia Molecular, Rijksuniversiteit te Gent (1989)\n\n:::"
+    "text": "Education\nGraduação | Ciências Biológicas, Universidade do Estado do Pará (UEPA)  Mestrado (em andamento) | Epidemiologia e Vigilância em Saúde, Instituto Evandro Chagas (IEC)\n\n:::"
   },
   {
-    "objectID": "people/suffys-philip/index.html#s-group-publications",
-    "href": "people/suffys-philip/index.html#s-group-publications",
-    "title": "Philip Noel Suffys",
-    "section": "Philip Noel’s Group Publications",
-    "text": "Philip Noel’s Group Publications\n\n\n    \n      \n      \n    \n\n\n    \nNo matching items"
+    "objectID": "people/gouveia-maria/index.html#s-group-publications",
+    "href": "people/gouveia-maria/index.html#s-group-publications",
+    "title": "Maria Isabel Montoril Gouveia",
+    "section": "Maria Isabel Montoril’s Group Publications",
+    "text": "Maria Isabel Montoril’s Group Publications\n\n\n    \n      \n      \n    \n\n\n    \nNenhum item correspondente"
   },
   {
-    "objectID": "people/santos-danna/index.html#education",
-    "href": "people/santos-danna/index.html#education",
-    "title": "Danna Karen Corrêa dos Santos",
+    "objectID": "people/gabriel-ingrid/index.html#education",
+    "href": "people/gabriel-ingrid/index.html#education",
+    "title": "Ingrid Pimentel Silva Gabriel",
     "section": "Education",
-    "text": "Education\nGraduação (em andamento) | Biomedicina, Universidade do Estado do Pará (UEPA)\n\n:::"
+    "text": "Education\nGraduação em Biomedicina, União Metropolitana de Educação e Cultura (UNIME)\n\n:::"
   },
   {
-    "objectID": "people/santos-danna/index.html#s-group-publications",
-    "href": "people/santos-danna/index.html#s-group-publications",
-    "title": "Danna Karen Corrêa dos Santos",
-    "section": "Danna Karen’s Group Publications",
-    "text": "Danna Karen’s Group Publications\n\n\n    \n      \n      \n    \n\n\n    \nNo matching items"
+    "objectID": "people/gabriel-ingrid/index.html#s-group-publications",
+    "href": "people/gabriel-ingrid/index.html#s-group-publications",
+    "title": "Ingrid Pimentel Silva Gabriel",
+    "section": "Ingrid Pimentel Silva’s Group Publications",
+    "text": "Ingrid Pimentel Silva’s Group Publications\n\n\n    \n      \n      \n    \n\n\n    \nNenhum item correspondente"
   },
   {
-    "objectID": "people/ribeiro-layana/index.html#education",
-    "href": "people/ribeiro-layana/index.html#education",
-    "title": "Layana Rufino Ribeiro",
+    "objectID": "people/frota-cristiane/index.html#education",
+    "href": "people/frota-cristiane/index.html#education",
+    "title": "Cristiane Cunha Frota",
     "section": "Education",
-    "text": "Education\nGraduação | Ciências Biológicas, Universidade do Estado do Pará  Mestrado (em andamento) | Programa de Pós-graduação em Epidemiologia e Vigilância em Saúde, Instituto Evandro Chagas\n\n:::"
+    "text": "Education\nGraduação | Farmácia e Análises Clínicas, Universidade Federal do Ceará (UFC)  Mestrado | Patologia, Universidade Federal do Ceará (UFC)  Doutorado | Micobactérias, University College London - National Institute for Medical Research\n\n:::"
   },
   {
-    "objectID": "people/ribeiro-layana/index.html#s-group-publications",
-    "href": "people/ribeiro-layana/index.html#s-group-publications",
-    "title": "Layana Rufino Ribeiro",
-    "section": "Layana’s Group Publications",
-    "text": "Layana’s Group Publications\n\n\n    \n      \n      \n    \n\n\n    \nNo matching items"
+    "objectID": "people/frota-cristiane/index.html#s-group-publications",
+    "href": "people/frota-cristiane/index.html#s-group-publications",
+    "title": "Cristiane Cunha Frota",
+    "section": "Cristiane Cunha’s Group Publications",
+    "text": "Cristiane Cunha’s Group Publications\n\n\n    \n      \n      \n    \n\n\n    \nNenhum item correspondente"
   },
   {
-    "objectID": "people/pereira-felicidade/index.html#education",
-    "href": "people/pereira-felicidade/index.html#education",
-    "title": "Felicidade Mota Pereira",
+    "objectID": "people/duarte-tonya/index.html#education",
+    "href": "people/duarte-tonya/index.html#education",
+    "title": "Tonya Azevedo Duarte",
     "section": "Education",
-    "text": "Education\nGraduação em Farmácia e Bioquímica  Doutorado em Ciências com ênfase em Biotecnologia em Saúde e Medicina Investigativa (Fiocruz-Bahia)\n\n:::"
+    "text": "Education\nGraduação em Medicina Veterinária, Universidade Federal da Bahia (UFBA)  Mestrado em Patologia Experimental, Universidade Federal da Bahia (UFBA)  Doutorado em Ciências, Universidade Federal do Rio de Janeiro (UFRJ)\n\n:::"
   },
   {
-    "objectID": "people/pereira-felicidade/index.html#s-group-publications",
-    "href": "people/pereira-felicidade/index.html#s-group-publications",
-    "title": "Felicidade Mota Pereira",
-    "section": "Felicidade Mota’s Group Publications",
-    "text": "Felicidade Mota’s Group Publications\n\n\n    \n      \n      \n    \n\n\n    \nNo matching items"
+    "objectID": "people/duarte-tonya/index.html#s-group-publications",
+    "href": "people/duarte-tonya/index.html#s-group-publications",
+    "title": "Tonya Azevedo Duarte",
+    "section": "Tonya Azevedo’s Group Publications",
+    "text": "Tonya Azevedo’s Group Publications\n\n\n    \n      \n      \n    \n\n\n    \nNenhum item correspondente"
   },
   {
-    "objectID": "people/oliveira-tulio/index.html#education",
-    "href": "people/oliveira-tulio/index.html#education",
-    "title": "Tulio de Oliveira",
+    "objectID": "people/costa-emilyn/index.html#education",
+    "href": "people/costa-emilyn/index.html#education",
+    "title": "Emilyn Costa Conceição",
     "section": "Education",
-    "text": "Education\nGraduação | Ciências Biológicas, Universidade Federal do Rio Grande do Sul (UFRGS)  Mestrado | Nelson R Mandela School of Medicine, África do Sul  Doutorado | Nelson R Mandela School of Medicine, África do Sul\n\n:::"
+    "text": "Education\nDoutorado em Microbiologia | Universidade Federal do Rio de Janeiro e Universidade Paris-Sud  Mestrado em Doenças Infecciosas | Universidade Estadual do Pará)  Graduada em Bióloga | Universidade Federal do Pará\n\n:::"
   },
   {
-    "objectID": "people/oliveira-tulio/index.html#s-group-publications",
-    "href": "people/oliveira-tulio/index.html#s-group-publications",
-    "title": "Tulio de Oliveira",
-    "section": "Tulio’s Group Publications",
-    "text": "Tulio’s Group Publications\n\n\n    \n      \n      \n    \n\n\n    \nNo matching items"
+    "objectID": "people/costa-emilyn/index.html#s-group-publications",
+    "href": "people/costa-emilyn/index.html#s-group-publications",
+    "title": "Emilyn Costa Conceição",
+    "section": "Emilyn’s Group Publications",
+    "text": "Emilyn’s Group Publications\n\n\n    \n      \n      \n    \n\n\n    \nNenhum item correspondente"
   },
   {
-    "objectID": "people/nardy-vanessa/index.html#education",
-    "href": "people/nardy-vanessa/index.html#education",
-    "title": "Vanessa Brandão Nardy",
+    "objectID": "people/brasil-thiago/index.html#education",
+    "href": "people/brasil-thiago/index.html#education",
+    "title": "Thiago Pinto Brasil",
     "section": "Education",
-    "text": "Education\nGraduação em Ciências Biológicas, Universidade Estadual do Sudoeste da Bahia  Mestrado em Biotecnologia em Saúde e Medicina Investigativa, Fundação Oswaldo Cruz (FIOCRUZ)\n\n:::"
+    "text": "Education\nBacharelado | Biomedicina, Centro Universitário Christus (Unichristus)  Especialização | Microbiologia Clínica, Centro Universitário Christus (Unichristus)  Mestrado | Patologia, Faculdade de Medicina, Universidade Federal do Ceará (UFC)\n\n:::"
   },
   {
-    "objectID": "people/nardy-vanessa/index.html#s-group-publications",
-    "href": "people/nardy-vanessa/index.html#s-group-publications",
-    "title": "Vanessa Brandão Nardy",
-    "section": "Vanessa Brandão’s Group Publications",
-    "text": "Vanessa Brandão’s Group Publications\n\n\n    \n      \n      \n    \n\n\n    \nNo matching items"
+    "objectID": "people/brasil-thiago/index.html#thiago-pinto-brasils-group-publications",
+    "href": "people/brasil-thiago/index.html#thiago-pinto-brasils-group-publications",
+    "title": "Thiago Pinto Brasil",
+    "section": "Thiago Pinto Brasil’s Group Publications",
+    "text": "Thiago Pinto Brasil’s Group Publications\n\n\n    \n      \n      \n    \n\n\n    \nNenhum item correspondente"
   },
   {
-    "objectID": "people/marcon-davi/index.html#education",
-    "href": "people/marcon-davi/index.html#education",
-    "title": "Davi Josué Marcon",
+    "objectID": "people/barros-rafaella/index.html#education",
+    "href": "people/barros-rafaella/index.html#education",
+    "title": "Rafaella Bonfim Barros",
     "section": "Education",
-    "text": "Education\nGraduação | Biotecnologia, Universidade Federal do Pará  Mestrado (em andamento) | Biologia Parasitária na Amazônia, Universidade do Estado do Pará\n\n:::"
+    "text": "Education\nFarmácia com Habilitação em Bioquímica (Centro Universitário do Estado do Pará)  Especialização em Toxicologia (Universidade Federal do Pará)  Especialização em Atenção Farmacêutica (Centro Universitário do Estado do Pará)\n\n:::"
   },
   {
-    "objectID": "people/marcon-davi/index.html#s-group-publications",
-    "href": "people/marcon-davi/index.html#s-group-publications",
-    "title": "Davi Josué Marcon",
-    "section": "Davi Josué’s Group Publications",
-    "text": "Davi Josué’s Group Publications\n\n\n    \n      \n      \n    \n\n\n    \nNo matching items"
+    "objectID": "people/barros-rafaella/index.html#s-group-publications",
+    "href": "people/barros-rafaella/index.html#s-group-publications",
+    "title": "Rafaella Bonfim Barros",
+    "section": "Rafaella Bonfim’s Group Publications",
+    "text": "Rafaella Bonfim’s Group Publications\n\n\n    \n      \n      \n    \n\n\n    \nNenhum item correspondente"
   },
   {
-    "objectID": "people/lima-karla/index.html#education",
-    "href": "people/lima-karla/index.html#education",
-    "title": "Karla Valéria Batista Lima",
+    "objectID": "people/andrade-valnete/index.html#education",
+    "href": "people/andrade-valnete/index.html#education",
+    "title": "Valnete das Graças Dantas Andrade",
     "section": "Education",
-    "text": "Education\nDoutora em Genética e Biologia Molecular (UFPA)  Mestre em Farmacologia de Produtos Naturais (UFPA)  Graduada em Farmácia (UFPA) | 1994.\n\n:::"
+    "text": "Education\nFarmácia (UFPA)  MBA em Gestão de Negócios-Saúde (FGV)  Especialista em Biossegurança para Laboratório de Saúde Pública (ENSP-FIOCRUZ)  Especialista em Gestão Pública (Centro Universitário Toledo)\n\n:::"
   },
   {
-    "objectID": "people/lima-karla/index.html#s-group-publications",
-    "href": "people/lima-karla/index.html#s-group-publications",
-    "title": "Karla Valéria Batista Lima",
-    "section": "Karla’s Group Publications",
-    "text": "Karla’s Group Publications\n\n\n    \n      \n      \n    \n\n\n    \nNo matching items"
+    "objectID": "people/andrade-valnete/index.html#s-group-publications",
+    "href": "people/andrade-valnete/index.html#s-group-publications",
+    "title": "Valnete das Graças Dantas Andrade",
+    "section": "Valnete’s Group Publications",
+    "text": "Valnete’s Group Publications\n\n\n    \n      \n      \n    \n\n\n    \nNenhum item correspondente"
   },
   {
-    "objectID": "people/jesus-hendor/index.html#education",
-    "href": "people/jesus-hendor/index.html#education",
-    "title": "Hendor Neves Ribeiro de Jesus",
+    "objectID": "people/alberio-carlos/index.html#education",
+    "href": "people/alberio-carlos/index.html#education",
+    "title": "Carlos Augusto Abreu Alberio",
     "section": "Education",
-    "text": "Education\nBacharel em Biotecnologia (Universidade Federal da Bahia)  Mestrado em Bioquímica e Biologia Molecular (Universidade Federal da Bahia)  Doutorado em Bioquímica e Biologia Molecular (Universidade Federal da Bahia)\n\n:::"
+    "text": "Education\nDoutor em Doenças Tropicais (UFPA)  Especialista em Pneumologia e Tisiologia (UNIFESP)  Médico (UFPA)\n\n:::"
   },
   {
-    "objectID": "people/jesus-hendor/index.html#s-group-publications",
-    "href": "people/jesus-hendor/index.html#s-group-publications",
-    "title": "Hendor Neves Ribeiro de Jesus",
-    "section": "Hendor Neves’s Group Publications",
-    "text": "Hendor Neves’s Group Publications\n\n\n    \n      \n      \n    \n\n\n    \nNo matching items"
+    "objectID": "people/alberio-carlos/index.html#s-group-publications",
+    "href": "people/alberio-carlos/index.html#s-group-publications",
+    "title": "Carlos Augusto Abreu Alberio",
+    "section": "Carlos Augusto Abreu’s Group Publications",
+    "text": "Carlos Augusto Abreu’s Group Publications\n\n\n    \n      \n      \n    \n\n\n    \nNenhum item correspondente"
   },
   {
-    "objectID": "people/guimaraes-ricardo/index.html#education",
-    "href": "people/guimaraes-ricardo/index.html#education",
-    "title": "Ricardo José de Paula Souza e Guimarães",
-    "section": "Education",
-    "text": "Education\nCiências Biológicas (Universidade de Taubaté)  Especialização em Informática na Saúde (UFRN)  Mestrado em Sensoriamento Remoto (INPE)  Doutorado em Biomedicina (Instituto de Ensino e Pesquisa da Santa Casa de Belo Horizonte)  Pós-doutorado em Ciências da Saúde (Instituto René Rachou/Fiocruz-MG)\n\n:::"
+    "objectID": "instituicoes/index.html",
+    "href": "instituicoes/index.html",
+    "title": "Quais são as instituições da REVIGEN?",
+    "section": "",
+    "text": "A REVIGEN é um consórcio nacional e internacional de pesquisa, ensino e vigilância em saúde. A rede está em consolidação: novas instituições brasileiras serão incluídas ao longo do projeto.\n\nConsórcio coordenador\n\nInstituto Evandro Chagas (IEC/SVSA/MS), Ananindeua, Pará, Brasil — instituição proponente e coordenadora.\nUniversidade do Estado do Pará (UEPA), Belém, Pará, Brasil — Programa de Pós-Graduação em Biologia Parasitária na Amazônia (PPGBPA), em parceria com o IEC.\nStellenbosch University, Cidade do Cabo, África do Sul:\n\nCentre for Epidemic Response and Innovation (CERI), School for Data Science and Computational Thinking — Prof. Tulio de Oliveira e Dra. Emilyn Costa Conceição;\nTuberculosis Genomics (TBG), Division of Molecular Biology and Human Genetics, Faculty of Medicine and Health Sciences — Prof. Rob Warren.\n\n\n\n\nParceiro internacional\n\nLondon School of Hygiene & Tropical Medicine (LSHTM), Londres, Reino Unido — Dr. Jody Phelan.\n\n\n\nInstituições brasileiras da rede (em consolidação)\nA REVIGEN parte das instituições que construíram a Rede REVIGET:\n\nLaboratório Central do Amazonas.\nLaboratório Central da Bahia.\nLaboratório Central do Ceará.\nLaboratório Central do Pará.\nFundação Oswaldo Cruz, Instituto Gonçalo Moniz, Salvador, Bahia, Brasil.\nFundação Oswaldo Cruz, Instituto Nacional de Infectologia, Rio de Janeiro, Rio de Janeiro, Brasil.\nFundação Oswaldo Cruz, Instituto Oswaldo Cruz, Rio de Janeiro, Rio de Janeiro, Brasil.\nUniversidade Federal do Ceará, Fortaleza, Ceará, Brasil.\nUniversidade Federal do Pará, Hospital Universitário João de Barros Barreto, Belém, Pará, Brasil.\nSecretaria do Estado do Pará, Belém, Pará, Brasil.\n\n\n\n\n\n\n\n\n\n\n\nNenhum item correspondente"
   },
   {
-    "objectID": "people/guimaraes-ricardo/index.html#s-group-publications",
-    "href": "people/guimaraes-ricardo/index.html#s-group-publications",
-    "title": "Ricardo José de Paula Souza e Guimarães",
-    "section": "Ricardo José de Paula’s Group Publications",
-    "text": "Ricardo José de Paula’s Group Publications\n\n\n    \n      \n      \n    \n\n\n    \nNo matching items"
+    "objectID": "eventos/index.html",
+    "href": "eventos/index.html",
+    "title": "EVENTOS de Capacitação E DISSEMINACAO CIENTÍFICA",
+    "section": "",
+    "text": "Webinário - Dia Mudial de Combate à Tuberculose 31 de março de 2025: Link para a gravação do evento (em andamento).\nTreinamento continuado computacional em Bionformática - 24 encontros online - em andamento."
   },
   {
-    "objectID": "people/gomez-marcela/index.html#education",
-    "href": "people/gomez-marcela/index.html#education",
-    "title": "Marcela Kelly Astete Gómez",
-    "section": "Education",
-    "text": "Education\nGraduação | Biomedicina, Universidade Tiradentes (UNIT), Aracaju, Sergipe (2003)  Especialização | Citogenética Humana, Universidade Católica do Salvador (UCSAL) (2007)  Mestrado | Biotecnologia em Saúde e Medicina Investigativa (PgBSMI), Fundação Oswaldo Cruz (FIOCRUZ-BA) (2011)\n\n:::"
+    "objectID": "eventos/index.html#ano-2025",
+    "href": "eventos/index.html#ano-2025",
+    "title": "EVENTOS de Capacitação E DISSEMINACAO CIENTÍFICA",
+    "section": "",
+    "text": "Webinário - Dia Mudial de Combate à Tuberculose 31 de março de 2025: Link para a gravação do evento (em andamento).\nTreinamento continuado computacional em Bionformática - 24 encontros online - em andamento."
   },
   {
-    "objectID": "people/gomez-marcela/index.html#s-group-publications",
-    "href": "people/gomez-marcela/index.html#s-group-publications",
-    "title": "Marcela Kelly Astete Gómez",
-    "section": "Marcela Kelly’s Group Publications",
-    "text": "Marcela Kelly’s Group Publications\n\n\n    \n      \n      \n    \n\n\n    \nNo matching items"
+    "objectID": "eventos/index.html#ano-2024",
+    "href": "eventos/index.html#ano-2024",
+    "title": "EVENTOS de Capacitação E DISSEMINACAO CIENTÍFICA",
+    "section": "ANO 2024",
+    "text": "ANO 2024\n\nESTADO DO AMAZONAS\nPeríodo: 11 a 14 de novembro de 2024. Feriado no dia 15.\nDia do Workshop: 11 de novembro de 2024, das 08:30 às 12:00.\nLocal do workshop: Av. Torquato Tapajós, 4.010 - Col. Santo Antônio, Manaus - AM (Auditório da Fundação de Vigilância em Saúde).\nLocal laboratorial: LACEN-PA: Rua Emílio Moreira 528, Centro, Manaus-AM, 69020-040.\nLocal Bioinformática: EDUCAR-AM.\nCronograma das atividades:\n\n\n\n\n\n\n\n\n\nDia\nPeríodo\nAtividade\nFacilitador\n\n\n\n\n1\nManhã\nWorkshop REVIGET: Enfrentamento da tuberculose e micobacterioses no SUS com tecnologias de NGS.  08:30–09:00: Credenciamento (MSc. Alex Brito, MSc. Abhinav Sharma)  09:00–09:10: Abertura (Dra. Adriana Ayden)  09:10–09:30: Mesa (Dr. Marco de Oliveira)  09:30–09:45: P1 “O Projeto Consolidação da REVIGET N/NE” (Dra. Karla Lima)  09:45–10:00: P2 “Situação da Tuberculose no Brasil e no Amazonas” (Dr. Maurício Ogusku)  10:00–10:20: P3 “Diagnóstico de Micobactérias e Tecnologias de NGS” (Dra. Emilyn Costa)  10:20–10:50: Coffee-Break  10:50–11:15: P4 “Acelerando o fluxo de diagnóstico por WGS” (Dra. Emilyn Costa)  11:15–11:45: Q&A (Dra. Adriana Ayden & mesa)  11:45–12:00: Encerramento (Dra. Adriana Ayden, Dra. Karla Lima)\nGrupo REVIGET e convidados\n\n\n\nTarde\nInativação, extração do DNA micobacteriano e controle de qualidade.\nEmilyn\n\n\n2\nManhã\nNormalização do DNA e início do preparo de biblioteca.\nEmilyn\n\n\n\nTarde\nContinuação do preparo de biblioteca.\nEmilyn\n\n\n3\nManhã\nFinalização do preparo de biblioteca e controle de qualidade.\nEmilyn\n\n\n\nTarde\nInício do sequenciamento; introdução a computadores.\nEmilyn\n\n\n4\nManhã\nPipelines e sessão interativa no Gitpod; Pipeline MAGMA no Gitpod.\nAbhinav\n\n\n\nTarde\nExecução do Pipeline MAGMA na plataforma Seqera; interpretação de resultados.\nAbhinav\n\n\n5\nManhã/Tarde\nFERIADO – Atividade social: visita ao centro histórico de Manaus e ao Teatro Amazonas.\nTodos\n\n\n\n\n\n\nESTADO DO CEARÁ\nPeríodo: 18 a 22 de novembro de 2024. Feriado no dia 20.\nDia do Workshop: 21 de novembro de 2024, das 08:30 às 12:00.\nLocal do workshop: Auditório da Escola de Saúde Pública, Av. Antônio Justa, 3161 – Meireles, Fortaleza – CE.\nLocal laboratorial: Lacen-Ceará, Av. Barão de Studart, 2405 – Dionísio Torres, Fortaleza – CE.\nLocal computacional: 1º dia: Escola de Saúde Pública; 2º dia: Sala de aula do Programa de Pós‑graduação em Patologia, Dep. de Patologia e Medicina Legal, FM-UFC.\n\n\n\n\n\n\n\n\n\nDia\nPeríodo\nAtividade\nFacilitador\n\n\n\n\n1\nManhã\nInativação da bactéria, extração do DNA micobacteriano e controle de qualidade; Normalização do DNA e início do preparo de biblioteca.\nEmilyn\n\n\n\nTarde\nContinuação do preparo de biblioteca.\nEmilyn\n\n\n2\nManhã\nContinuação do preparo de biblioteca.\nEmilyn\n\n\n\nTarde\nFinalização do preparo de biblioteca e controle de qualidade; início do sequenciamento.\nEmilyn\n\n\n3\nManhã\nWorkshop REVIGET:  08:30–09:00: Credenciamento (MSc. Alex Brito, MSc. Thiago Brasil)  09:00–09:10: Abertura (Dra. Cristiane Frota)  09:10–09:30: Mesa (Dra. Cristiane Frota)  09:30–09:45: P1 “Consolidação da REVIGET N/NE” (Dra. Cristiane Frota)  09:45–10:00: P2 “Situação da Tuberculose no Brasil e no Ceará” (Dr. Carlos Garcia Filho)  10:00–10:20: P3 “Diagnóstico de Micobactérias e Tecnologias de NGS” (Dra. Emilyn Costa)  10:20–10:50: Coffee-Break  10:50–11:15: P4 “Acelerando o fluxo de diagnóstico por WGS” (Dra. Emilyn Costa)  11:15–11:45: Q&A (Dra. Cristiane Frota & mesa)  11:45–12:00: Encerramento (Dra. Cristiane Frota)\nGrupo REVIGET e convidados\n\n\n\nTarde\nInício aos computadores; Pipeline MAGMA no Gitpod e Google Cloud.\nAbhinav\n\n\n4\nManhã\nPipeline MAGMA no Google Cloud pela plataforma Seqera.\nAbhinav\n\n\n\nTarde\nInterpretação dos resultados de MAGMA.\nAbhinav / Emilyn\n\n\n\n\n\n\nESTADO DO PARÁ\nPeríodo: 25 a 29 de novembro de 2024.\nDia do Workshop: 29 de novembro de 2024, das 08:30 às 12:00.\nLocal do workshop & Treinamento Laboratorial: Av. Augusto Montenegro, 524 – Parque Guajará, Belém‑PA (Auditório LACEN‑PA).\n\n\n\n\n\n\n\n\n\nDia\nPeríodo\nAtividade\nFacilitador\n\n\n\n\n25\nManhã\nInativação, extração do DNA micobacteriano e controle de qualidade.\nDavi e Alex\n\n\n26\nManhã\nNormalização do DNA e início do preparo de biblioteca (tagmentação, limpeza pós‑tagmentação e amplificação).\nDavi e Alex\n\n\n27\nManhã\nContinuação do preparo de bibliotecas: limpeza, controle de qualidade (Qubit e LabChip).\nDavi e Alex\n\n\n28\nManhã\nInício do sequenciamento: diluição das bibliotecas para 4 nM, pool, desnaturação e diluição com PhiX; configuração do MiSeq e início do sequenciamento.\nDavi e Alex\n\n\n29\nManhã\nWorkshop REVIGET:  08:30–09:00: Credenciamento (MSc. Alex Brito, MSc. Emilly Dias)  09:00–09:05: Abertura (Dra. Karla Lima)  09:05–09:15: Mesa  09:15–09:45: P1 “Consolidação da REVIGET N/NE…” (Dra. Karla Lima)  09:45–10:00: P2 “Situação da Tuberculose no Brasil e no Pará” (Dr. Carlos Albério)  10:00–10:15: P3 “Diagnóstico de Micobactérias e NGS” (Dra. Karla Lima)  10:15–10:30: Coffee-Break  10:30–10:45: P4 “NGS a partir do Escarro” (Davi Marcon)  10:45–10:55: Q&A (Dra. Karla Lima)  10:55–11:00: Encerramento (Dra. Karla Lima)\nGrupo REVIGET e convidados\n\n\n\n\n\n\nESTADO DA BAHIA\nPeríodo: 02 a 06 de dezembro de 2024.\nDia do Workshop: 02 de dezembro de 2024, das 08:30 às 12:00.\nLocal do workshop & Computacional: Auditório Sônia Andrade, Pavilhão Aluízio Prata, Instituto Gonçalo Moniz – Fiocruz Bahia, Rua Waldemar Falcão 121, Brotas, Salvador-BA.\nLocal laboratorial: LACEN-BA, Rua Waldemar Falcão, 123 – Horto Florestal, Salvador-BA, 40295-010.\n\n\n\n\n\n\n\n\n\nDia\nPeríodo\nAtividade\nFacilitador\n\n\n\n\n1\nManhã\nWorkshop REVIGET:  08:30–09:00: Credenciamento (MSc. Alex Brito, Dr. Hendor de Jesus)  09:00–09:05: Abertura (Dra. Theolis Bessa)  09:05–09:15: Mesa  09:15–09:45: P1 “Consolidação da REVIGET N/NE…” (Dra. Karla Lima)  09:45–10:00: P2 “Situação da Tuberculose no Brasil e na Bahia” (Dra. Eliana Matos)  10:00–10:15: P3 “Diagnóstico de Micobactérias e NGS” (Dra. Theolis Bessa)  10:15–10:30: Coffee-Break  10:30–10:45: P4 “NGS a partir do Escarro” (Davi Marcon)  10:45–10:55: Q&A (Dra. Theolis Bessa)  10:55–11:00: Encerramento (Dra. Theolis Bessa, Dra. Karla Lima)\nGrupo REVIGET e convidados\n\n\n\nTarde\nInativação da bactéria, extração do DNA e Qubit.\nAlex e Davi\n\n\n2\nManhã\nTeoria (Apresentação Illumina); Prática (normalização do DNA e início do preparo de biblioteca para 16 amostras).\nGustavo (Illumina)\n\n\n\nTarde\nContinuação do preparo de biblioteca para 16 amostras; Finalização e controle de qualidade.\nGustavo\n\n\n3\nManhã\nPreparo de bibliotecas para 10 amostras extras.\nAlex e Davi\n\n\n\nTarde\nDesnaturação do pool de bibliotecas e PhiX; preparo da solução de sequenciamento; configuração do MiSeq e início do sequenciamento.\nAlex e Gustavo\n\n\n4\nManhã\nBioinformática: Introdução a computadores.\nHendor\n\n\n\nTarde\nBioinformática: Pipelines e sessão interativa.\nHendor\n\n\n5\nManhã\nBioinformática: Pipeline MAGMA."
   },
   {
-    "objectID": "people/furlaneto-ismari/index.html#education",
-    "href": "people/furlaneto-ismari/index.html#education",
-    "title": "Ismari Perini Furlaneto",
-    "section": "Education",
-    "text": "Education\nDoutorado em Biologia Parasitária na Amazônia (Universidade do Estado do Pará/Instituto Evandro Chagas)  Mestrado em Doenças Tropicais (Universidade Federal do Pará)  Especialização em Educação em Saúde (Faculdade de Medicina da Universidade de São Paulo)  Bacharelado em Farmácia (Centro Universitário do Estado do Pará)\n\n:::"
+    "objectID": "dmref/people/index.html#principal-investigators",
+    "href": "dmref/people/index.html#principal-investigators",
+    "title": "\nThe NSF DMREF Team\n",
+    "section": "Principal Investigators",
+    "text": "Principal Investigators\n\n\n\n\n  \n\n    \n\n\n\n\nNenhum item correspondente"
   },
   {
-    "objectID": "people/furlaneto-ismari/index.html#s-group-publications",
-    "href": "people/furlaneto-ismari/index.html#s-group-publications",
-    "title": "Ismari Perini Furlaneto",
-    "section": "Ismari Perini’s Group Publications",
-    "text": "Ismari Perini’s Group Publications\n\n\n    \n      \n      \n    \n\n\n    \nNo matching items"
+    "objectID": "dmref/people/index.html#postdoctoral-fellows",
+    "href": "dmref/people/index.html#postdoctoral-fellows",
+    "title": "\nThe NSF DMREF Team\n",
+    "section": "Postdoctoral Fellows",
+    "text": "Postdoctoral Fellows\n\n\n\n\n  \n\n    \n\n\n\n\nNenhum item correspondente"
   },
   {
-    "objectID": "people/ferreira-adriana/index.html#education",
-    "href": "people/ferreira-adriana/index.html#education",
-    "title": "Adriana Ayden Ferreira",
-    "section": "Education",
-    "text": "Education\nFarmácia com habilitação em Bioquímica (Universidade Federal do Amazonas)  Especialista em Epidemiologia Aplicada aos Serviços do SUS (Fiocruz)\n\n:::"
+    "objectID": "dmref/people/index.html#graduate-students",
+    "href": "dmref/people/index.html#graduate-students",
+    "title": "\nThe NSF DMREF Team\n",
+    "section": "Graduate Students",
+    "text": "Graduate Students\n\n\n\n\n  \n\n    \n\n\n\n\nNenhum item correspondente"
   },
   {
-    "objectID": "people/ferreira-adriana/index.html#s-group-publications",
-    "href": "people/ferreira-adriana/index.html#s-group-publications",
-    "title": "Adriana Ayden Ferreira",
-    "section": "Adriana Ayden’s Group Publications",
-    "text": "Adriana Ayden’s Group Publications\n\n\n    \n      \n      \n    \n\n\n    \nNo matching items"
+    "objectID": "dmref/data/index.html",
+    "href": "dmref/data/index.html",
+    "title": "\nDMREF Team Data\n",
+    "section": "",
+    "text": "DMREF Team Data\n\n\n\n\n\n\nTemperature dependent refractive index data for gold"
   },
   {
-    "objectID": "people/dias-emilly/index.html#education",
-    "href": "people/dias-emilly/index.html#education",
-    "title": "Emilly Gabriele Ribeiro Dias",
-    "section": "Education",
-    "text": "Education\nBiomédica (Universidade da Amazônia)  Mestrado e Doutorado (em andamento) em Biologia Parasitária na Amazônia (Universidade do Estado do Pará/IEC)\n\n:::"
+    "objectID": "contato.html",
+    "href": "contato.html",
+    "title": "Fale conosco e nos siga :)",
+    "section": "",
+    "text": "Para falar com a Rede REVIGEN, envie um e-mail ou contate a coordenadora geral - Dra. Karla Lima:\n\n   revigenbrasil@gmail.com\n\n\n   +55 91 3214-2116\n\n\n   Instituto Evandro Chagas - Seção de Bacteriologia e Micologia, Rodovia BR-316 km 7 s/n - Levilândia, Ananindeua, PA, 67030-000, Brasil.\n\n\n   gov.br/iec\n\nSiga a rede nas redes sociais e acompanhe nossas atividades:\n\n\n   @reviget\n\n\n   linkedin.com/company/reviget\n\n\n   @revigetbrasil"
   },
   {
-    "objectID": "people/dias-emilly/index.html#s-group-publications",
-    "href": "people/dias-emilly/index.html#s-group-publications",
-    "title": "Emilly Gabriele Ribeiro Dias",
-    "section": "Emilly Gabriele Ribeiro’s Group Publications",
-    "text": "Emilly Gabriele Ribeiro’s Group Publications\n\n\n    \n      \n      \n    \n\n\n    \nNo matching items"
+    "objectID": "capacitacao/index.html#visão-geral",
+    "href": "capacitacao/index.html#visão-geral",
+    "title": "Quem são os protagonistas em capacitação?",
+    "section": "Visão Geral",
+    "text": "Visão Geral\n\nCapacitando talentos em Bioinformática para a Vigilância Genômica da Tuberculose\nO programa de capacitação do REVIGET N/NE em Bioinformática é uma jornada de formação de longo prazo, pensada para fortalecer as competências técnicas e analíticas de profissionais que atuam na linha de frente da vigilância genômica da tuberculose no Brasil. Iniciado em 2024 com um encontro presencial marcante, o programa segue ao longo de 2025 com uma intensa agenda de 24 encontros virtuais, promovendo o aprendizado contínuo e colaborativo.\nAtualmente, 29 profissionais participam ativamente dessa trajetória de formação, representando quatro estados estratégicos das regiões Norte e Nordeste: Amazonas (8), Pará (8), Ceará (7) e Bahia (6). Cada um traz sua experiência, saberes e perspectivas, contribuindo para a construção de uma rede regional sólida e comprometida com a inovação em saúde pública.\nConheça abaixo o perfil dos nossos trainees — protagonistas dessa transformação!"
   },
   {
-    "objectID": "people/brito-alex/index.html#education",
-    "href": "people/brito-alex/index.html#education",
-    "title": "Alex Brito",
-    "section": "Education",
-    "text": "Education\nDoutorado em andamento | PPG-BPA-IEC  Mestrado | PPG-BPA-IEC  Graduação | Universidade Federal do Pará, 1998  Especialização | Análises Clínicas com Ênfase no Diagnóstico Laboratorial de Doenças Tropicais, UFPA, 2005  Especialização | Gestão de Assistência Farmacêutica, UFSC, 2012\n\n:::"
+    "objectID": "capacitacao/index.html#trainees",
+    "href": "capacitacao/index.html#trainees",
+    "title": "Quem são os protagonistas em capacitação?",
+    "section": "Trainees",
+    "text": "Trainees\n\nEstado do Amazonas\n\n\n Adriana Ayden Ferreira\nPossui graduação em Farmácia com habilitação em Bioquímica pela Universidade Federal do Amazonas. É especialista em Epidemiologia Aplicada aos Serviços do SUS pela Fundação Oswaldo Cruz (Fiocruz), campus Brasília. Atualmente, atua como Farmacêutica Bioquímica no Laboratório Central de Saúde Pública do Amazonas.\n\n\n Gustavo Kiyoshi Massunari\nPossui graduação em Farmácia pela Universidade Estadual de Maringá (2004), mestrado em Análises Clínicas (linha de pesquisa - Doenças Infecciosas e Parasitárias) pela Universidade Estadual de Maringá (2007), com experiência profissional na área de análises clínicas.\n\n\n Katiuscia Dantas de Araújo\nFarmacêutica com atuação nas áreas de Biologia Molecular e Análises Clínicas. Pós-graduada em Análises Clínicas pela Universidade Paulista (UNIP/AM) e graduada em Farmácia pelo Centro Universitário do Norte (UNINORTE/AM). Formação técnica em Patologia Clínica – Biodiagnóstico pelo Centro de Ensino Literatus (CEL/AM) e graduação em Formação de Executivos pela Universidade Potiguar (UNP/RN). Experiência em técnicas laboratoriais aplicadas à Biologia Molecular e diagnóstico clínico laboratorial, com ênfase em metodologias como qPCR, extração de ácidos nucleicos e outras abordagens moleculares.\n\n\n Layssa do Carmo Barroso\nBiomédica especialista em microbiologia Clínica, Epidemiologia de Campo e mestre em saúde pública. Servidora do Laboratório Central de Saúde Pública da Fundação de Vigilância em Saúde do Amazonas (FVS-AM).\n\n\n Lilian Eduarda de Oliveira Freitas\nPossui graduação em Biomedicina pelo Centro Universitário Fametro. Foi bolsista da Fundação Centro de Controle de Oncologia do Estado do Amazonas e da Fundação de Vigilância em Saúde do Amazonas atuando em pesquisas relacionadas a técnicas de biologia molecular. Possui experiência em técnicas de diagnóstico laboratorial de Tuberculose e Testes de sensibilidade a fármacos. Atualmente atua no Laboratório Central de Saúde Pública do Amazonas (LACEN-AM).\n\n\n Marlucia da Silva Garrido\nProfissional com formação em Enfermagem e Obstetrícia pela Escola de Enfermagem de Manaus e em Direito pela UFAM, com especializações em Epidemiologia (Fiocruz) e Análise de Situação de Saúde (UFMG). Doutora em Doenças Tropicais e Infecciosas pela UEA/Fundação de Medicina Tropical do Amazonas. Foi coordenadora do Programa Estadual de Controle da Tuberculose no Amazonas de 2010 a 2021 e é membro fundadora da REDENFTB. Possui ampla experiência em Saúde Coletiva, com foco em epidemiologia, tuberculose, vigilância epidemiológica e laboratorial.\n\n\n Renata Lia Coragem Carvalho\nPossui graduação em Farmácia-Bioquímica pela Universidade Nilton Lins (2004). Atualmente é Bioquímica da Fundação de Vigilância em Saúde do Amazonas, atuando no Laboratório Central de Saúde Pública do Amazonas (LACEN/AM). Cursando Especialização em Gestão de Programas de Residência em Saúde do Sistema único de Saúde-GPRS. Tem experiência na área de Bioquímica, com ênfase em vigilância laboratorial.\n\n\n Walter André Junior\nProfissional graduado em Farmácia e Bioquímica, com especializações em Docência no Ensino Superior, Análises Clínicas, Sexologia, Citologia Clínica e Farmácia Hospitalar.\n\n\n\n\n\nEstado da Bahia\n\n\n Erivelton Oliveira Bahia\nFarmacêutico Bioquímico pela Universidade Federal da Bahia (UFBA), Especialização em Saúde Coletiva (ISC/UFBA). Sanitarista (ESPBA) e Mestrado (Fiocruz/Ba). Atuando no Laboratório de Micobacteriologia do LACEN/BA e no Laboratório Central do Hospital das Clínicas da Universidade Federal da Bahia (HUPES/UFBA) tem experiência no diagnóstico laboratorial de doenças de interesse da Saúde Pública.\n\n\n Felicidade Mota Pereira\nFarmacêutica Bioquímica. Doutora em Ciências com ênfase em Biotecnologia em Saúde e Medicina Investigativa pela Fiocruz- Bahia. Servidora do Laboratório Central de Saúde Pública Gonçalo Moniz (LACEN/BA). Coordenadora dos Laboratórios de Vigilância Epidemiológica do LACEN-BA. Presidente da Comissão de Ensino e Pesquisa do LACEN-BA. Consultora da tecnologia de gestão Análise e Melhoria de Processos da Rede de Consultores Internos da Secretaria de Administração do Estado da Bahia.\n\n\n Gabriela Sant’Ana Menezes de Andrade\nFarmacêutica graduada pela Universidade Federal da Bahia (UFBA). Atua no Laboratório Central de Saúde Pública da Bahia (LACEN-BA) desde 2020, com foco na Vigilância Epidemiológica. Possui experiência na execução e monitoramento de análises laboratoriais de interesse em saúde pública, com atuação em diversas plataformas de sequenciamento genético, incluindo tecnologias da Illumina e Ion Torrent. Contribui para o fortalecimento das ações de vigilância, detecção e resposta a eventos de importância em saúde pública no estado da Bahia.\n\n\n Ingrid Pimentel Silva Gabriel\nBiomédica graduada pelo Centro Universitário UNIME e participa do Grupo de Pesquisa Clínica na Fiocruz em Tuberculose. Possui interesse em epidemiologia genômica, com foco em patógenos humanos, trabalhando na identificação de genes de resistência a antibiótico através de ferramentas de bioinformática. Atualmente, realiza estudos com foco em M. tuberculosis, identificando clusters na cidade de Salvador-Bahia.\n\n\n Marcela Kelly Astete Gomez\nProfissional graduada em Biomedicina pela UNIT (2003), com especialização em Citogenética Humana pela UCSAL (2007) e mestrado em Biotecnologia em Saúde e Medicina Investigativa pela FIOCRUZ-BA (2011). Possui mais de 13 anos de experiência em Biologia Molecular, com atuação internacional no Chile por 8 anos, trabalhando com sequenciamento Sanger e de nova geração (NGS) nas plataformas Ion Torrent, Illumina e Nanopore. No Brasil, também operou a plataforma MinION. Atuou como analista especialista em NGS, gerente de laboratório e responsável pelo atendimento a clientes globais na América Latina e Brasil.\n\n\n Vanessa Brandão Nardy\nGraduada em Ciências Biológicas pela Universidade Estadual do Sudoeste da Bahia, obtida em 2006, e título de mestre em Biotecnologia em Saúde e Medicina Investigativa pela Fundação Oswaldo Cruz, no Centro de Pesquisa Gonçalo Moniz, concluído em 2010. Atualmente, exerce a função de analista clínica no Laboratório Central de Saúde Pública da Bahia (LACEN/BA), com atuação no setor de Vigilância Genômica. Detém vasta experiência em diagnóstico molecular de diversos microrganismos de relevância para a Saúde Pública.\n\n\n\n\n\nEstado do Ceará\n\n\n Ana Karoliny Alves\nMestranda em Patologia pela Universidade Federal do Ceará (UFC), com graduação em Ciências Biológicas – Bacharelado (UFC) e formação técnica em Nutrição e Dietética. Atuou como bolsista de Iniciação Científica no Laboratório de Micobactérias (2022–2024) e integrou o grupo PET Biologia UFC (2021–2024), desenvolvendo atividades de ensino, pesquisa e extensão. Participou da Empresa Júnior Mata Branca Jr. e foi monitora de disciplinas de Biologia Celular em 2021. Possui experiência em Microbiologia, com ênfase em Microbiologia Médica (Micobactérias) e Biologia Molecular de microrganismos.\n\n\n Cristiane Cunha Frotaa\nGraduação em Farmácia e Análises Clínicas (1993), mestrado em Patologia (1995) e doutorado em Micobactérias pela University College London – National Institute for Medical Research (2002). Professora Titular da Faculdade de Medicina da Universidade Federal do Ceará (UFC). Atualmente, coordena o Programa de Pós-graduação em Patologia, o Laboratório de Micobactérias e o Laboratório de Bioagentes Patogênicos NB3-NBA3 da UFC. Seus interesses são em Micobacteriologia.\n\n\n Larissa Leao Ferrer de Sousa\nPossui graduação em Medicina Veterinária pela Universidade Estadual do Ceará (2005). Mestrado em Saúde Pública pela Universidade Federal do Ceará (UFC). Tem experiência na área de Saúde Coletiva, com ênfase em Saúde Pública, trabalho por 10 anos Vigilância Sanitária e controle de endemias e zoonoses na esfera Municipal. Coordenou por 5 anos o Programa Estadual de Leptospirose e Peste. Atualmente desenvolve suas atividades no Laboratório Central de Saúde Pública (LACEN-CE) no setor de Diagnóstico de Raiva.\n\n\n Shirlene Telmos Silva de Lima\nFarmacêutica pela UFC (2000), com especializações em Análises Clínicas (2003) e em Bioquímica e Biologia Molecular (2014). Mestre em Saúde Pública (2013) e doutora em Ciências Médicas (2020), ambos títulos também pela UFC. Atua no LACEN/CE, onde coordena o setor de Sequenciamento Genético, com foco em SARS-CoV-2 e arboviroses, além de atividades nas áreas de Epidemiologia, Virologia e Biologia Molecular. É pesquisadora colaboradora do LEVE/UNICAMP, pesquisadora visitante no De Souza Lab da Universidade de Kentucky (EUA) e epidemiologista formada pelo programa da Johns Hopkins.\n\n\n Sidarta Lopes Viana\nBiólogo formado pela Universidade Federal do Ceará, com mestrado em Ecologia e Recursos Naturais, na linha de pesquisa em conservação e manejo de recursos hídricos. Atua desde 2012 como servidor público estadual no LACEN/CE, com ampla experiência em atividades laboratoriais, especialmente no setor de Sequenciamento Genético, desenvolvendo ações de vigilância genômica de arboviroses e vírus respiratórios. Possui experiência nas áreas de Ecotoxicologia, Saúde Pública e Epidemiologia.\n\n\n Thiago Pinto Brasil\nBacharel em Biomedicina pelo Centro Universitário Christus (Unichristus) e especialista em Microbiologia Clínica pela mesma instituição. Com uma sólida formação, concluiu cursos de aperfeiçoamento em Instrumentação Laboratorial e Biologia Molecular e Biotecnologia pela FAMEESP. É mestre em Patologia pela Faculdade de Medicina da Universidade Federal do Ceará (UFC), com ênfase em Doenças Infecto-parasitárias, onde foi bolsista do CNPq. Atualmente é acadêmico de doutorado na UFC.\n\n\n Vania Angelica Feitosa Viana\nPossui graduação em Farmácia pela Universidade Federal do Ceará (2004); Especialização em Hematologia Clínica pela Universidade Federal do Ceará (2005); Mestrado em Farmacologia pela Universidade Federal do Ceará (2020) e está cursando o doutorado em Ciências Médicas pela Universidade Federal do Ceará. Atualmente é servidora pública da Secretaria de Saúde do Estado do Ceará, lotada no Laboratório Central de Saúde Pública. Tem experiência na área de Biologia Molecular e Vigilância Laboratorial, atuando principalmente no diagnóstico molecular de Vírus Respiratórios e Sequenciamento Genético (SARS-CoV-2 e arbovírus).\n\n\n\n\n\nEstado da Pará\n\n\n Danna Karen Corrêa dos Santos\nDanna é graduada em Biomedicina pela Universidade do Estado do Pará (UEPA) e foi bolsista de iniciação científica no Instituto Evandro Chagas (IEC). Possui experiência em simulação computacional aplicada à resistência bacteriana, com foco em M. tuberculosis, apoio em bioinformática e em análises microbiológicas focadas na detecção e caracterização de bactérias patogênicas. Além disso, atuou em inquérito de representatividade nacional, contribuindo para estudo sócio epidemiológico avaliando o quadro clínico e os recursos diagnósticos e terapêuticos disponíveis para pacientes atendidos em Hospital Universitário (HU). Atualmente é acadêmica de mestrado do programa de pós-graduação Biologia Parasitária na Amazônia (BPA) da UEPa.\n\n\n Erilene Cristina da Silva Furtado\nBiomédica graduada pela UNIFAMAZ (2017), com mestrado em Virologia pelo Instituto Evandro Chagas (2020), com foco em epidemiologia de arbovírus. Possui diversas especializações nas áreas de Perícia Criminal e Ciências Forenses, Microbiologia Avançada, Biologia Molecular e Vigilância em Saúde no enfrentamento da COVID-19 (FIOCRUZ). Atua como bolsista no projeto da Rede Nacional de Vigilância Genômica de Bactérias Multirresistentes no Brasil, com experiência em virologia, microbiologia e vigilância genômica.\n\n\n Gleissy Adriane Lima Borges\nGraduação em Farmácia Bioquímica pelo Centro Universitário do Estado do Pará (2000). Pós graduada em Biologia Molecular com habilitação em Bioinformática pela UTFPR além de Análises e Farmácia Clínica. Mestra em Virologia pelo Instituto Evandro Chagas/PA. Atualmente ocupa o cargo de Servidor Público Estadual no Laboratório Central do Estado do Pará (LACEN-PA). Tem experiência na área de Bioquímica, com ênfase em Biologia Molecular (arbovírus e vírus respiratórios) e sequenciamento genético em plataforma de alto desempenho.\n\n\n Layana Rufino Ribeiro\nLayana é graduada em Ciências Biológicas pela UEPA e mestranda em Epidemiologia e Vigilância em Saúde pelo Instituto Evandro Chagas (IEC). Possui experiência em sequenciamento genômico completo de micobactérias, com foco em Mycobacterium tuberculosis. Atua em pesquisas laboratoriais na área de biologia molecular aplicada ao estudo de patógenos bacterianos, com ênfase em resistência bacteriana e em abordagens moleculares, epidemiológicas e genômicas para o estudo da tuberculose.\n\n\n Luna Luana de Jesus Pantoja\nGraduada em farmácia bioquímica pela UFPA. Desde 2005 atua como farmacêutica bioquímica no Lacen /Sespa. Atualmente desenvolve suas atividades no laboratório da tuberculose, é monitora do teste TRM, atua também nos diagnósticos de culturas da rede e teste IGRA.\n\n\n Maria Isabel Montoril Gouveia\nIsabel é Graduada em Ciências Biológicas pela Universidade do Estado do Pará (UEPA) e mestranda pelo Programa de Pós-graduação em Epidemiologia e Vigilância em Saúde (PPGEVS) no Instituto Evandro Chagas (IEC). Possui experiência no fluxo de diagnóstico de micobactérias (realização de exames de Baciloscopia, Cultura e Teste de Sensibilidade) e em técnicas de biologia molecular voltadas para identificação e tipagem de patógenos bacterianos.\n\n\n Rafaella Bonfim Barros\nGraduada em farmácia com habilitação em Bioquímica (Centro Universitário do Estado do Pará). Especialista em Toxicologia (Universidade Federal do Pará), especialista em Atenção Farmacêutica (Centro Universitário do Estado do Pará). Servidora pública estadual da Secretaria de Estado de Saúde (SESPA). Atua na Seção de Bacteriologia e Micologia do Laboratório Central do Estado do Pará (LACEN-PA) como responsável pelo setor de Micobactérias. Desenvolvendo atividades de monitoramento das redes laboratoriais (TRM-TB, Cultura Ogawa, Baciloscopia, IGRA), dos fluxos laboratoriais, bem como realização de exames de cultura, teste de sensibilidade e de técnicas de biologia molecular.\n\n\n Victor Cezar Gomes Melo\nPossui graduação em Biomedicina pela Universidade Federal do Pará (2019). Possui experiência em biologia molecular, genética e bioquímica com ênfase em pesquisa e aplicação clínica. É habilitado em análises clínicas e Imaginologia. Concluiu a Residência Multiprofissional em Oncologia pelo Hospital João de Barros Barreto (2019-2021). Mestre em Farmacologia e Bioquímica pela Universidade Federal do Pará (2023). Atualmente, está trabalhando na Fundação HEMOPA e na Secretaria de Saúde do estado do Pará (SESPA) e LACEN-PA."
   },
   {
-    "objectID": "people/brito-alex/index.html#alexs-group-publications",
-    "href": "people/brito-alex/index.html#alexs-group-publications",
-    "title": "Alex Brito",
-    "section": "Alex’s Group Publications",
-    "text": "Alex’s Group Publications\n\n\n    \n      \n      \n    \n\n\n    \nNo matching items"
+    "objectID": "capacitacao/index.html#equipe-capacitadora",
+    "href": "capacitacao/index.html#equipe-capacitadora",
+    "title": "Quem são os protagonistas em capacitação?",
+    "section": "Equipe Capacitadora",
+    "text": "Equipe Capacitadora\n\nA equipe responsável pelas capacitações teóricas e práticas em bioinformática atua na criação de conteúdos didáticos, organização dos eventos, preparação das aulas, elaboração de formulários avaliativos, publicação das aulas gravadas, compartilhamento de materiais e mediação da comunicação entre os participantes. O grupo se reúne periodicamente e é composto pelos seguintes membros.\n\n Emilyn Costa Conceição\nBióloga (Universidade Federal do Pará), com mestrado em Doenças Infecciosas (Universidade Estadual do Pará) e doutorado em Microbiologia (Universidade Federal do Rio de Janeiro/Universidade Paris-Sud). Emilyn tem experiência em ensaios clínicos e diagnósticos de rotina com foco em biologia molecular aplicada a MTBC, NTM e Mycobacterium leprae. Ela se interessa por epidemiologia, genômica, resistência a medicamentos, bioinformática e educação científica. Atualmente é pesquisadora de pós-doutorado no TB Genomics, na Universidade de Stellenbosch, Cidade do Cabo, África do Sul, desde 2021. Sua pesquisa atual se concentra em medicina personalizada por meio do WGS como parte do SMARTT-Trial e GenPath-Africa (PARR-TB).\nFunção: Capacitadora Principal em Laboratório e Interpretação dos Dados de Bioinformática\n\n\n Abhinav Sharma\nEngenheiro da Computação e mestre em Ciência de Dados. É doutorando e bioinformático no grupo de Bioinformática da Universidade de Stellenbosch. Seu principal projeto é “Ferramentas de última geração para análise de dados de sequenciamento de M. tuberculosis usando técnicas independentes de tecnologia impulsionadas por Machine Learning”. Ele tem sido um membro ativo da comunidade Nextflow e nf-core, apaixonado por capacitar pesquisas e diagnósticos em países de baixa e média renda por meio de programas de capacitação.\nFunção: Capacitador Principal em Bioinformática\n\n\n Davi Josué Marcon\nBiotecnologista graduado pela Universidade Federal do Pará (UFPA), mestre em Biologia Parasitária na Amazônia (BPA) pela Universidade do Estado do Pará (UEPA) e doutorando no BPA/UEPA. Com foco em epidemiologia genômica, seus principais interesses incluem a busca por variantes de resistência, especialmente para novas drogas anti-TB, simulação computacional de proteínas e computação de alto desempenho utilizando pipelines desenvolvidos em Nextflow. Davi possui experiência em projetos de metagenômica e genômica.\nFunção: Monitor do estado do Pará e Apoio nas Capacitações\n\n\n Hendor Neves Ribeiro de Jesus Bacharel em biotecnologia (Universidade Federal da Bahia), possui mestrado e doutorado pelo Programa Multicêntrico em Bioquímica e Biologia Molecular (Universidade Federal da Bahia). Possui experiência em microbiologia e bioinformática, vem realizando estudos nas áreas genômica estrutural, genômica comparativa de patógenos humanos, tendo como alvo principal a predição de genes de resistência a antibióticos e fatores de virulência, além disso trabalha com identificação de microrganismos através de análises filogenéticas e filogenômicas.\nFunção: Monitor do estado da Bahia e Apoio nas Capacitações\n\n\n Lilian Eduarda de Oliveira Freitas | Faz também parte da equipe em capacitação continua e sua biografia profissional está resumida acima.\nFunção: Monitora do estado da Bahia, responsável em mediar a comunicação local entre os demais participantes do estado do Ceará e o grupo geral.\n\n\n Thiago Pinto Brasil | Faz também parte da equipe em capacitação continua e sua biografia profissional está resumida acima.\nFunção: Monitor do estado do Ceará, responsável em mediar a comunicação local entre os demais participantes do estado do Ceará e o grupo geral.\n\n\n Layana Rufino Ribeiro | Faz também parte da equipe em capacitação continua e sua biografia profissional está resumida acima.\nFunção: Comunicadora geral. Responsável de mediar a comunicação geral entre os participantes nos fóruns e canais de comunicação.\n\n\n Danna Karen Corrêa dos Santos | Faz também parte da equipe em capacitação continua e sua biografia profissional está resumida acima.\nFunção: Comunicadora geral. Responsável de mediar a comunicação geral entre os participantes nos fóruns e canais de comunicação."
   },
   {
-    "objectID": "people/bessa-theolis/index.html#education",
-    "href": "people/bessa-theolis/index.html#education",
-    "title": "Theolis Costa Barbosa Bessa",
-    "section": "Education",
-    "text": "Education\nBióloga (Universidade Federal da Bahia)  Mestrado em Imunologia (Universidade Federal da Bahia)  Doutorado em Patologia Humana (Universidade Federal da Bahia)\n\n:::"
+    "objectID": "about.html#por-que-a-revigen",
+    "href": "about.html#por-que-a-revigen",
+    "title": "O que é a REVIGEN?",
+    "section": "Por que a REVIGEN?",
+    "text": "Por que a REVIGEN?\nO Brasil ampliou o sequenciamento genômico de vírus nos LACENs durante a pandemia de COVID-19. Para bactérias, fungos e parasitas, o uso do sequenciamento ainda está restrito à pesquisa.\nOs principais desafios são:\n\ndados genômicos ainda não integrados aos dados clínicos e epidemiológicos;\nresultados complexos e pouco acionáveis na prática clínica;\nescassez de bioinformatas no SUS;\nausência de uma plataforma genômico-clínica integrada.\n\nAs regiões Norte e Nordeste ocupam 63% do território nacional e concentram as maiores vulnerabilidades estruturais e epidemiológicas. Por isso, a REVIGEN começa por elas."
   },
   {
-    "objectID": "people/bessa-theolis/index.html#theoliss-group-publications",
-    "href": "people/bessa-theolis/index.html#theoliss-group-publications",
-    "title": "Theolis Costa Barbosa Bessa",
-    "section": "Theolis’s Group Publications",
-    "text": "Theolis’s Group Publications\n\n\n    \n      \n      \n    \n\n\n    \nNo matching items"
+    "objectID": "about.html#objetivo-geral",
+    "href": "about.html#objetivo-geral",
+    "title": "O que é a REVIGEN?",
+    "section": "Objetivo geral",
+    "text": "Objetivo geral\nConsolidar uma rede genômica no Norte e Nordeste para fortalecer a medicina de precisão, a vigilância epidemiológica e a resposta a emergências em saúde pública no Brasil."
   },
   {
-    "objectID": "people/barreto-leonardo/index.html#education",
-    "href": "people/barreto-leonardo/index.html#education",
-    "title": "Leonardo Bruno Paz Ferreira Barreto",
-    "section": "Education",
-    "text": "Education\n\n\n:::"
+    "objectID": "about.html#eixos-de-atuação",
+    "href": "about.html#eixos-de-atuação",
+    "title": "O que é a REVIGEN?",
+    "section": "Eixos de atuação",
+    "text": "Eixos de atuação\n\nSequenciamento genômico: sequenciar múltiplos patógenos de alta prevalência para orientar estratégias de resposta.\nBioinformática: padronizar pipelines e integrar ferramentas digitais à Rede Nacional de Dados em Saúde (RNDS).\nPlataforma digital: desenvolver uma plataforma interativa que integre dados genômicos, clínicos e epidemiológicos.\nSaúde Única e clima: avaliar o impacto das mudanças climáticas por meio da vigilância epidemio-genômica nos biomas Amazônia, Mata Atlântica e Caatinga.\nCooperação científica: manter um consórcio nacional e internacional para apoiar a implantação do sequenciamento genômico.\nEnsino e divulgação: produzir recursos educacionais e promover ações de capacitação e disseminação científica.\nFormação: capacitar profissionais de saúde e implantar uma turma especial de pós-graduação (mestrado e doutorado) no IEC.\nParticipação social: fortalecer a participação da sociedade civil no controle das doenças infecciosas de alta prevalência."
   },
   {
-    "objectID": "people/barreto-leonardo/index.html#s-group-publications",
-    "href": "people/barreto-leonardo/index.html#s-group-publications",
-    "title": "Leonardo Bruno Paz Ferreira Barreto",
-    "section": "Leonardo Bruno Paz Ferreira’s Group Publications",
-    "text": "Leonardo Bruno Paz Ferreira’s Group Publications\n\n\n    \n      \n      \n    \n\n\n    \nNo matching items"
+    "objectID": "about.html#doenças-infecciosas-de-alta-prevalência-diap",
+    "href": "about.html#doenças-infecciosas-de-alta-prevalência-diap",
+    "title": "O que é a REVIGEN?",
+    "section": "Doenças infecciosas de alta prevalência (DIAP)",
+    "text": "Doenças infecciosas de alta prevalência (DIAP)\n\n\n\n\n\n\n\nGrupo\nAgentes\n\n\n\n\nTuberculose e micobacterioses\nComplexo Mycobacterium tuberculosis e micobactérias não tuberculosas (MNT)\n\n\nISTs e resistência bacteriana\nSalmonella sp., Klebsiella sp., Neisseria gonorrhoeae, Chlamydia trachomatis\n\n\nVírus respiratórios\nInfluenza, SARS-CoV-2\n\n\nArboviroses\nDengue\n\n\nParasitoses\nPlasmodium sp., Leishmania sp., geo-helmintos\n\n\nMicoses\nCandida sp., Cryptococcus sp., Sporothrix sp."
   },
   {
-    "objectID": "people/amador-emmily/index.html#education",
-    "href": "people/amador-emmily/index.html#education",
-    "title": "Emmily Oliveira Amador",
-    "section": "Education",
-    "text": "Education\nGraduação | Farmácia, Universidade da Amazônia  Mestrado | Biologia Parasitária na Amazônia, Universidade do Estado do Pará\n\n:::"
+    "objectID": "about.html#pacotes-de-trabalho-pcts",
+    "href": "about.html#pacotes-de-trabalho-pcts",
+    "title": "O que é a REVIGEN?",
+    "section": "Pacotes de trabalho (PCTs)",
+    "text": "Pacotes de trabalho (PCTs)\n\n\n\nPCT\nTema\n\n\n\n\n1\nGerenciamento do projeto e bancos de dados\n\n\n2\nRequisitos éticos e epidemiológicos\n\n\n3\nEcossistema clínico\n\n\n4\nEcossistema laboratorial\n\n\n5\nBioinformática e ferramentas digitais\n\n\n6\nAnálise de dados\n\n\n7\nIntegração do sequenciamento genômico à RNDS e plataformas\n\n\n8\nProdução de recursos didáticos\n\n\n9\nCapacitação, disseminação e comunicação científica\n\n\n10\nEngajamento político-social"
   },
   {
-    "objectID": "people/amador-emmily/index.html#s-group-publications",
-    "href": "people/amador-emmily/index.html#s-group-publications",
-    "title": "Emmily Oliveira Amador",
-    "section": "Emmily’s Group Publications",
-    "text": "Emmily’s Group Publications\n\n\n    \n      \n      \n    \n\n\n    \nNo matching items"
+    "objectID": "about.html#coordenação",
+    "href": "about.html#coordenação",
+    "title": "O que é a REVIGEN?",
+    "section": "Coordenação",
+    "text": "Coordenação\n\nDra. Karla Valéria Batista Lima — Coordenadora Geral (Instituto Evandro Chagas)\nDra. Emilyn Costa Conceição — Vice-coordenadora (CERI, Stellenbosch University)\n\nConsórcio: Instituto Evandro Chagas, Universidade do Estado do Pará, Stellenbosch University (CERI — Prof. Tulio de Oliveira e Dra. Emilyn Costa Conceição; Tuberculosis Genomics — Prof. Rob Warren) e London School of Hygiene & Tropical Medicine (Dr. Jody Phelan)."
+  },
+  {
+    "objectID": "about.html#origem",
+    "href": "about.html#origem",
+    "title": "O que é a REVIGEN?",
+    "section": "Origem",
+    "text": "Origem\nA REVIGEN nasceu da experiência da Rede de Vigilância Genômica da Tuberculose (REVIGET), que implantou o sequenciamento genômico de micobactérias em LACENs do Norte e Nordeste. A REVIGEN amplia esse modelo para outros patógenos de relevância em saúde pública."
+  },
+  {
+    "objectID": "codes/index.html",
+    "href": "codes/index.html",
+    "title": "Masiello Group Codes",
+    "section": "",
+    "text": "See our Github site for relevant group codes:\n\nT-DDA: Thermal Discrete Dipole Approximation\nThis code calculates the steady-state temperature distribution of nanoparticles on a semi-infinite substrate, embedded in a semi-infinite background medium by solving the discretized steady-state heat diffusion equation.\ne-DDA: Electron Beam Driven Discrete Dipole Approximation\nThis code is a modified version of Draine’s Discrete Dipole Approximation (DDA) code version 7.1. We have modified the code to to allow for an electron beam excitation source. The code computes the electron energy loss spectroscopy (EELS) and angle-resolved cathodoluminescence (CL) for both aloof and internal geometries.\nConfocal Photothermal Image Pipeline\nThis set of files creates confocal photothermal images by calculating the light scattered by metallic nanoparticle assemblies."
+  },
+  {
+    "objectID": "dmref/codes/index.html",
+    "href": "dmref/codes/index.html",
+    "title": "\nComputer Codes\n",
+    "section": "",
+    "text": "Computer Codes\n\n\nRelevant GitHub repositories:\n\n\nT-DDA: Thermal Discrete Dipole Approximation\nThis code calculates the steady-state temperature distribution of nanoparticles on a semi-infinite substrate, embedded in a semi-infinite background medium by solving the discretized steady-state heat diffusion equation.\nConfocal Photothermal Image Pipeline\nThis set of files creates confocal photothermal images by calculating the light scattered by metallic nanoparticle assemblies."
+  },
+  {
+    "objectID": "dmref/index.html",
+    "href": "dmref/index.html",
+    "title": "\nNSF DMREF\n",
+    "section": "",
+    "text": "NSF DMREF\n\n\nA National Science Foundation-funded collaboration between\n\n\n\n\n\n\nWelcome\n\nThermal energy, or heat, flows naturally from hot to cold, making it difficult to create localized thermal “hot spots” even when heat is applied to a single spot. Touching a hot pan’s lid provides a simple and all too familiar example of such thermal conduction. As a material’s size is reduced to 10-100s of nanometers, or about 1,000 times smaller than a human hair, depositing and maintaining thermal energy within a small region of space becomes even more challenging. Yet the ability to control heat flow and thus temperature at nanoscopic dimensions has important implications for applications ranging from data storage and local chemical reaction control to photothermal therapies for disease treatment and pain management through ion channel stimulation.\nWith support from the National Science Foundation Designing Materials to Revolutionize and Engineer our Future (DMREF) Program, Professor David J. Masiello from the University of Washington, Professor Katherine A. Willets from Temple University, and Professor Stephan Link from Rice University are developing methods to theoretically design and experimentally realize a new class of materials capable of controllably directing temperature increases to nanoscale regions of space using light. Beyond impacting a wide variety of applications, the project is also facilitating the interdisciplinary training of students and postdoctoral researchers through student exchange between the three research groups."
+  },
+  {
+    "objectID": "dmref/publications/index.html",
+    "href": "dmref/publications/index.html",
+    "title": "\nNSF DMREF Publications\n",
+    "section": "",
+    "text": "NSF DMREF Publications\n\n\n\n\n\n\n\n    \n      \n      \n    \n\n\n    \n    \n\nNenhum item correspondente"
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "REVIGEN",
+    "section": "",
+    "text": "Rede Genômica para Medicina de Precisão e Vigilância de Doenças Infecciosas de Alta Prevalência no Norte e Nordeste do Brasil\n\n\n\nREVIGEN-DIAP N/NE\n\nConheça a REVIGEN Participe"
+  },
+  {
+    "objectID": "index.html#bem-vindo-ao-site-da-rede-revigen",
+    "href": "index.html#bem-vindo-ao-site-da-rede-revigen",
+    "title": "REVIGEN",
+    "section": "Bem-vindo ao site da Rede REVIGEN!",
+    "text": "Bem-vindo ao site da Rede REVIGEN!\n\nA REVIGEN integra genômica, dados clínicos e epidemiológicos para apoiar a medicina de precisão e a vigilância em saúde no SUS.\n\n\n\n Sequenciamento multipatógeno\nSequenciamento de nova geração (NGS) de bactérias, vírus, fungos e parasitas de alta prevalência nas regiões Norte e Nordeste.\n\n\n Bioinformática e dados integrados\nPipelines padronizados e uma plataforma digital que integra dados genômicos, clínicos e epidemiológicos à RNDS.\n\n\n Formação e engajamento\nCapacitação de profissionais do SUS, turma especial de pós-graduação e participação da sociedade civil.\n\n\n\nInstituto Nacional de Ciência e Tecnologia (INCT) apoiado pela Chamada MCTI/CNPq/MS/CAPES/FAPs nº 46/2024. Consórcio: Instituto Evandro Chagas (IEC/SVSA/MS), Universidade do Estado do Pará (UEPA), Stellenbosch University (África do Sul) e London School of Hygiene & Tropical Medicine (Reino Unido).\nA REVIGEN amplia a experiência da Rede REVIGET, dedicada à vigilância genômica da tuberculose."
   },
   {
     "objectID": "novidades/index.html#section",
@@ -560,458 +805,276 @@
     "text": "Marco Zero REVIGET 🚀\n\nData: 13-06-2024\n🎉 Que dia incrível! Em 13 de junho de 2024, celebramos em Brasília o marco zero do Projeto REVIGET financiado pelo CNPq. A energia estava contagiante e mal podemos esperar para compartilhar os próximos passos com vocês!\n#REVIGET #MarcoZero #Brasília #Entusiasmo #Desenvolvimento"
   },
   {
-    "objectID": "index.html",
-    "href": "index.html",
-    "title": "REVIGET Consortium",
+    "objectID": "people/amador-emmily/index.html#education",
+    "href": "people/amador-emmily/index.html#education",
+    "title": "Emmily Oliveira Amador",
+    "section": "Education",
+    "text": "Education\nGraduação | Farmácia, Universidade da Amazônia  Mestrado | Biologia Parasitária na Amazônia, Universidade do Estado do Pará\n\n:::"
+  },
+  {
+    "objectID": "people/amador-emmily/index.html#s-group-publications",
+    "href": "people/amador-emmily/index.html#s-group-publications",
+    "title": "Emmily Oliveira Amador",
+    "section": "Emmily’s Group Publications",
+    "text": "Emmily’s Group Publications\n\n\n    \n      \n      \n    \n\n\n    \nNenhum item correspondente"
+  },
+  {
+    "objectID": "people/barreto-leonardo/index.html#education",
+    "href": "people/barreto-leonardo/index.html#education",
+    "title": "Leonardo Bruno Paz Ferreira Barreto",
+    "section": "Education",
+    "text": "Education\n\n\n:::"
+  },
+  {
+    "objectID": "people/barreto-leonardo/index.html#s-group-publications",
+    "href": "people/barreto-leonardo/index.html#s-group-publications",
+    "title": "Leonardo Bruno Paz Ferreira Barreto",
+    "section": "Leonardo Bruno Paz Ferreira’s Group Publications",
+    "text": "Leonardo Bruno Paz Ferreira’s Group Publications\n\n\n    \n      \n      \n    \n\n\n    \nNenhum item correspondente"
+  },
+  {
+    "objectID": "people/bessa-theolis/index.html#education",
+    "href": "people/bessa-theolis/index.html#education",
+    "title": "Theolis Costa Barbosa Bessa",
+    "section": "Education",
+    "text": "Education\nBióloga (Universidade Federal da Bahia)  Mestrado em Imunologia (Universidade Federal da Bahia)  Doutorado em Patologia Humana (Universidade Federal da Bahia)\n\n:::"
+  },
+  {
+    "objectID": "people/bessa-theolis/index.html#theoliss-group-publications",
+    "href": "people/bessa-theolis/index.html#theoliss-group-publications",
+    "title": "Theolis Costa Barbosa Bessa",
+    "section": "Theolis’s Group Publications",
+    "text": "Theolis’s Group Publications\n\n\n    \n      \n      \n    \n\n\n    \nNenhum item correspondente"
+  },
+  {
+    "objectID": "people/brito-alex/index.html#education",
+    "href": "people/brito-alex/index.html#education",
+    "title": "Alex Brito",
+    "section": "Education",
+    "text": "Education\nDoutorado em andamento | PPG-BPA-IEC  Mestrado | PPG-BPA-IEC  Graduação | Universidade Federal do Pará, 1998  Especialização | Análises Clínicas com Ênfase no Diagnóstico Laboratorial de Doenças Tropicais, UFPA, 2005  Especialização | Gestão de Assistência Farmacêutica, UFSC, 2012\n\n:::"
+  },
+  {
+    "objectID": "people/brito-alex/index.html#alexs-group-publications",
+    "href": "people/brito-alex/index.html#alexs-group-publications",
+    "title": "Alex Brito",
+    "section": "Alex’s Group Publications",
+    "text": "Alex’s Group Publications\n\n\n    \n      \n      \n    \n\n\n    \nNenhum item correspondente"
+  },
+  {
+    "objectID": "people/dias-emilly/index.html#education",
+    "href": "people/dias-emilly/index.html#education",
+    "title": "Emilly Gabriele Ribeiro Dias",
+    "section": "Education",
+    "text": "Education\nBiomédica (Universidade da Amazônia)  Mestrado e Doutorado (em andamento) em Biologia Parasitária na Amazônia (Universidade do Estado do Pará/IEC)\n\n:::"
+  },
+  {
+    "objectID": "people/dias-emilly/index.html#s-group-publications",
+    "href": "people/dias-emilly/index.html#s-group-publications",
+    "title": "Emilly Gabriele Ribeiro Dias",
+    "section": "Emilly Gabriele Ribeiro’s Group Publications",
+    "text": "Emilly Gabriele Ribeiro’s Group Publications\n\n\n    \n      \n      \n    \n\n\n    \nNenhum item correspondente"
+  },
+  {
+    "objectID": "people/ferreira-adriana/index.html#education",
+    "href": "people/ferreira-adriana/index.html#education",
+    "title": "Adriana Ayden Ferreira",
+    "section": "Education",
+    "text": "Education\nFarmácia com habilitação em Bioquímica (Universidade Federal do Amazonas)  Especialista em Epidemiologia Aplicada aos Serviços do SUS (Fiocruz)\n\n:::"
+  },
+  {
+    "objectID": "people/ferreira-adriana/index.html#s-group-publications",
+    "href": "people/ferreira-adriana/index.html#s-group-publications",
+    "title": "Adriana Ayden Ferreira",
+    "section": "Adriana Ayden’s Group Publications",
+    "text": "Adriana Ayden’s Group Publications\n\n\n    \n      \n      \n    \n\n\n    \nNenhum item correspondente"
+  },
+  {
+    "objectID": "people/furlaneto-ismari/index.html#education",
+    "href": "people/furlaneto-ismari/index.html#education",
+    "title": "Ismari Perini Furlaneto",
+    "section": "Education",
+    "text": "Education\nDoutorado em Biologia Parasitária na Amazônia (Universidade do Estado do Pará/Instituto Evandro Chagas)  Mestrado em Doenças Tropicais (Universidade Federal do Pará)  Especialização em Educação em Saúde (Faculdade de Medicina da Universidade de São Paulo)  Bacharelado em Farmácia (Centro Universitário do Estado do Pará)\n\n:::"
+  },
+  {
+    "objectID": "people/furlaneto-ismari/index.html#s-group-publications",
+    "href": "people/furlaneto-ismari/index.html#s-group-publications",
+    "title": "Ismari Perini Furlaneto",
+    "section": "Ismari Perini’s Group Publications",
+    "text": "Ismari Perini’s Group Publications\n\n\n    \n      \n      \n    \n\n\n    \nNenhum item correspondente"
+  },
+  {
+    "objectID": "people/gomez-marcela/index.html#education",
+    "href": "people/gomez-marcela/index.html#education",
+    "title": "Marcela Kelly Astete Gómez",
+    "section": "Education",
+    "text": "Education\nGraduação | Biomedicina, Universidade Tiradentes (UNIT), Aracaju, Sergipe (2003)  Especialização | Citogenética Humana, Universidade Católica do Salvador (UCSAL) (2007)  Mestrado | Biotecnologia em Saúde e Medicina Investigativa (PgBSMI), Fundação Oswaldo Cruz (FIOCRUZ-BA) (2011)\n\n:::"
+  },
+  {
+    "objectID": "people/gomez-marcela/index.html#s-group-publications",
+    "href": "people/gomez-marcela/index.html#s-group-publications",
+    "title": "Marcela Kelly Astete Gómez",
+    "section": "Marcela Kelly’s Group Publications",
+    "text": "Marcela Kelly’s Group Publications\n\n\n    \n      \n      \n    \n\n\n    \nNenhum item correspondente"
+  },
+  {
+    "objectID": "people/guimaraes-ricardo/index.html#education",
+    "href": "people/guimaraes-ricardo/index.html#education",
+    "title": "Ricardo José de Paula Souza e Guimarães",
+    "section": "Education",
+    "text": "Education\nCiências Biológicas (Universidade de Taubaté)  Especialização em Informática na Saúde (UFRN)  Mestrado em Sensoriamento Remoto (INPE)  Doutorado em Biomedicina (Instituto de Ensino e Pesquisa da Santa Casa de Belo Horizonte)  Pós-doutorado em Ciências da Saúde (Instituto René Rachou/Fiocruz-MG)\n\n:::"
+  },
+  {
+    "objectID": "people/guimaraes-ricardo/index.html#s-group-publications",
+    "href": "people/guimaraes-ricardo/index.html#s-group-publications",
+    "title": "Ricardo José de Paula Souza e Guimarães",
+    "section": "Ricardo José de Paula’s Group Publications",
+    "text": "Ricardo José de Paula’s Group Publications\n\n\n    \n      \n      \n    \n\n\n    \nNenhum item correspondente"
+  },
+  {
+    "objectID": "people/jesus-hendor/index.html#education",
+    "href": "people/jesus-hendor/index.html#education",
+    "title": "Hendor Neves Ribeiro de Jesus",
+    "section": "Education",
+    "text": "Education\nBacharel em Biotecnologia (Universidade Federal da Bahia)  Mestrado em Bioquímica e Biologia Molecular (Universidade Federal da Bahia)  Doutorado em Bioquímica e Biologia Molecular (Universidade Federal da Bahia)\n\n:::"
+  },
+  {
+    "objectID": "people/jesus-hendor/index.html#s-group-publications",
+    "href": "people/jesus-hendor/index.html#s-group-publications",
+    "title": "Hendor Neves Ribeiro de Jesus",
+    "section": "Hendor Neves’s Group Publications",
+    "text": "Hendor Neves’s Group Publications\n\n\n    \n      \n      \n    \n\n\n    \nNenhum item correspondente"
+  },
+  {
+    "objectID": "people/lima-karla/index.html#education",
+    "href": "people/lima-karla/index.html#education",
+    "title": "Karla Valéria Batista Lima",
+    "section": "Education",
+    "text": "Education\nDoutora em Genética e Biologia Molecular (UFPA)  Mestre em Farmacologia de Produtos Naturais (UFPA)  Graduada em Farmácia (UFPA) | 1994.\n\n:::"
+  },
+  {
+    "objectID": "people/lima-karla/index.html#s-group-publications",
+    "href": "people/lima-karla/index.html#s-group-publications",
+    "title": "Karla Valéria Batista Lima",
+    "section": "Karla’s Group Publications",
+    "text": "Karla’s Group Publications\n\n\n    \n      \n      \n    \n\n\n    \nNenhum item correspondente"
+  },
+  {
+    "objectID": "people/marcon-davi/index.html#education",
+    "href": "people/marcon-davi/index.html#education",
+    "title": "Davi Josué Marcon",
+    "section": "Education",
+    "text": "Education\nGraduação | Biotecnologia, Universidade Federal do Pará  Mestrado (em andamento) | Biologia Parasitária na Amazônia, Universidade do Estado do Pará\n\n:::"
+  },
+  {
+    "objectID": "people/marcon-davi/index.html#s-group-publications",
+    "href": "people/marcon-davi/index.html#s-group-publications",
+    "title": "Davi Josué Marcon",
+    "section": "Davi Josué’s Group Publications",
+    "text": "Davi Josué’s Group Publications\n\n\n    \n      \n      \n    \n\n\n    \nNenhum item correspondente"
+  },
+  {
+    "objectID": "people/nardy-vanessa/index.html#education",
+    "href": "people/nardy-vanessa/index.html#education",
+    "title": "Vanessa Brandão Nardy",
+    "section": "Education",
+    "text": "Education\nGraduação em Ciências Biológicas, Universidade Estadual do Sudoeste da Bahia  Mestrado em Biotecnologia em Saúde e Medicina Investigativa, Fundação Oswaldo Cruz (FIOCRUZ)\n\n:::"
+  },
+  {
+    "objectID": "people/nardy-vanessa/index.html#s-group-publications",
+    "href": "people/nardy-vanessa/index.html#s-group-publications",
+    "title": "Vanessa Brandão Nardy",
+    "section": "Vanessa Brandão’s Group Publications",
+    "text": "Vanessa Brandão’s Group Publications\n\n\n    \n      \n      \n    \n\n\n    \nNenhum item correspondente"
+  },
+  {
+    "objectID": "people/oliveira-tulio/index.html#education",
+    "href": "people/oliveira-tulio/index.html#education",
+    "title": "Tulio de Oliveira",
+    "section": "Education",
+    "text": "Education\nGraduação | Ciências Biológicas, Universidade Federal do Rio Grande do Sul (UFRGS)  Mestrado | Nelson R Mandela School of Medicine, África do Sul  Doutorado | Nelson R Mandela School of Medicine, África do Sul\n\n:::"
+  },
+  {
+    "objectID": "people/oliveira-tulio/index.html#s-group-publications",
+    "href": "people/oliveira-tulio/index.html#s-group-publications",
+    "title": "Tulio de Oliveira",
+    "section": "Tulio’s Group Publications",
+    "text": "Tulio’s Group Publications\n\n\n    \n      \n      \n    \n\n\n    \nNenhum item correspondente"
+  },
+  {
+    "objectID": "people/pereira-felicidade/index.html#education",
+    "href": "people/pereira-felicidade/index.html#education",
+    "title": "Felicidade Mota Pereira",
+    "section": "Education",
+    "text": "Education\nGraduação em Farmácia e Bioquímica  Doutorado em Ciências com ênfase em Biotecnologia em Saúde e Medicina Investigativa (Fiocruz-Bahia)\n\n:::"
+  },
+  {
+    "objectID": "people/pereira-felicidade/index.html#s-group-publications",
+    "href": "people/pereira-felicidade/index.html#s-group-publications",
+    "title": "Felicidade Mota Pereira",
+    "section": "Felicidade Mota’s Group Publications",
+    "text": "Felicidade Mota’s Group Publications\n\n\n    \n      \n      \n    \n\n\n    \nNenhum item correspondente"
+  },
+  {
+    "objectID": "people/ribeiro-layana/index.html#education",
+    "href": "people/ribeiro-layana/index.html#education",
+    "title": "Layana Rufino Ribeiro",
+    "section": "Education",
+    "text": "Education\nGraduação | Ciências Biológicas, Universidade do Estado do Pará  Mestrado (em andamento) | Programa de Pós-graduação em Epidemiologia e Vigilância em Saúde, Instituto Evandro Chagas\n\n:::"
+  },
+  {
+    "objectID": "people/ribeiro-layana/index.html#s-group-publications",
+    "href": "people/ribeiro-layana/index.html#s-group-publications",
+    "title": "Layana Rufino Ribeiro",
+    "section": "Layana’s Group Publications",
+    "text": "Layana’s Group Publications\n\n\n    \n      \n      \n    \n\n\n    \nNenhum item correspondente"
+  },
+  {
+    "objectID": "people/santos-danna/index.html#education",
+    "href": "people/santos-danna/index.html#education",
+    "title": "Danna Karen Corrêa dos Santos",
+    "section": "Education",
+    "text": "Education\nGraduação (em andamento) | Biomedicina, Universidade do Estado do Pará (UEPA)\n\n:::"
+  },
+  {
+    "objectID": "people/santos-danna/index.html#s-group-publications",
+    "href": "people/santos-danna/index.html#s-group-publications",
+    "title": "Danna Karen Corrêa dos Santos",
+    "section": "Danna Karen’s Group Publications",
+    "text": "Danna Karen’s Group Publications\n\n\n    \n      \n      \n    \n\n\n    \nNenhum item correspondente"
+  },
+  {
+    "objectID": "people/suffys-philip/index.html#education",
+    "href": "people/suffys-philip/index.html#education",
+    "title": "Philip Noel Suffys",
+    "section": "Education",
+    "text": "Education\nGraduação | Biologia, Rijksuniversiteit te Gent (1985)  Doutorado | Biologia Molecular, Rijksuniversiteit te Gent (1989)\n\n:::"
+  },
+  {
+    "objectID": "people/suffys-philip/index.html#s-group-publications",
+    "href": "people/suffys-philip/index.html#s-group-publications",
+    "title": "Philip Noel Suffys",
+    "section": "Philip Noel’s Group Publications",
+    "text": "Philip Noel’s Group Publications\n\n\n    \n      \n      \n    \n\n\n    \nNenhum item correspondente"
+  },
+  {
+    "objectID": "publications/index.html",
+    "href": "publications/index.html",
+    "title": "Publicações",
     "section": "",
-    "text": "Rede de Vigilância Genômica da Tuberculose Norte e Nordeste (REVIGET N/NE)\n\n\nTuberculosis Genomic Surveillance Network North and Northeast (REVIGET N/NE)\n\n\n\n\n\n\n\nBem-vindo ao site do Projeto REVIGET!\nUma iniciativa financiada pelo CNPq, Brasil.\n\nWelcome to the REVIGET Project website!\nAn initiative funded by CNPq, Brazil."
+    "text": "Vigilância genômica de tuberculose extensivamente resistente no Pará\nMarcon DJ, Sharma A, Souza AB, Barros RB, Andrade VDGD, Guimarães RJPS, Lima LNG, Monteiro LHMT, Quaresma AJPG, Ribeiro LR, Suffys PN, Warren RM, Alberio CAA, Lima KVB, Conceição EC. Comprehensive genomic surveillance reveals transmission profiles of extensively drug-resistant tuberculosis cases in Pará, Brazil. Frontiers in Microbiology. 2025.\nEste estudo descreve perfis de transmissão de casos de tuberculose extensivamente resistente no Pará, destacando o papel da vigilância genômica na compreensão da disseminação de cepas de alto impacto em saúde pública.\n🔗 Acesse o artigo\n\n\n\n\n\nProtocolo da rede REVIGET para vigilância epidemiológico-genômica da tuberculose\nConceição EC, Lima KVB, Frota CC, Bessa TCB, Ferreira AA, Sharma A, Marcon DJ, Ribeiro LR, Souza AB, Santos DKC, Alberio CAA, Guimarães RJPS, Furlaneto IP, Freitas LEO, Amador EO, Jesus HNR, Barreto LBPF, Lourenço MCS, de Oliveira T, Warren RM, e consórcio REVIGET. Consolidation of a genomic epidemiological surveillance network for tuberculosis (REVIGET) in northern and northeastern Brazil: a study protocol. Frontiers in Public Health. 2025.\nEste protocolo apresenta a consolidação da rede REVIGET no Norte e Nordeste do Brasil, integrando vigilância genômica, dados epidemiológicos e fortalecimento institucional para apoiar o controle da tuberculose e a tomada de decisão em saúde pública.\n🔗 Acesse o artigo :::"
   },
   {
-    "objectID": "dmref/publications/index.html",
-    "href": "dmref/publications/index.html",
-    "title": "\nNSF DMREF Publications\n",
+    "objectID": "publications/index.html#produção-científica",
+    "href": "publications/index.html#produção-científica",
+    "title": "Publicações",
     "section": "",
-    "text": "NSF DMREF Publications\n\n\n\n\n\n\n\n    \n      \n      \n    \n\n\n    \n    \n\nNo matching items"
+    "text": "Vigilância genômica de tuberculose extensivamente resistente no Pará\nMarcon DJ, Sharma A, Souza AB, Barros RB, Andrade VDGD, Guimarães RJPS, Lima LNG, Monteiro LHMT, Quaresma AJPG, Ribeiro LR, Suffys PN, Warren RM, Alberio CAA, Lima KVB, Conceição EC. Comprehensive genomic surveillance reveals transmission profiles of extensively drug-resistant tuberculosis cases in Pará, Brazil. Frontiers in Microbiology. 2025.\nEste estudo descreve perfis de transmissão de casos de tuberculose extensivamente resistente no Pará, destacando o papel da vigilância genômica na compreensão da disseminação de cepas de alto impacto em saúde pública.\n🔗 Acesse o artigo\n\n\n\n\n\nProtocolo da rede REVIGET para vigilância epidemiológico-genômica da tuberculose\nConceição EC, Lima KVB, Frota CC, Bessa TCB, Ferreira AA, Sharma A, Marcon DJ, Ribeiro LR, Souza AB, Santos DKC, Alberio CAA, Guimarães RJPS, Furlaneto IP, Freitas LEO, Amador EO, Jesus HNR, Barreto LBPF, Lourenço MCS, de Oliveira T, Warren RM, e consórcio REVIGET. Consolidation of a genomic epidemiological surveillance network for tuberculosis (REVIGET) in northern and northeastern Brazil: a study protocol. Frontiers in Public Health. 2025.\nEste protocolo apresenta a consolidação da rede REVIGET no Norte e Nordeste do Brasil, integrando vigilância genômica, dados epidemiológicos e fortalecimento institucional para apoiar o controle da tuberculose e a tomada de decisão em saúde pública.\n🔗 Acesse o artigo :::"
   },
   {
-    "objectID": "dmref/index.html",
-    "href": "dmref/index.html",
-    "title": "\nNSF DMREF\n",
+    "objectID": "reviget.html",
+    "href": "reviget.html",
+    "title": "Origem: a Rede REVIGET",
     "section": "",
-    "text": "NSF DMREF\n\n\nA National Science Foundation-funded collaboration between\n\n\n\n\n\n\nWelcome\n\nThermal energy, or heat, flows naturally from hot to cold, making it difficult to create localized thermal “hot spots” even when heat is applied to a single spot. Touching a hot pan’s lid provides a simple and all too familiar example of such thermal conduction. As a material’s size is reduced to 10-100s of nanometers, or about 1,000 times smaller than a human hair, depositing and maintaining thermal energy within a small region of space becomes even more challenging. Yet the ability to control heat flow and thus temperature at nanoscopic dimensions has important implications for applications ranging from data storage and local chemical reaction control to photothermal therapies for disease treatment and pain management through ion channel stimulation.\nWith support from the National Science Foundation Designing Materials to Revolutionize and Engineer our Future (DMREF) Program, Professor David J. Masiello from the University of Washington, Professor Katherine A. Willets from Temple University, and Professor Stephan Link from Rice University are developing methods to theoretically design and experimentally realize a new class of materials capable of controllably directing temperature increases to nanoscale regions of space using light. Beyond impacting a wide variety of applications, the project is also facilitating the interdisciplinary training of students and postdoctoral researchers through student exchange between the three research groups."
-  },
-  {
-    "objectID": "dmref/codes/index.html",
-    "href": "dmref/codes/index.html",
-    "title": "\nComputer Codes\n",
-    "section": "",
-    "text": "Computer Codes\n\n\nRelevant GitHub repositories:\n\n\nT-DDA: Thermal Discrete Dipole Approximation\nThis code calculates the steady-state temperature distribution of nanoparticles on a semi-infinite substrate, embedded in a semi-infinite background medium by solving the discretized steady-state heat diffusion equation.\nConfocal Photothermal Image Pipeline\nThis set of files creates confocal photothermal images by calculating the light scattered by metallic nanoparticle assemblies."
-  },
-  {
-    "objectID": "codes/index.html",
-    "href": "codes/index.html",
-    "title": "Masiello Group Codes",
-    "section": "",
-    "text": "See our Github site for relevant group codes:\n\nT-DDA: Thermal Discrete Dipole Approximation\nThis code calculates the steady-state temperature distribution of nanoparticles on a semi-infinite substrate, embedded in a semi-infinite background medium by solving the discretized steady-state heat diffusion equation.\ne-DDA: Electron Beam Driven Discrete Dipole Approximation\nThis code is a modified version of Draine’s Discrete Dipole Approximation (DDA) code version 7.1. We have modified the code to to allow for an electron beam excitation source. The code computes the electron energy loss spectroscopy (EELS) and angle-resolved cathodoluminescence (CL) for both aloof and internal geometries.\nConfocal Photothermal Image Pipeline\nThis set of files creates confocal photothermal images by calculating the light scattered by metallic nanoparticle assemblies."
-  },
-  {
-    "objectID": "about.html",
-    "href": "about.html",
-    "title": "O que é “REVIGET”?",
-    "section": "",
-    "text": "O projeto Consolidação da Rede de Vigilância Genômica da Tuberculose (REVIGET) Norte e Nordeste (N/NE) - Brasil foi estabelecido em dezembro de 2023 com financiamento do Departamento de HIV/AIDS, Tuberculose, Hepatites Virais e IST do Ministério da Saúde - DATHI/SVSA/MS e do Departamento de Ciência e Tecnologia do Ministério da Saúde – Decit/SECTICS/MS, o Conselho Nacional de Desenvolvimento Científico e Tecnológico – CNPq.\nAlém da capacitação, outros objetivos incluem a própria vigilância:\n\nVigilância de mutações associadas a TBDR por meio da criação e manutenção de banco de dados com informações combinadas de resultados dos testes fenotípicos laboratoriais de testes de susceptibilidade antimicrobiana (TSA) e genotípico (mutações) obtidos por meio do WGS.\nVigilância da distribuição de linhagens do complexo Mycobacterium tuberculosis circulantes no N/NE.\nVigilância da transmissão da tuberculose droga-resistente (TBDR) por meio da associação de dados do WGS e de geoprocessamento.\nVigilância de casos de Micobactérias Não Tuberculosas (MNT) resultantes de coinfecção com TB, desafiadoras no diagnóstico laboratorial.\nElaboração de recursos didáticos, instruções de trabalho e procedimento operacional padrão (POP) em português no tema do projeto.\nDisseminação Científica e popularização da ciência por meio da educação e ações em saúde."
-  },
-  {
-    "objectID": "capacitacao/index.html#visão-geral",
-    "href": "capacitacao/index.html#visão-geral",
-    "title": "Quem são os protagonistas em capacitação?",
-    "section": "Visão Geral",
-    "text": "Visão Geral\n\nCapacitando talentos em Bioinformática para a Vigilância Genômica da Tuberculose\nO programa de capacitação do REVIGET N/NE em Bioinformática é uma jornada de formação de longo prazo, pensada para fortalecer as competências técnicas e analíticas de profissionais que atuam na linha de frente da vigilância genômica da tuberculose no Brasil. Iniciado em 2024 com um encontro presencial marcante, o programa segue ao longo de 2025 com uma intensa agenda de 24 encontros virtuais, promovendo o aprendizado contínuo e colaborativo.\nAtualmente, 29 profissionais participam ativamente dessa trajetória de formação, representando quatro estados estratégicos das regiões Norte e Nordeste: Amazonas (8), Pará (8), Ceará (7) e Bahia (6). Cada um traz sua experiência, saberes e perspectivas, contribuindo para a construção de uma rede regional sólida e comprometida com a inovação em saúde pública.\nConheça abaixo o perfil dos nossos trainees — protagonistas dessa transformação!"
-  },
-  {
-    "objectID": "capacitacao/index.html#trainees",
-    "href": "capacitacao/index.html#trainees",
-    "title": "Quem são os protagonistas em capacitação?",
-    "section": "Trainees",
-    "text": "Trainees\n\nEstado do Amazonas\n\n\n Adriana Ayden Ferreira\nPossui graduação em Farmácia com habilitação em Bioquímica pela Universidade Federal do Amazonas. É especialista em Epidemiologia Aplicada aos Serviços do SUS pela Fundação Oswaldo Cruz (Fiocruz), campus Brasília. Atualmente, atua como Farmacêutica Bioquímica no Laboratório Central de Saúde Pública do Amazonas.\n\n\n Gustavo Kiyoshi Massunari\nPossui graduação em Farmácia pela Universidade Estadual de Maringá (2004), mestrado em Análises Clínicas (linha de pesquisa - Doenças Infecciosas e Parasitárias) pela Universidade Estadual de Maringá (2007), com experiência profissional na área de análises clínicas.\n\n\n Katiuscia Dantas de Araújo\nFarmacêutica com atuação nas áreas de Biologia Molecular e Análises Clínicas. Pós-graduada em Análises Clínicas pela Universidade Paulista (UNIP/AM) e graduada em Farmácia pelo Centro Universitário do Norte (UNINORTE/AM). Formação técnica em Patologia Clínica – Biodiagnóstico pelo Centro de Ensino Literatus (CEL/AM) e graduação em Formação de Executivos pela Universidade Potiguar (UNP/RN). Experiência em técnicas laboratoriais aplicadas à Biologia Molecular e diagnóstico clínico laboratorial, com ênfase em metodologias como qPCR, extração de ácidos nucleicos e outras abordagens moleculares.\n\n\n Layssa do Carmo Barroso\nBiomédica especialista em microbiologia Clínica, Epidemiologia de Campo e mestre em saúde pública. Servidora do Laboratório Central de Saúde Pública da Fundação de Vigilância em Saúde do Amazonas (FVS-AM).\n\n\n Lilian Eduarda de Oliveira Freitas\nPossui graduação em Biomedicina pelo Centro Universitário Fametro. Foi bolsista da Fundação Centro de Controle de Oncologia do Estado do Amazonas e da Fundação de Vigilância em Saúde do Amazonas atuando em pesquisas relacionadas a técnicas de biologia molecular. Possui experiência em técnicas de diagnóstico laboratorial de Tuberculose e Testes de sensibilidade a fármacos. Atualmente atua no Laboratório Central de Saúde Pública do Amazonas (LACEN-AM).\n\n\n Marlucia da Silva Garrido\nProfissional com formação em Enfermagem e Obstetrícia pela Escola de Enfermagem de Manaus e em Direito pela UFAM, com especializações em Epidemiologia (Fiocruz) e Análise de Situação de Saúde (UFMG). Doutora em Doenças Tropicais e Infecciosas pela UEA/Fundação de Medicina Tropical do Amazonas. Foi coordenadora do Programa Estadual de Controle da Tuberculose no Amazonas de 2010 a 2021 e é membro fundadora da REDENFTB. Possui ampla experiência em Saúde Coletiva, com foco em epidemiologia, tuberculose, vigilância epidemiológica e laboratorial.\n\n\n Renata Lia Coragem Carvalho\nPossui graduação em Farmácia-Bioquímica pela Universidade Nilton Lins (2004). Atualmente é Bioquímica da Fundação de Vigilância em Saúde do Amazonas, atuando no Laboratório Central de Saúde Pública do Amazonas (LACEN/AM). Cursando Especialização em Gestão de Programas de Residência em Saúde do Sistema único de Saúde-GPRS. Tem experiência na área de Bioquímica, com ênfase em vigilância laboratorial.\n\n\n Walter André Junior\nProfissional graduado em Farmácia e Bioquímica, com especializações em Docência no Ensino Superior, Análises Clínicas, Sexologia, Citologia Clínica e Farmácia Hospitalar.\n\n\n\n\n\nEstado da Bahia\n\n\n Erivelton Oliveira Bahia\nFarmacêutico Bioquímico pela Universidade Federal da Bahia (UFBA), Especialização em Saúde Coletiva (ISC/UFBA). Sanitarista (ESPBA) e Mestrado (Fiocruz/Ba). Atuando no Laboratório de Micobacteriologia do LACEN/BA e no Laboratório Central do Hospital das Clínicas da Universidade Federal da Bahia (HUPES/UFBA) tem experiência no diagnóstico laboratorial de doenças de interesse da Saúde Pública.\n\n\n Felicidade Mota Pereira\nFarmacêutica Bioquímica. Doutora em Ciências com ênfase em Biotecnologia em Saúde e Medicina Investigativa pela Fiocruz- Bahia. Servidora do Laboratório Central de Saúde Pública Gonçalo Moniz (LACEN/BA). Coordenadora dos Laboratórios de Vigilância Epidemiológica do LACEN-BA. Presidente da Comissão de Ensino e Pesquisa do LACEN-BA. Consultora da tecnologia de gestão Análise e Melhoria de Processos da Rede de Consultores Internos da Secretaria de Administração do Estado da Bahia.\n\n\n Gabriela Sant’Ana Menezes de Andrade\nFarmacêutica graduada pela Universidade Federal da Bahia (UFBA). Atua no Laboratório Central de Saúde Pública da Bahia (LACEN-BA) desde 2020, com foco na Vigilância Epidemiológica. Possui experiência na execução e monitoramento de análises laboratoriais de interesse em saúde pública, com atuação em diversas plataformas de sequenciamento genético, incluindo tecnologias da Illumina e Ion Torrent. Contribui para o fortalecimento das ações de vigilância, detecção e resposta a eventos de importância em saúde pública no estado da Bahia.\n\n\n Ingrid Pimentel Silva Gabriel\nBiomédica graduada pelo Centro Universitário UNIME e participa do Grupo de Pesquisa Clínica na Fiocruz em Tuberculose. Possui interesse em epidemiologia genômica, com foco em patógenos humanos, trabalhando na identificação de genes de resistência a antibiótico através de ferramentas de bioinformática. Atualmente, realiza estudos com foco em M. tuberculosis, identificando clusters na cidade de Salvador-Bahia.\n\n\n Marcela Kelly Astete Gomez\nProfissional graduada em Biomedicina pela UNIT (2003), com especialização em Citogenética Humana pela UCSAL (2007) e mestrado em Biotecnologia em Saúde e Medicina Investigativa pela FIOCRUZ-BA (2011). Possui mais de 13 anos de experiência em Biologia Molecular, com atuação internacional no Chile por 8 anos, trabalhando com sequenciamento Sanger e de nova geração (NGS) nas plataformas Ion Torrent, Illumina e Nanopore. No Brasil, também operou a plataforma MinION. Atuou como analista especialista em NGS, gerente de laboratório e responsável pelo atendimento a clientes globais na América Latina e Brasil.\n\n\n Vanessa Brandão Nardy\nGraduada em Ciências Biológicas pela Universidade Estadual do Sudoeste da Bahia, obtida em 2006, e título de mestre em Biotecnologia em Saúde e Medicina Investigativa pela Fundação Oswaldo Cruz, no Centro de Pesquisa Gonçalo Moniz, concluído em 2010. Atualmente, exerce a função de analista clínica no Laboratório Central de Saúde Pública da Bahia (LACEN/BA), com atuação no setor de Vigilância Genômica. Detém vasta experiência em diagnóstico molecular de diversos microrganismos de relevância para a Saúde Pública.\n\n\n\n\n\nEstado do Ceará\n\n\n Ana Karoliny Alves\nMestranda em Patologia pela Universidade Federal do Ceará (UFC), com graduação em Ciências Biológicas – Bacharelado (UFC) e formação técnica em Nutrição e Dietética. Atuou como bolsista de Iniciação Científica no Laboratório de Micobactérias (2022–2024) e integrou o grupo PET Biologia UFC (2021–2024), desenvolvendo atividades de ensino, pesquisa e extensão. Participou da Empresa Júnior Mata Branca Jr. e foi monitora de disciplinas de Biologia Celular em 2021. Possui experiência em Microbiologia, com ênfase em Microbiologia Médica (Micobactérias) e Biologia Molecular de microrganismos.\n\n\n Cristiane Cunha Frotaa\nGraduação em Farmácia e Análises Clínicas (1993), mestrado em Patologia (1995) e doutorado em Micobactérias pela University College London – National Institute for Medical Research (2002). Professora Titular da Faculdade de Medicina da Universidade Federal do Ceará (UFC). Atualmente, coordena o Programa de Pós-graduação em Patologia, o Laboratório de Micobactérias e o Laboratório de Bioagentes Patogênicos NB3-NBA3 da UFC. Seus interesses são em Micobacteriologia.\n\n\n Larissa Leao Ferrer de Sousa\nPossui graduação em Medicina Veterinária pela Universidade Estadual do Ceará (2005). Mestrado em Saúde Pública pela Universidade Federal do Ceará (UFC). Tem experiência na área de Saúde Coletiva, com ênfase em Saúde Pública, trabalho por 10 anos Vigilância Sanitária e controle de endemias e zoonoses na esfera Municipal. Coordenou por 5 anos o Programa Estadual de Leptospirose e Peste. Atualmente desenvolve suas atividades no Laboratório Central de Saúde Pública (LACEN-CE) no setor de Diagnóstico de Raiva.\n\n\n Shirlene Telmos Silva de Lima\nFarmacêutica pela UFC (2000), com especializações em Análises Clínicas (2003) e em Bioquímica e Biologia Molecular (2014). Mestre em Saúde Pública (2013) e doutora em Ciências Médicas (2020), ambos títulos também pela UFC. Atua no LACEN/CE, onde coordena o setor de Sequenciamento Genético, com foco em SARS-CoV-2 e arboviroses, além de atividades nas áreas de Epidemiologia, Virologia e Biologia Molecular. É pesquisadora colaboradora do LEVE/UNICAMP, pesquisadora visitante no De Souza Lab da Universidade de Kentucky (EUA) e epidemiologista formada pelo programa da Johns Hopkins.\n\n\n Sidarta Lopes Viana\nBiólogo formado pela Universidade Federal do Ceará, com mestrado em Ecologia e Recursos Naturais, na linha de pesquisa em conservação e manejo de recursos hídricos. Atua desde 2012 como servidor público estadual no LACEN/CE, com ampla experiência em atividades laboratoriais, especialmente no setor de Sequenciamento Genético, desenvolvendo ações de vigilância genômica de arboviroses e vírus respiratórios. Possui experiência nas áreas de Ecotoxicologia, Saúde Pública e Epidemiologia.\n\n\n Thiago Pinto Brasil\nBacharel em Biomedicina pelo Centro Universitário Christus (Unichristus) e especialista em Microbiologia Clínica pela mesma instituição. Com uma sólida formação, concluiu cursos de aperfeiçoamento em Instrumentação Laboratorial e Biologia Molecular e Biotecnologia pela FAMEESP. É mestre em Patologia pela Faculdade de Medicina da Universidade Federal do Ceará (UFC), com ênfase em Doenças Infecto-parasitárias, onde foi bolsista do CNPq. Atualmente é acadêmico de doutorado na UFC.\n\n\n Vania Angelica Feitosa Viana\nPossui graduação em Farmácia pela Universidade Federal do Ceará (2004); Especialização em Hematologia Clínica pela Universidade Federal do Ceará (2005); Mestrado em Farmacologia pela Universidade Federal do Ceará (2020) e está cursando o doutorado em Ciências Médicas pela Universidade Federal do Ceará. Atualmente é servidora pública da Secretaria de Saúde do Estado do Ceará, lotada no Laboratório Central de Saúde Pública. Tem experiência na área de Biologia Molecular e Vigilância Laboratorial, atuando principalmente no diagnóstico molecular de Vírus Respiratórios e Sequenciamento Genético (SARS-CoV-2 e arbovírus).\n\n\n\n\n\nEstado da Pará\n\n\n Danna Karen Corrêa dos Santos\nDanna é graduada em Biomedicina pela Universidade do Estado do Pará (UEPA) e foi bolsista de iniciação científica no Instituto Evandro Chagas (IEC). Possui experiência em simulação computacional aplicada à resistência bacteriana, com foco em M. tuberculosis, apoio em bioinformática e em análises microbiológicas focadas na detecção e caracterização de bactérias patogênicas. Além disso, atuou em inquérito de representatividade nacional, contribuindo para estudo sócio epidemiológico avaliando o quadro clínico e os recursos diagnósticos e terapêuticos disponíveis para pacientes atendidos em Hospital Universitário (HU). Atualmente é acadêmica de mestrado do programa de pós-graduação Biologia Parasitária na Amazônia (BPA) da UEPa.\n\n\n Erilene Cristina da Silva Furtado\nBiomédica graduada pela UNIFAMAZ (2017), com mestrado em Virologia pelo Instituto Evandro Chagas (2020), com foco em epidemiologia de arbovírus. Possui diversas especializações nas áreas de Perícia Criminal e Ciências Forenses, Microbiologia Avançada, Biologia Molecular e Vigilância em Saúde no enfrentamento da COVID-19 (FIOCRUZ). Atua como bolsista no projeto da Rede Nacional de Vigilância Genômica de Bactérias Multirresistentes no Brasil, com experiência em virologia, microbiologia e vigilância genômica.\n\n\n Gleissy Adriane Lima Borges\nGraduação em Farmácia Bioquímica pelo Centro Universitário do Estado do Pará (2000). Pós graduada em Biologia Molecular com habilitação em Bioinformática pela UTFPR além de Análises e Farmácia Clínica. Mestra em Virologia pelo Instituto Evandro Chagas/PA. Atualmente ocupa o cargo de Servidor Público Estadual no Laboratório Central do Estado do Pará (LACEN-PA). Tem experiência na área de Bioquímica, com ênfase em Biologia Molecular (arbovírus e vírus respiratórios) e sequenciamento genético em plataforma de alto desempenho.\n\n\n Layana Rufino Ribeiro\nLayana é graduada em Ciências Biológicas pela UEPA e mestranda em Epidemiologia e Vigilância em Saúde pelo Instituto Evandro Chagas (IEC). Possui experiência em sequenciamento genômico completo de micobactérias, com foco em Mycobacterium tuberculosis. Atua em pesquisas laboratoriais na área de biologia molecular aplicada ao estudo de patógenos bacterianos, com ênfase em resistência bacteriana e em abordagens moleculares, epidemiológicas e genômicas para o estudo da tuberculose.\n\n\n Luna Luana de Jesus Pantoja\nGraduada em farmácia bioquímica pela UFPA. Desde 2005 atua como farmacêutica bioquímica no Lacen /Sespa. Atualmente desenvolve suas atividades no laboratório da tuberculose, é monitora do teste TRM, atua também nos diagnósticos de culturas da rede e teste IGRA.\n\n\n Maria Isabel Montoril Gouveia\nIsabel é Graduada em Ciências Biológicas pela Universidade do Estado do Pará (UEPA) e mestranda pelo Programa de Pós-graduação em Epidemiologia e Vigilância em Saúde (PPGEVS) no Instituto Evandro Chagas (IEC). Possui experiência no fluxo de diagnóstico de micobactérias (realização de exames de Baciloscopia, Cultura e Teste de Sensibilidade) e em técnicas de biologia molecular voltadas para identificação e tipagem de patógenos bacterianos.\n\n\n Rafaella Bonfim Barros\nGraduada em farmácia com habilitação em Bioquímica (Centro Universitário do Estado do Pará). Especialista em Toxicologia (Universidade Federal do Pará), especialista em Atenção Farmacêutica (Centro Universitário do Estado do Pará). Servidora pública estadual da Secretaria de Estado de Saúde (SESPA). Atua na Seção de Bacteriologia e Micologia do Laboratório Central do Estado do Pará (LACEN-PA) como responsável pelo setor de Micobactérias. Desenvolvendo atividades de monitoramento das redes laboratoriais (TRM-TB, Cultura Ogawa, Baciloscopia, IGRA), dos fluxos laboratoriais, bem como realização de exames de cultura, teste de sensibilidade e de técnicas de biologia molecular.\n\n\n Victor Cezar Gomes Melo\nPossui graduação em Biomedicina pela Universidade Federal do Pará (2019). Possui experiência em biologia molecular, genética e bioquímica com ênfase em pesquisa e aplicação clínica. É habilitado em análises clínicas e Imaginologia. Concluiu a Residência Multiprofissional em Oncologia pelo Hospital João de Barros Barreto (2019-2021). Mestre em Farmacologia e Bioquímica pela Universidade Federal do Pará (2023). Atualmente, está trabalhando na Fundação HEMOPA e na Secretaria de Saúde do estado do Pará (SESPA) e LACEN-PA."
-  },
-  {
-    "objectID": "capacitacao/index.html#equipe-capacitadora",
-    "href": "capacitacao/index.html#equipe-capacitadora",
-    "title": "Quem são os protagonistas em capacitação?",
-    "section": "Equipe Capacitadora",
-    "text": "Equipe Capacitadora\n\nA equipe responsável pelas capacitações teóricas e práticas em bioinformática atua na criação de conteúdos didáticos, organização dos eventos, preparação das aulas, elaboração de formulários avaliativos, publicação das aulas gravadas, compartilhamento de materiais e mediação da comunicação entre os participantes. O grupo se reúne periodicamente e é composto pelos seguintes membros.\n\n Emilyn Costa Conceição\nBióloga (Universidade Federal do Pará), com mestrado em Doenças Infecciosas (Universidade Estadual do Pará) e doutorado em Microbiologia (Universidade Federal do Rio de Janeiro/Universidade Paris-Sud). Emilyn tem experiência em ensaios clínicos e diagnósticos de rotina com foco em biologia molecular aplicada a MTBC, NTM e Mycobacterium leprae. Ela se interessa por epidemiologia, genômica, resistência a medicamentos, bioinformática e educação científica. Atualmente é pesquisadora de pós-doutorado no TB Genomics, na Universidade de Stellenbosch, Cidade do Cabo, África do Sul, desde 2021. Sua pesquisa atual se concentra em medicina personalizada por meio do WGS como parte do SMARTT-Trial e GenPath-Africa (PARR-TB).\nFunção: Capacitadora Principal em Laboratório e Interpretação dos Dados de Bioinformática\n\n\n Abhinav Sharma\nEngenheiro da Computação e mestre em Ciência de Dados. É doutorando e bioinformático no grupo de Bioinformática da Universidade de Stellenbosch. Seu principal projeto é “Ferramentas de última geração para análise de dados de sequenciamento de M. tuberculosis usando técnicas independentes de tecnologia impulsionadas por Machine Learning”. Ele tem sido um membro ativo da comunidade Nextflow e nf-core, apaixonado por capacitar pesquisas e diagnósticos em países de baixa e média renda por meio de programas de capacitação.\nFunção: Capacitador Principal em Bioinformática\n\n\n Davi Josué Marcon\nBiotecnologista graduado pela Universidade Federal do Pará (UFPA), mestre em Biologia Parasitária na Amazônia (BPA) pela Universidade do Estado do Pará (UEPA) e doutorando no BPA/UEPA. Com foco em epidemiologia genômica, seus principais interesses incluem a busca por variantes de resistência, especialmente para novas drogas anti-TB, simulação computacional de proteínas e computação de alto desempenho utilizando pipelines desenvolvidos em Nextflow. Davi possui experiência em projetos de metagenômica e genômica.\nFunção: Monitor do estado do Pará e Apoio nas Capacitações\n\n\n Hendor Neves Ribeiro de Jesus Bacharel em biotecnologia (Universidade Federal da Bahia), possui mestrado e doutorado pelo Programa Multicêntrico em Bioquímica e Biologia Molecular (Universidade Federal da Bahia). Possui experiência em microbiologia e bioinformática, vem realizando estudos nas áreas genômica estrutural, genômica comparativa de patógenos humanos, tendo como alvo principal a predição de genes de resistência a antibióticos e fatores de virulência, além disso trabalha com identificação de microrganismos através de análises filogenéticas e filogenômicas.\nFunção: Monitor do estado da Bahia e Apoio nas Capacitações\n\n\n Lilian Eduarda de Oliveira Freitas | Faz também parte da equipe em capacitação continua e sua biografia profissional está resumida acima.\nFunção: Monitora do estado da Bahia, responsável em mediar a comunicação local entre os demais participantes do estado do Ceará e o grupo geral.\n\n\n Thiago Pinto Brasil | Faz também parte da equipe em capacitação continua e sua biografia profissional está resumida acima.\nFunção: Monitor do estado do Ceará, responsável em mediar a comunicação local entre os demais participantes do estado do Ceará e o grupo geral.\n\n\n Layana Rufino Ribeiro | Faz também parte da equipe em capacitação continua e sua biografia profissional está resumida acima.\nFunção: Comunicadora geral. Responsável de mediar a comunicação geral entre os participantes nos fóruns e canais de comunicação.\n\n\n Danna Karen Corrêa dos Santos | Faz também parte da equipe em capacitação continua e sua biografia profissional está resumida acima.\nFunção: Comunicadora geral. Responsável de mediar a comunicação geral entre os participantes nos fóruns e canais de comunicação."
-  },
-  {
-    "objectID": "contato.html",
-    "href": "contato.html",
-    "title": "Fale conosco e nos siga :)",
-    "section": "",
-    "text": "Para nos contatar envie e-mail ou contate a coordenadora do projeto - Dra Karla Lima:\n\n   reviget@gmail.com\n\n\n   +55 91 3214-2116\n\n\n   Instituto Evandro Chagas - Seção de Bacteriologia, Rodovia BR-316 km 7 s/n - Levilândia, PA, 67030-000, Brazil.\n\n\n   gov.br/iec\n\nNos siga nas redes sociais para ficar por dentro das nossas atividades:\n\n\n   @reviget\n\n\n   linkedin.com/company/reviget\n\n\n   @revigetbrasil"
-  },
-  {
-    "objectID": "dmref/data/index.html",
-    "href": "dmref/data/index.html",
-    "title": "\nDMREF Team Data\n",
-    "section": "",
-    "text": "DMREF Team Data\n\n\n\n\n\n\nTemperature dependent refractive index data for gold"
-  },
-  {
-    "objectID": "dmref/people/index.html#principal-investigators",
-    "href": "dmref/people/index.html#principal-investigators",
-    "title": "\nThe NSF DMREF Team\n",
-    "section": "Principal Investigators",
-    "text": "Principal Investigators\n\n\n\n\n  \n\n    \n\n\n\n\nNo matching items"
-  },
-  {
-    "objectID": "dmref/people/index.html#postdoctoral-fellows",
-    "href": "dmref/people/index.html#postdoctoral-fellows",
-    "title": "\nThe NSF DMREF Team\n",
-    "section": "Postdoctoral Fellows",
-    "text": "Postdoctoral Fellows\n\n\n\n\n  \n\n    \n\n\n\n\nNo matching items"
-  },
-  {
-    "objectID": "dmref/people/index.html#graduate-students",
-    "href": "dmref/people/index.html#graduate-students",
-    "title": "\nThe NSF DMREF Team\n",
-    "section": "Graduate Students",
-    "text": "Graduate Students\n\n\n\n\n  \n\n    \n\n\n\n\nNo matching items"
-  },
-  {
-    "objectID": "eventos/index.html",
-    "href": "eventos/index.html",
-    "title": "EVENTOS de Capacitação E DISSEMINACAO CIENTÍFICA",
-    "section": "",
-    "text": "Webinário - Dia Mudial de Combate à Tuberculose 31 de março de 2025: Link para a gravação do evento (em andamento).\nTreinamento continuado computacional em Bionformática - 24 encontros online - em andamento."
-  },
-  {
-    "objectID": "eventos/index.html#ano-2025",
-    "href": "eventos/index.html#ano-2025",
-    "title": "EVENTOS de Capacitação E DISSEMINACAO CIENTÍFICA",
-    "section": "",
-    "text": "Webinário - Dia Mudial de Combate à Tuberculose 31 de março de 2025: Link para a gravação do evento (em andamento).\nTreinamento continuado computacional em Bionformática - 24 encontros online - em andamento."
-  },
-  {
-    "objectID": "eventos/index.html#ano-2024",
-    "href": "eventos/index.html#ano-2024",
-    "title": "EVENTOS de Capacitação E DISSEMINACAO CIENTÍFICA",
-    "section": "ANO 2024",
-    "text": "ANO 2024\n\nESTADO DO AMAZONAS\nPeríodo: 11 a 14 de novembro de 2024. Feriado no dia 15.\nDia do Workshop: 11 de novembro de 2024, das 08:30 às 12:00.\nLocal do workshop: Av. Torquato Tapajós, 4.010 - Col. Santo Antônio, Manaus - AM (Auditório da Fundação de Vigilância em Saúde).\nLocal laboratorial: LACEN-PA: Rua Emílio Moreira 528, Centro, Manaus-AM, 69020-040.\nLocal Bioinformática: EDUCAR-AM.\nCronograma das atividades:\n\n\n\n\n\n\n\n\n\nDia\nPeríodo\nAtividade\nFacilitador\n\n\n\n\n1\nManhã\nWorkshop REVIGET: Enfrentamento da tuberculose e micobacterioses no SUS com tecnologias de NGS.  08:30–09:00: Credenciamento (MSc. Alex Brito, MSc. Abhinav Sharma)  09:00–09:10: Abertura (Dra. Adriana Ayden)  09:10–09:30: Mesa (Dr. Marco de Oliveira)  09:30–09:45: P1 “O Projeto Consolidação da REVIGET N/NE” (Dra. Karla Lima)  09:45–10:00: P2 “Situação da Tuberculose no Brasil e no Amazonas” (Dr. Maurício Ogusku)  10:00–10:20: P3 “Diagnóstico de Micobactérias e Tecnologias de NGS” (Dra. Emilyn Costa)  10:20–10:50: Coffee-Break  10:50–11:15: P4 “Acelerando o fluxo de diagnóstico por WGS” (Dra. Emilyn Costa)  11:15–11:45: Q&A (Dra. Adriana Ayden & mesa)  11:45–12:00: Encerramento (Dra. Adriana Ayden, Dra. Karla Lima)\nGrupo REVIGET e convidados\n\n\n\nTarde\nInativação, extração do DNA micobacteriano e controle de qualidade.\nEmilyn\n\n\n2\nManhã\nNormalização do DNA e início do preparo de biblioteca.\nEmilyn\n\n\n\nTarde\nContinuação do preparo de biblioteca.\nEmilyn\n\n\n3\nManhã\nFinalização do preparo de biblioteca e controle de qualidade.\nEmilyn\n\n\n\nTarde\nInício do sequenciamento; introdução a computadores.\nEmilyn\n\n\n4\nManhã\nPipelines e sessão interativa no Gitpod; Pipeline MAGMA no Gitpod.\nAbhinav\n\n\n\nTarde\nExecução do Pipeline MAGMA na plataforma Seqera; interpretação de resultados.\nAbhinav\n\n\n5\nManhã/Tarde\nFERIADO – Atividade social: visita ao centro histórico de Manaus e ao Teatro Amazonas.\nTodos\n\n\n\n\n\n\nESTADO DO CEARÁ\nPeríodo: 18 a 22 de novembro de 2024. Feriado no dia 20.\nDia do Workshop: 21 de novembro de 2024, das 08:30 às 12:00.\nLocal do workshop: Auditório da Escola de Saúde Pública, Av. Antônio Justa, 3161 – Meireles, Fortaleza – CE.\nLocal laboratorial: Lacen-Ceará, Av. Barão de Studart, 2405 – Dionísio Torres, Fortaleza – CE.\nLocal computacional: 1º dia: Escola de Saúde Pública; 2º dia: Sala de aula do Programa de Pós‑graduação em Patologia, Dep. de Patologia e Medicina Legal, FM-UFC.\n\n\n\n\n\n\n\n\n\nDia\nPeríodo\nAtividade\nFacilitador\n\n\n\n\n1\nManhã\nInativação da bactéria, extração do DNA micobacteriano e controle de qualidade; Normalização do DNA e início do preparo de biblioteca.\nEmilyn\n\n\n\nTarde\nContinuação do preparo de biblioteca.\nEmilyn\n\n\n2\nManhã\nContinuação do preparo de biblioteca.\nEmilyn\n\n\n\nTarde\nFinalização do preparo de biblioteca e controle de qualidade; início do sequenciamento.\nEmilyn\n\n\n3\nManhã\nWorkshop REVIGET:  08:30–09:00: Credenciamento (MSc. Alex Brito, MSc. Thiago Brasil)  09:00–09:10: Abertura (Dra. Cristiane Frota)  09:10–09:30: Mesa (Dra. Cristiane Frota)  09:30–09:45: P1 “Consolidação da REVIGET N/NE” (Dra. Cristiane Frota)  09:45–10:00: P2 “Situação da Tuberculose no Brasil e no Ceará” (Dr. Carlos Garcia Filho)  10:00–10:20: P3 “Diagnóstico de Micobactérias e Tecnologias de NGS” (Dra. Emilyn Costa)  10:20–10:50: Coffee-Break  10:50–11:15: P4 “Acelerando o fluxo de diagnóstico por WGS” (Dra. Emilyn Costa)  11:15–11:45: Q&A (Dra. Cristiane Frota & mesa)  11:45–12:00: Encerramento (Dra. Cristiane Frota)\nGrupo REVIGET e convidados\n\n\n\nTarde\nInício aos computadores; Pipeline MAGMA no Gitpod e Google Cloud.\nAbhinav\n\n\n4\nManhã\nPipeline MAGMA no Google Cloud pela plataforma Seqera.\nAbhinav\n\n\n\nTarde\nInterpretação dos resultados de MAGMA.\nAbhinav / Emilyn\n\n\n\n\n\n\nESTADO DO PARÁ\nPeríodo: 25 a 29 de novembro de 2024.\nDia do Workshop: 29 de novembro de 2024, das 08:30 às 12:00.\nLocal do workshop & Treinamento Laboratorial: Av. Augusto Montenegro, 524 – Parque Guajará, Belém‑PA (Auditório LACEN‑PA).\n\n\n\n\n\n\n\n\n\nDia\nPeríodo\nAtividade\nFacilitador\n\n\n\n\n25\nManhã\nInativação, extração do DNA micobacteriano e controle de qualidade.\nDavi e Alex\n\n\n26\nManhã\nNormalização do DNA e início do preparo de biblioteca (tagmentação, limpeza pós‑tagmentação e amplificação).\nDavi e Alex\n\n\n27\nManhã\nContinuação do preparo de bibliotecas: limpeza, controle de qualidade (Qubit e LabChip).\nDavi e Alex\n\n\n28\nManhã\nInício do sequenciamento: diluição das bibliotecas para 4 nM, pool, desnaturação e diluição com PhiX; configuração do MiSeq e início do sequenciamento.\nDavi e Alex\n\n\n29\nManhã\nWorkshop REVIGET:  08:30–09:00: Credenciamento (MSc. Alex Brito, MSc. Emilly Dias)  09:00–09:05: Abertura (Dra. Karla Lima)  09:05–09:15: Mesa  09:15–09:45: P1 “Consolidação da REVIGET N/NE…” (Dra. Karla Lima)  09:45–10:00: P2 “Situação da Tuberculose no Brasil e no Pará” (Dr. Carlos Albério)  10:00–10:15: P3 “Diagnóstico de Micobactérias e NGS” (Dra. Karla Lima)  10:15–10:30: Coffee-Break  10:30–10:45: P4 “NGS a partir do Escarro” (Davi Marcon)  10:45–10:55: Q&A (Dra. Karla Lima)  10:55–11:00: Encerramento (Dra. Karla Lima)\nGrupo REVIGET e convidados\n\n\n\n\n\n\nESTADO DA BAHIA\nPeríodo: 02 a 06 de dezembro de 2024.\nDia do Workshop: 02 de dezembro de 2024, das 08:30 às 12:00.\nLocal do workshop & Computacional: Auditório Sônia Andrade, Pavilhão Aluízio Prata, Instituto Gonçalo Moniz – Fiocruz Bahia, Rua Waldemar Falcão 121, Brotas, Salvador-BA.\nLocal laboratorial: LACEN-BA, Rua Waldemar Falcão, 123 – Horto Florestal, Salvador-BA, 40295-010.\n\n\n\n\n\n\n\n\n\nDia\nPeríodo\nAtividade\nFacilitador\n\n\n\n\n1\nManhã\nWorkshop REVIGET:  08:30–09:00: Credenciamento (MSc. Alex Brito, Dr. Hendor de Jesus)  09:00–09:05: Abertura (Dra. Theolis Bessa)  09:05–09:15: Mesa  09:15–09:45: P1 “Consolidação da REVIGET N/NE…” (Dra. Karla Lima)  09:45–10:00: P2 “Situação da Tuberculose no Brasil e na Bahia” (Dra. Eliana Matos)  10:00–10:15: P3 “Diagnóstico de Micobactérias e NGS” (Dra. Theolis Bessa)  10:15–10:30: Coffee-Break  10:30–10:45: P4 “NGS a partir do Escarro” (Davi Marcon)  10:45–10:55: Q&A (Dra. Theolis Bessa)  10:55–11:00: Encerramento (Dra. Theolis Bessa, Dra. Karla Lima)\nGrupo REVIGET e convidados\n\n\n\nTarde\nInativação da bactéria, extração do DNA e Qubit.\nAlex e Davi\n\n\n2\nManhã\nTeoria (Apresentação Illumina); Prática (normalização do DNA e início do preparo de biblioteca para 16 amostras).\nGustavo (Illumina)\n\n\n\nTarde\nContinuação do preparo de biblioteca para 16 amostras; Finalização e controle de qualidade.\nGustavo\n\n\n3\nManhã\nPreparo de bibliotecas para 10 amostras extras.\nAlex e Davi\n\n\n\nTarde\nDesnaturação do pool de bibliotecas e PhiX; preparo da solução de sequenciamento; configuração do MiSeq e início do sequenciamento.\nAlex e Gustavo\n\n\n4\nManhã\nBioinformática: Introdução a computadores.\nHendor\n\n\n\nTarde\nBioinformática: Pipelines e sessão interativa.\nHendor\n\n\n5\nManhã\nBioinformática: Pipeline MAGMA."
-  },
-  {
-    "objectID": "instituicoes/index.html",
-    "href": "instituicoes/index.html",
-    "title": "Quais são as instituições do REVIGET?",
-    "section": "",
-    "text": "O REVIGET é um consórcio de pesquisadores que inclui representantes de instituições de diagnóstico, pesquisa e ensino superior brasileiras e internacional.\n\nInstituto Evandro Chagas, Ananindeua, Pará, Brasil (Instituição proponente).\nLaboratórios Central do Amazonas.\nLaboratórios Central da Bahia.\nLaboratórios Central do Ceará.\nLaboratórios Central do Pará.\nFundação Oswaldo Cruz, Instituto Gonçalo Moniz, Salvador, Bahia, Brasil.\nFundação Oswaldo Cruz, Instituto Nacional de Infectologia, Rio de Janeiro, Rio de Janeiro, Brasil.\nFundação Oswaldo Cruz, Instituto Oswaldo Cruz, Rio de Janeiro, Rio de Janeiro, Brasil.\nUniversidade Federal do Ceará, Fortaleza, Ceará, Brasil.\nUniversidade Federal do Pará, Hospital Universitário João de Barros Barreto, Belém, Pará, Brasil.\nUniversidade do Estado do Pará, Belém, Pará, Brasil.\nSecretaria do Estado do Pará, Belém, Pará, Brasil.\nStellenbosch University, Faculty of Medicine and Health Sciences, Division of Molecular Biology and Human Genetics, Tuberculosis Genomics, Cidade do Cabo, África do Sul.\nStellenbosch University, School for Data Science and Computational Thinking in the Faculty of Science, Centre for Epidemic Response and Innovation, Cidade do Cabo, África do Sul.\n\n\n\n\n\n\n\n\n\n\nNo matching items"
-  },
-  {
-    "objectID": "people/alberio-carlos/index.html#education",
-    "href": "people/alberio-carlos/index.html#education",
-    "title": "Carlos Augusto Abreu Alberio",
-    "section": "Education",
-    "text": "Education\nDoutor em Doenças Tropicais (UFPA)  Especialista em Pneumologia e Tisiologia (UNIFESP)  Médico (UFPA)\n\n:::"
-  },
-  {
-    "objectID": "people/alberio-carlos/index.html#s-group-publications",
-    "href": "people/alberio-carlos/index.html#s-group-publications",
-    "title": "Carlos Augusto Abreu Alberio",
-    "section": "Carlos Augusto Abreu’s Group Publications",
-    "text": "Carlos Augusto Abreu’s Group Publications\n\n\n    \n      \n      \n    \n\n\n    \nNo matching items"
-  },
-  {
-    "objectID": "people/andrade-valnete/index.html#education",
-    "href": "people/andrade-valnete/index.html#education",
-    "title": "Valnete das Graças Dantas Andrade",
-    "section": "Education",
-    "text": "Education\nFarmácia (UFPA)  MBA em Gestão de Negócios-Saúde (FGV)  Especialista em Biossegurança para Laboratório de Saúde Pública (ENSP-FIOCRUZ)  Especialista em Gestão Pública (Centro Universitário Toledo)\n\n:::"
-  },
-  {
-    "objectID": "people/andrade-valnete/index.html#s-group-publications",
-    "href": "people/andrade-valnete/index.html#s-group-publications",
-    "title": "Valnete das Graças Dantas Andrade",
-    "section": "Valnete’s Group Publications",
-    "text": "Valnete’s Group Publications\n\n\n    \n      \n      \n    \n\n\n    \nNo matching items"
-  },
-  {
-    "objectID": "people/barros-rafaella/index.html#education",
-    "href": "people/barros-rafaella/index.html#education",
-    "title": "Rafaella Bonfim Barros",
-    "section": "Education",
-    "text": "Education\nFarmácia com Habilitação em Bioquímica (Centro Universitário do Estado do Pará)  Especialização em Toxicologia (Universidade Federal do Pará)  Especialização em Atenção Farmacêutica (Centro Universitário do Estado do Pará)\n\n:::"
-  },
-  {
-    "objectID": "people/barros-rafaella/index.html#s-group-publications",
-    "href": "people/barros-rafaella/index.html#s-group-publications",
-    "title": "Rafaella Bonfim Barros",
-    "section": "Rafaella Bonfim’s Group Publications",
-    "text": "Rafaella Bonfim’s Group Publications\n\n\n    \n      \n      \n    \n\n\n    \nNo matching items"
-  },
-  {
-    "objectID": "people/brasil-thiago/index.html#education",
-    "href": "people/brasil-thiago/index.html#education",
-    "title": "Thiago Pinto Brasil",
-    "section": "Education",
-    "text": "Education\nBacharelado | Biomedicina, Centro Universitário Christus (Unichristus)  Especialização | Microbiologia Clínica, Centro Universitário Christus (Unichristus)  Mestrado | Patologia, Faculdade de Medicina, Universidade Federal do Ceará (UFC)\n\n:::"
-  },
-  {
-    "objectID": "people/brasil-thiago/index.html#thiago-pinto-brasils-group-publications",
-    "href": "people/brasil-thiago/index.html#thiago-pinto-brasils-group-publications",
-    "title": "Thiago Pinto Brasil",
-    "section": "Thiago Pinto Brasil’s Group Publications",
-    "text": "Thiago Pinto Brasil’s Group Publications\n\n\n    \n      \n      \n    \n\n\n    \nNo matching items"
-  },
-  {
-    "objectID": "people/costa-emilyn/index.html#education",
-    "href": "people/costa-emilyn/index.html#education",
-    "title": "Emilyn Costa Conceição",
-    "section": "Education",
-    "text": "Education\nDoutorado em Microbiologia | Universidade Federal do Rio de Janeiro e Universidade Paris-Sud  Mestrado em Doenças Infecciosas | Universidade Estadual do Pará)  Graduada em Bióloga | Universidade Federal do Pará\n\n:::"
-  },
-  {
-    "objectID": "people/costa-emilyn/index.html#s-group-publications",
-    "href": "people/costa-emilyn/index.html#s-group-publications",
-    "title": "Emilyn Costa Conceição",
-    "section": "Emilyn’s Group Publications",
-    "text": "Emilyn’s Group Publications\n\n\n    \n      \n      \n    \n\n\n    \nNo matching items"
-  },
-  {
-    "objectID": "people/duarte-tonya/index.html#education",
-    "href": "people/duarte-tonya/index.html#education",
-    "title": "Tonya Azevedo Duarte",
-    "section": "Education",
-    "text": "Education\nGraduação em Medicina Veterinária, Universidade Federal da Bahia (UFBA)  Mestrado em Patologia Experimental, Universidade Federal da Bahia (UFBA)  Doutorado em Ciências, Universidade Federal do Rio de Janeiro (UFRJ)\n\n:::"
-  },
-  {
-    "objectID": "people/duarte-tonya/index.html#s-group-publications",
-    "href": "people/duarte-tonya/index.html#s-group-publications",
-    "title": "Tonya Azevedo Duarte",
-    "section": "Tonya Azevedo’s Group Publications",
-    "text": "Tonya Azevedo’s Group Publications\n\n\n    \n      \n      \n    \n\n\n    \nNo matching items"
-  },
-  {
-    "objectID": "people/frota-cristiane/index.html#education",
-    "href": "people/frota-cristiane/index.html#education",
-    "title": "Cristiane Cunha Frota",
-    "section": "Education",
-    "text": "Education\nGraduação | Farmácia e Análises Clínicas, Universidade Federal do Ceará (UFC)  Mestrado | Patologia, Universidade Federal do Ceará (UFC)  Doutorado | Micobactérias, University College London - National Institute for Medical Research\n\n:::"
-  },
-  {
-    "objectID": "people/frota-cristiane/index.html#s-group-publications",
-    "href": "people/frota-cristiane/index.html#s-group-publications",
-    "title": "Cristiane Cunha Frota",
-    "section": "Cristiane Cunha’s Group Publications",
-    "text": "Cristiane Cunha’s Group Publications\n\n\n    \n      \n      \n    \n\n\n    \nNo matching items"
-  },
-  {
-    "objectID": "people/gabriel-ingrid/index.html#education",
-    "href": "people/gabriel-ingrid/index.html#education",
-    "title": "Ingrid Pimentel Silva Gabriel",
-    "section": "Education",
-    "text": "Education\nGraduação em Biomedicina, União Metropolitana de Educação e Cultura (UNIME)\n\n:::"
-  },
-  {
-    "objectID": "people/gabriel-ingrid/index.html#s-group-publications",
-    "href": "people/gabriel-ingrid/index.html#s-group-publications",
-    "title": "Ingrid Pimentel Silva Gabriel",
-    "section": "Ingrid Pimentel Silva’s Group Publications",
-    "text": "Ingrid Pimentel Silva’s Group Publications\n\n\n    \n      \n      \n    \n\n\n    \nNo matching items"
-  },
-  {
-    "objectID": "people/gouveia-maria/index.html#education",
-    "href": "people/gouveia-maria/index.html#education",
-    "title": "Maria Isabel Montoril Gouveia",
-    "section": "Education",
-    "text": "Education\nGraduação | Ciências Biológicas, Universidade do Estado do Pará (UEPA)  Mestrado (em andamento) | Epidemiologia e Vigilância em Saúde, Instituto Evandro Chagas (IEC)\n\n:::"
-  },
-  {
-    "objectID": "people/gouveia-maria/index.html#s-group-publications",
-    "href": "people/gouveia-maria/index.html#s-group-publications",
-    "title": "Maria Isabel Montoril Gouveia",
-    "section": "Maria Isabel Montoril’s Group Publications",
-    "text": "Maria Isabel Montoril’s Group Publications\n\n\n    \n      \n      \n    \n\n\n    \nNo matching items"
-  },
-  {
-    "objectID": "people/index.html",
-    "href": "people/index.html",
-    "title": "Quem somos?",
-    "section": "",
-    "text": "Karla Valéria Batista Lima\n            \n\n            \n              Coordenadora Geral do REVIGET\n            \n\n              \n\n                \n                  Doutora em Genética e Biologia Molecular (UFPA)  Mestre em Farmacologia de Produtos Naturais (UFPA)  Graduada em Farmácia (UFPA) | 1994.\n                  \n\n              \n\n          \n        \n      \n\n    \n\n    \n\n\n\n\nNo matching items"
-  },
-  {
-    "objectID": "people/index.html#coordenação-geral",
-    "href": "people/index.html#coordenação-geral",
-    "title": "Quem somos?",
-    "section": "",
-    "text": "Karla Valéria Batista Lima\n            \n\n            \n              Coordenadora Geral do REVIGET\n            \n\n              \n\n                \n                  Doutora em Genética e Biologia Molecular (UFPA)  Mestre em Farmacologia de Produtos Naturais (UFPA)  Graduada em Farmácia (UFPA) | 1994.\n                  \n\n              \n\n          \n        \n      \n\n    \n\n    \n\n\n\n\nNo matching items"
-  },
-  {
-    "objectID": "people/index.html#capacitadores",
-    "href": "people/index.html#capacitadores",
-    "title": "Quem somos?",
-    "section": "Capacitadores 🇿🇦 🇧🇷 🇮🇳",
-    "text": "Capacitadores 🇿🇦 🇧🇷 🇮🇳\n\n\n\n\n  \n\n    \n\n    \n\n      \n        \n\n          \n            \n          \n\n          \n\n            \n              Emilyn Costa Conceição\n            \n\n            \n              Capacitadora em WGS e Análise de Dados.\n            \n\n              \n\n                \n                  Doutorado em Microbiologia | Universidade Federal do Rio de Janeiro e Universidade Paris-Sud  Mestrado em Doenças Infecciosas | Universidade Estadual do Pará)  Graduada em Bióloga | Universidade Federal do Pará\n                  \n\n              \n\n          \n        \n      \n\n    \n\n    \n\n    \n\n      \n        \n\n          \n            \n          \n\n          \n\n            \n              Abhinav Sharma\n            \n\n            \n              Capacitador em WGS (Bioinformática) e Análise de Dados\n            \n\n              \n\n                \n                  PhD Candidate | Bioinformática, Stellenbosch University\n                  \n\n              \n\n          \n        \n      \n\n    \n\n    \n\n    \n\n      \n        \n\n          \n            \n          \n\n          \n\n            \n              Robin Warren\n            \n\n            \n              Consultor para Análise e Interpretação de Dados\n            \n\n              \n\n                \n                  Doutorado | Bioquímica, Universidade de Cape Town (1995)\n                  \n\n              \n\n          \n        \n      \n\n    \n\n    \n\n    \n\n      \n        \n\n          \n            \n          \n\n          \n\n            \n              Tulio de Oliveira\n            \n\n            \n              Consultor para Análise e Interpretação de Dados\n            \n\n              \n\n                \n                  Graduação | Ciências Biológicas, Universidade Federal do Rio Grande do Sul (UFRGS)  Mestrado | Nelson R Mandela School of Medicine, África do Sul  Doutorado | Nelson R Mandela School of Medicine, África do Sul\n                  \n\n              \n\n          \n        \n      \n\n    \n\n    \n\n\n\n\nNo matching items"
-  },
-  {
-    "objectID": "people/index.html#amazonas",
-    "href": "people/index.html#amazonas",
-    "title": "Quem somos?",
-    "section": "Amazonas 🇧🇷",
-    "text": "Amazonas 🇧🇷\n\n\n\n\n  \n\n    \n\n    \n\n      \n        \n\n          \n            \n          \n\n          \n\n            \n              Walter André Junior\n            \n\n            \n              Farmacêutico-Bioquímico | Laboratório Central de Saúde Pública do Amazonas\n            \n\n              \n\n                \n                  Farmácia e Bioquímica (Universidade XYZ)  Especializações em Docência no Ensino Superior, Análises Clínicas, Sexologia, Citologia Clínica e Farmácia Hospitalar\n                  \n\n              \n\n          \n        \n      \n\n    \n\n    \n\n\n\n\nNo matching items"
-  },
-  {
-    "objectID": "people/index.html#para",
-    "href": "people/index.html#para",
-    "title": "Quem somos?",
-    "section": "Para 🇧🇷",
-    "text": "Para 🇧🇷\n\n\n\n\n  \n\n    \n\n    \n\n      \n        \n\n          \n            \n          \n\n          \n\n            \n              Alex Brito\n            \n\n            \n              Técnico em sequenciamento e Doutorando\n            \n\n              \n\n                \n                  Doutorado em andamento | PPG-BPA-IEC  Mestrado | PPG-BPA-IEC  Graduação | Universidade Federal do Pará, 1998  Especialização | Análises Clínicas com Ênfase no Diagnóstico Laboratorial de Doenças Tropicais, UFPA, 2005  Especialização | Gestão de Assistência Farmacêutica, UFSC, 2012\n                  \n\n              \n\n          \n        \n      \n\n    \n\n    \n\n    \n\n      \n        \n\n          \n            \n          \n\n          \n\n            \n              Carlos Augusto Abreu Alberio\n            \n\n            \n              Consultor e Médico Pneumologista | Universidade Federal do Pará\n            \n\n              \n\n                \n                  Doutor em Doenças Tropicais (UFPA)  Especialista em Pneumologia e Tisiologia (UNIFESP)  Médico (UFPA)\n                  \n\n              \n\n          \n        \n      \n\n    \n\n    \n\n    \n\n      \n        \n\n          \n            \n          \n\n          \n\n            \n              Danna Karen Corrêa dos Santos\n            \n\n            \n              Graduanda em Biomedicina | Instituto Evandro Chagas\n            \n\n              \n\n                \n                  Graduação (em andamento) | Biomedicina, Universidade do Estado do Pará (UEPA)\n                  \n\n              \n\n          \n        \n      \n\n    \n\n    \n\n    \n\n      \n        \n\n          \n            \n          \n\n          \n\n            \n              Davi Josué Marcon\n            \n\n            \n              Mestrando em Biologia Parasitária na Amazônia | Universidade do Estado do Pará\n            \n\n              \n\n                \n                  Graduação | Biotecnologia, Universidade Federal do Pará  Mestrado (em andamento) | Biologia Parasitária na Amazônia, Universidade do Estado do Pará\n                  \n\n              \n\n          \n        \n      \n\n    \n\n    \n\n    \n\n      \n        \n\n          \n            \n          \n\n          \n\n            \n              Emilly Gabriele Ribeiro Dias\n            \n\n            \n              Pesquisadora em epidemiologia da tuberculose e analista de bigdata\n            \n\n              \n\n                \n                  Biomédica (Universidade da Amazônia)  Mestrado e Doutorado (em andamento) em Biologia Parasitária na Amazônia (Universidade do Estado do Pará/IEC)\n                  \n\n              \n\n          \n        \n      \n\n    \n\n    \n\n    \n\n      \n        \n\n          \n            \n          \n\n          \n\n            \n              Emmily Oliveira Amador\n            \n\n            \n              Doutoranda em Biologia Parasitária na Amazônia, UEPA | Docente\n            \n\n              \n\n                \n                  Graduação | Farmácia, Universidade da Amazônia  Mestrado | Biologia Parasitária na Amazônia, Universidade do Estado do Pará\n                  \n\n              \n\n          \n        \n      \n\n    \n\n    \n\n    \n\n      \n        \n\n          \n            \n          \n\n          \n\n            \n              Ismari Perini Furlaneto\n            \n\n            \n              Docente do curso de medicina do Centro Universitário do Estado do Pará\n            \n\n              \n\n                \n                  Doutorado em Biologia Parasitária na Amazônia (Universidade do Estado do Pará/Instituto Evandro Chagas)  Mestrado em Doenças Tropicais (Universidade Federal do Pará)  Especialização em Educação em Saúde (Faculdade de Medicina da Universidade de São Paulo)  Bacharelado em Farmácia (Centro Universitário do Estado do Pará)\n                  \n\n              \n\n          \n        \n      \n\n    \n\n    \n\n    \n\n      \n        \n\n          \n            \n          \n\n          \n\n            \n              José Anderson Monteiro Pantoja\n            \n\n            \n              Graduando em Ciências Biológicas | Instituto Evandro Chagas\n            \n\n              \n\n                \n                  Graduação (em andamento) | Ciências Biológicas, Universidade do Estado do Pará (UEPA)\n                  \n\n              \n\n          \n        \n      \n\n    \n\n    \n\n    \n\n      \n        \n\n          \n            \n          \n\n          \n\n            \n              Layana Rufino Ribeiro\n            \n\n            \n              Mestranda em Epidemiologia e Vigilância em Saúde e bolsista REVIGET\n            \n\n              \n\n                \n                  Graduação | Ciências Biológicas, Universidade do Estado do Pará  Mestrado (em andamento) | Programa de Pós-graduação em Epidemiologia e Vigilância em Saúde, Instituto Evandro Chagas\n                  \n\n              \n\n          \n        \n      \n\n    \n\n    \n\n    \n\n      \n        \n\n          \n            \n          \n\n          \n\n            \n              Lúcia Helena Martins Tavares Monteiro\n            \n\n            \n              Consultora do estado do Pará no projeto REVIGET\n            \n\n              \n\n                \n                  Graduação em Medicina  Pós-graduação em Saúde Pública  Mestrado em Epidemiologia\n                  \n\n              \n\n          \n        \n      \n\n    \n\n    \n\n    \n\n      \n        \n\n          \n            \n          \n\n          \n\n            \n              Maria Isabel Montoril Gouveia\n            \n\n            \n              Mestranda em Epidemiologia e Vigilância em Saúde | Instituto Evandro Chagas\n            \n\n              \n\n                \n                  Graduação | Ciências Biológicas, Universidade do Estado do Pará (UEPA)  Mestrado (em andamento) | Epidemiologia e Vigilância em Saúde, Instituto Evandro Chagas (IEC)\n                  \n\n              \n\n          \n        \n      \n\n    \n\n    \n\n    \n\n      \n        \n\n          \n            \n          \n\n          \n\n            \n              Rafaella Bonfim Barros\n            \n\n            \n              Responsável pelo setor de Micobactérias no Laboratório Central do Estado do Pará (LACEN-PA)\n            \n\n              \n\n                \n                  Farmácia com Habilitação em Bioquímica (Centro Universitário do Estado do Pará)  Especialização em Toxicologia (Universidade Federal do Pará)  Especialização em Atenção Farmacêutica (Centro Universitário do Estado do Pará)\n                  \n\n              \n\n          \n        \n      \n\n    \n\n    \n\n    \n\n      \n        \n\n          \n            \n          \n\n          \n\n            \n              Ricardo José de Paula Souza e Guimarães\n            \n\n            \n              Tecnologista em Geoprocessamento no projeto REVIGET\n            \n\n              \n\n                \n                  Ciências Biológicas (Universidade de Taubaté)  Especialização em Informática na Saúde (UFRN)  Mestrado em Sensoriamento Remoto (INPE)  Doutorado em Biomedicina (Instituto de Ensino e Pesquisa da Santa Casa de Belo Horizonte)  Pós-doutorado em Ciências da Saúde (Instituto René Rachou/Fiocruz-MG)\n                  \n\n              \n\n          \n        \n      \n\n    \n\n    \n\n    \n\n      \n        \n\n          \n            \n          \n\n          \n\n            \n              Valnete das Graças Dantas Andrade\n            \n\n            \n              Consultora do LACEN-PA no projeto REVIGET\n            \n\n              \n\n                \n                  Farmácia (UFPA)  MBA em Gestão de Negócios-Saúde (FGV)  Especialista em Biossegurança para Laboratório de Saúde Pública (ENSP-FIOCRUZ)  Especialista em Gestão Pública (Centro Universitário Toledo)\n                  \n\n              \n\n          \n        \n      \n\n    \n\n    \n\n\n\n\nNo matching items"
-  },
-  {
-    "objectID": "people/index.html#ceara",
-    "href": "people/index.html#ceara",
-    "title": "Quem somos?",
-    "section": "Ceara 🇧🇷",
-    "text": "Ceara 🇧🇷\n\n\n\n\n  \n\n    \n\n    \n\n      \n        \n\n          \n            \n          \n\n          \n\n            \n              Thiago Pinto Brasil\n            \n\n            \n              Mestre em Patologia | Universidade Federal do Ceará\n            \n\n              \n\n                \n                  Bacharelado | Biomedicina, Centro Universitário Christus (Unichristus)  Especialização | Microbiologia Clínica, Centro Universitário Christus (Unichristus)  Mestrado | Patologia, Faculdade de Medicina, Universidade Federal do Ceará (UFC)\n                  \n\n              \n\n          \n        \n      \n\n    \n\n    \n\n    \n\n      \n        \n\n          \n            \n          \n\n          \n\n            \n              Soraya de Oliveira Sancho\n            \n\n            \n              Pós-doutora em Biotecnologia | Universidade Federal do Ceará\n            \n\n              \n\n                \n                  Graduação | Engenharia de Alimentos, Universidade Federal do Ceará (UFC)  Especialização | Vigilância Sanitária de Alimentos, Universidade Estadual do Ceará (UECE)  Mestrado | Tecnologia de Alimentos, Universidade Federal do Ceará (UFC)  Doutorado | Biotecnologia, Rede Nordeste de Biotecnologia (Renorbio) - UFC  Pós-doutorado | Biotecnologia, Universidade Federal do Ceará (UFC)  Pós-doutorado | Tecnologia de Alimentos, Universidade Federal do Ceará (UFC)  Pós-doutorado | Ciência e Tecnologia de Alimentos, Universidade Federal do Ceará (UFC)\n                  \n\n              \n\n          \n        \n      \n\n    \n\n    \n\n\n\n\nNo matching items"
-  },
-  {
-    "objectID": "people/index.html#bahia",
-    "href": "people/index.html#bahia",
-    "title": "Quem somos?",
-    "section": "Bahia 🇧🇷",
-    "text": "Bahia 🇧🇷\n\n\n\n\n  \n\n    \n\n    \n\n      \n        \n\n          \n            \n          \n\n          \n\n            \n              Marcela Kelly Astete Gómez\n            \n\n            \n              Especialista em Biologia Molecular e Sequenciamento de Nova Geração\n            \n\n              \n\n                \n                  Graduação | Biomedicina, Universidade Tiradentes (UNIT), Aracaju, Sergipe (2003)  Especialização | Citogenética Humana, Universidade Católica do Salvador (UCSAL) (2007)  Mestrado | Biotecnologia em Saúde e Medicina Investigativa (PgBSMI), Fundação Oswaldo Cruz (FIOCRUZ-BA) (2011)\n                  \n\n              \n\n          \n        \n      \n\n    \n\n    \n\n    \n\n      \n        \n\n          \n            \n          \n\n          \n\n            \n              Tonya Azevedo Duarte\n            \n\n            \n              Professora Associada | UFBA\n            \n\n              \n\n                \n                  Graduação em Medicina Veterinária, Universidade Federal da Bahia (UFBA)  Mestrado em Patologia Experimental, Universidade Federal da Bahia (UFBA)  Doutorado em Ciências, Universidade Federal do Rio de Janeiro (UFRJ)\n                  \n\n              \n\n          \n        \n      \n\n    \n\n    \n\n    \n\n      \n        \n\n          \n            \n          \n\n          \n\n            \n              Ingrid Pimentel Silva Gabriel\n            \n\n            \n              Biomédica | Grupo de Pesquisa Clínica Fiocruz em Tuberculose\n            \n\n              \n\n                \n                  Graduação em Biomedicina, União Metropolitana de Educação e Cultura (UNIME)\n                  \n\n              \n\n          \n        \n      \n\n    \n\n    \n\n    \n\n      \n        \n\n          \n            \n          \n\n          \n\n            \n              Vanessa Brandão Nardy\n            \n\n            \n              Analista Clínica | LACEN-BA\n            \n\n              \n\n                \n                  Graduação em Ciências Biológicas, Universidade Estadual do Sudoeste da Bahia  Mestrado em Biotecnologia em Saúde e Medicina Investigativa, Fundação Oswaldo Cruz (FIOCRUZ)\n                  \n\n              \n\n          \n        \n      \n\n    \n\n    \n\n    \n\n      \n        \n\n          \n            \n          \n\n          \n\n            \n              Erivelton Oliveira\n            \n\n            \n              Farmacêutico Bioquímico | LACEN-BA\n            \n\n              \n\n                \n                  Graduação em Farmácia e Bioquímica (Universidade Federal da Bahia)  Especialização em Saúde Coletiva (ISC/UFBA)  Sanitarista (ESPBA)  Mestrado (Fiocruz/Bahia)\n                  \n\n              \n\n          \n        \n      \n\n    \n\n    \n\n    \n\n      \n        \n\n          \n            \n          \n\n          \n\n            \n              Felicidade Mota Pereira\n            \n\n            \n              Farmacêutica Bioquímica | LACEN-BA\n            \n\n              \n\n                \n                  Graduação em Farmácia e Bioquímica  Doutorado em Ciências com ênfase em Biotecnologia em Saúde e Medicina Investigativa (Fiocruz-Bahia)\n                  \n\n              \n\n          \n        \n      \n\n    \n\n    \n\n    \n\n      \n        \n\n          \n            \n          \n\n          \n\n            \n              Hendor Neves Ribeiro de Jesus\n            \n\n            \n              Pesquisador em Genômica e Bioinformática | Fiocruz\n            \n\n              \n\n                \n                  Bacharel em Biotecnologia (Universidade Federal da Bahia)  Mestrado em Bioquímica e Biologia Molecular (Universidade Federal da Bahia)  Doutorado em Bioquímica e Biologia Molecular (Universidade Federal da Bahia)\n                  \n\n              \n\n          \n        \n      \n\n    \n\n    \n\n\n\n\nNo matching items"
-  },
-  {
-    "objectID": "people/index.html#coordenação-regional",
-    "href": "people/index.html#coordenação-regional",
-    "title": "Quem somos?",
-    "section": "Coordenação Regional 🇧🇷",
-    "text": "Coordenação Regional 🇧🇷\n\n\n\n\n  \n\n    \n\n    \n\n      \n        \n\n          \n            \n          \n\n          \n\n            \n              Adriana Ayden Ferreira\n            \n\n            \n              Levantamento e processamento de amostras, obtenção de dados e liberação de diagnósticos\n            \n\n              \n\n                \n                  Farmácia com habilitação em Bioquímica (Universidade Federal do Amazonas)  Especialista em Epidemiologia Aplicada aos Serviços do SUS (Fiocruz)\n                  \n\n              \n\n          \n        \n      \n\n    \n\n    \n\n    \n\n      \n        \n\n          \n            \n          \n\n          \n\n            \n              Cristiane Cunha Frota\n            \n\n            \n              Professora Titular | Universidade Federal do Ceará\n            \n\n              \n\n                \n                  Graduação | Farmácia e Análises Clínicas, Universidade Federal do Ceará (UFC)  Mestrado | Patologia, Universidade Federal do Ceará (UFC)  Doutorado | Micobactérias, University College London - National Institute for Medical Research\n                  \n\n              \n\n          \n        \n      \n\n    \n\n    \n\n    \n\n      \n        \n\n          \n            \n          \n\n          \n\n            \n              Theolis Costa Barbosa Bessa\n            \n\n            \n              Tecnologista em Saúde Pública | Instituto Gonçalo Moniz - Fiocruz\n            \n\n              \n\n                \n                  Bióloga (Universidade Federal da Bahia)  Mestrado em Imunologia (Universidade Federal da Bahia)  Doutorado em Patologia Humana (Universidade Federal da Bahia)\n                  \n\n              \n\n          \n        \n      \n\n    \n\n    \n\n\n\n\nNo matching items"
-  },
-  {
-    "objectID": "people/index.html#rio-de-janeiro",
-    "href": "people/index.html#rio-de-janeiro",
-    "title": "Quem somos?",
-    "section": "Rio de Janeiro 🇧🇷",
-    "text": "Rio de Janeiro 🇧🇷\n\n\n\n\n  \n\n    \n\n    \n\n      \n        \n\n          \n            \n          \n\n          \n\n            \n              Leonardo Bruno Paz Ferreira Barreto\n            \n\n            \n              Tecnologista em Saúde Pública e Especialista em Micobactérias\n            \n\n              \n\n                \n                  [object Object]\n                  \n\n              \n\n          \n        \n      \n\n    \n\n    \n\n    \n\n      \n        \n\n          \n            \n          \n\n          \n\n            \n              Maria Cristina da Silva Lourenço\n            \n\n            \n              Pesquisadora em Saúde e Diretora do Laboratório de Bacteriologia e Bioensaios do INI\n            \n\n              \n\n                \n                  Graduação | Farmácia, Universidade Federal do Rio de Janeiro (UFRJ) (1977)  Mestrado  Microbiologia, Universidade Federal do Rio de Janeiro (UFRJ) (1998)  Especialização | Microbiologia Clínica, Universidade Federal do Rio de Janeiro (UFRJ)\n                  \n\n              \n\n          \n        \n      \n\n    \n\n    \n\n    \n\n      \n        \n\n          \n            \n          \n\n          \n\n            \n              Philip Noel Suffys\n            \n\n            \n              Chefe do Laboratório de Biologia Molecular Aplicada em Micobactérias (LABMAM) do Instituto Oswaldo Cruz da Fiocruz\n            \n\n              \n\n                \n                  Graduação | Biologia, Rijksuniversiteit te Gent (1985)  Doutorado | Biologia Molecular, Rijksuniversiteit te Gent (1989)\n                  \n\n              \n\n          \n        \n      \n\n    \n\n    \n\n\n\n\nNo matching items"
-  },
-  {
-    "objectID": "people/junior-walter/index.html#education",
-    "href": "people/junior-walter/index.html#education",
-    "title": "Walter André Junior",
-    "section": "Education",
-    "text": "Education\nFarmácia e Bioquímica (Universidade XYZ)  Especializações em Docência no Ensino Superior, Análises Clínicas, Sexologia, Citologia Clínica e Farmácia Hospitalar\n\n:::"
-  },
-  {
-    "objectID": "people/junior-walter/index.html#s-group-publications",
-    "href": "people/junior-walter/index.html#s-group-publications",
-    "title": "Walter André Junior",
-    "section": "Walter André’s Group Publications",
-    "text": "Walter André’s Group Publications\n\n\n    \n      \n      \n    \n\n\n    \nNo matching items"
-  },
-  {
-    "objectID": "people/lourenco-cristina/index.html#education",
-    "href": "people/lourenco-cristina/index.html#education",
-    "title": "Maria Cristina da Silva Lourenço",
-    "section": "Education",
-    "text": "Education\nGraduação | Farmácia, Universidade Federal do Rio de Janeiro (UFRJ) (1977)  Mestrado  Microbiologia, Universidade Federal do Rio de Janeiro (UFRJ) (1998)  Especialização | Microbiologia Clínica, Universidade Federal do Rio de Janeiro (UFRJ)\n\n:::"
-  },
-  {
-    "objectID": "people/lourenco-cristina/index.html#maria-cristinas-group-publications",
-    "href": "people/lourenco-cristina/index.html#maria-cristinas-group-publications",
-    "title": "Maria Cristina da Silva Lourenço",
-    "section": "Maria Cristina’s Group Publications",
-    "text": "Maria Cristina’s Group Publications\n\n\n    \n      \n      \n    \n\n\n    \nNo matching items"
-  },
-  {
-    "objectID": "people/monteiro-lucia/index.html#education",
-    "href": "people/monteiro-lucia/index.html#education",
-    "title": "Lúcia Helena Martins Tavares Monteiro",
-    "section": "Education",
-    "text": "Education\nGraduação em Medicina  Pós-graduação em Saúde Pública  Mestrado em Epidemiologia\n\n:::"
-  },
-  {
-    "objectID": "people/monteiro-lucia/index.html#s-group-publications",
-    "href": "people/monteiro-lucia/index.html#s-group-publications",
-    "title": "Lúcia Helena Martins Tavares Monteiro",
-    "section": "Lúcia Helena Martins Tavares’s Group Publications",
-    "text": "Lúcia Helena Martins Tavares’s Group Publications\n\n\n    \n      \n      \n    \n\n\n    \nNo matching items"
-  },
-  {
-    "objectID": "people/oliveira-erivelton/index.html#education",
-    "href": "people/oliveira-erivelton/index.html#education",
-    "title": "Erivelton Oliveira",
-    "section": "Education",
-    "text": "Education\nGraduação em Farmácia e Bioquímica (Universidade Federal da Bahia)  Especialização em Saúde Coletiva (ISC/UFBA)  Sanitarista (ESPBA)  Mestrado (Fiocruz/Bahia)\n\n:::"
-  },
-  {
-    "objectID": "people/oliveira-erivelton/index.html#s-group-publications",
-    "href": "people/oliveira-erivelton/index.html#s-group-publications",
-    "title": "Erivelton Oliveira",
-    "section": "Erivelton’s Group Publications",
-    "text": "Erivelton’s Group Publications\n\n\n    \n      \n      \n    \n\n\n    \nNo matching items"
-  },
-  {
-    "objectID": "people/pantoja-jose/index.html#education",
-    "href": "people/pantoja-jose/index.html#education",
-    "title": "José Anderson Monteiro Pantoja",
-    "section": "Education",
-    "text": "Education\nGraduação (em andamento) | Ciências Biológicas, Universidade do Estado do Pará (UEPA)\n\n:::"
-  },
-  {
-    "objectID": "people/pantoja-jose/index.html#s-group-publications",
-    "href": "people/pantoja-jose/index.html#s-group-publications",
-    "title": "José Anderson Monteiro Pantoja",
-    "section": "José Anderson’s Group Publications",
-    "text": "José Anderson’s Group Publications\n\n\n    \n      \n      \n    \n\n\n    \nNo matching items"
-  },
-  {
-    "objectID": "people/quaresma-ana/index.html#education",
-    "href": "people/quaresma-ana/index.html#education",
-    "title": "Ana Judith Pires Garcia Quaresma",
-    "section": "Education",
-    "text": "Education\nMestrado | Biologia Parasitária na Amazônia, Universidade do Estado do Pará  Graduação | Farmácia, Centro Universitário do Estado do Pará  Especialização | Análises Clínicas com Ênfase no Diagnóstico de Doenças Tropicais, Universidade Federal do Pará\n\n:::"
-  },
-  {
-    "objectID": "people/quaresma-ana/index.html#s-group-publications",
-    "href": "people/quaresma-ana/index.html#s-group-publications",
-    "title": "Ana Judith Pires Garcia Quaresma",
-    "section": "Ana Judith’s Group Publications",
-    "text": "Ana Judith’s Group Publications\n\n\n    \n      \n      \n    \n\n\n    \nNo matching items"
-  },
-  {
-    "objectID": "people/sancho-soraya/index.html#education",
-    "href": "people/sancho-soraya/index.html#education",
-    "title": "Soraya de Oliveira Sancho",
-    "section": "Education",
-    "text": "Education\nGraduação | Engenharia de Alimentos, Universidade Federal do Ceará (UFC)  Especialização | Vigilância Sanitária de Alimentos, Universidade Estadual do Ceará (UECE)  Mestrado | Tecnologia de Alimentos, Universidade Federal do Ceará (UFC)  Doutorado | Biotecnologia, Rede Nordeste de Biotecnologia (Renorbio) - UFC  Pós-doutorado | Biotecnologia, Universidade Federal do Ceará (UFC)  Pós-doutorado | Tecnologia de Alimentos, Universidade Federal do Ceará (UFC)  Pós-doutorado | Ciência e Tecnologia de Alimentos, Universidade Federal do Ceará (UFC)\n\n:::"
-  },
-  {
-    "objectID": "people/sancho-soraya/index.html#s-group-publications",
-    "href": "people/sancho-soraya/index.html#s-group-publications",
-    "title": "Soraya de Oliveira Sancho",
-    "section": "Soraya de Oliveira’s Group Publications",
-    "text": "Soraya de Oliveira’s Group Publications\n\n\n    \n      \n      \n    \n\n\n    \nNo matching items"
-  },
-  {
-    "objectID": "people/sharma-abhinav/index.html#education",
-    "href": "people/sharma-abhinav/index.html#education",
-    "title": "Abhinav Sharma",
-    "section": "Education",
-    "text": "Education\nPhD Candidate | Bioinformática, Stellenbosch University\n\n:::"
-  },
-  {
-    "objectID": "people/sharma-abhinav/index.html#s-group-publications",
-    "href": "people/sharma-abhinav/index.html#s-group-publications",
-    "title": "Abhinav Sharma",
-    "section": "Abhinav’s Group Publications",
-    "text": "Abhinav’s Group Publications\n\n\n    \n      \n      \n    \n\n\n    \nNo matching items"
-  },
-  {
-    "objectID": "people/warren-rob/index.html#education",
-    "href": "people/warren-rob/index.html#education",
-    "title": "Robin Warren",
-    "section": "Education",
-    "text": "Education\nDoutorado | Bioquímica, Universidade de Cape Town (1995)\n\n:::"
-  },
-  {
-    "objectID": "people/warren-rob/index.html#s-group-publications",
-    "href": "people/warren-rob/index.html#s-group-publications",
-    "title": "Robin Warren",
-    "section": "Robin’s Group Publications",
-    "text": "Robin’s Group Publications\n\n\n    \n      \n      \n    \n\n\n    \nNo matching items"
-  },
-  {
-    "objectID": "revigen/index.html#revigen",
-    "href": "revigen/index.html#revigen",
-    "title": "REVIGEN",
-    "section": "REVIGEN",
-    "text": "REVIGEN\n\nO que é?\nO REVIGEN (Rede Genômica para Medicina de Precisão e Vigilância de Doenças Infecciosas de Alta Prevalência) é uma iniciativa estratégica voltada à consolidação de uma rede colaborativa no Norte e Nordeste do Brasil, com foco na integração de tecnologias genômicas à saúde pública.\nElaborado com base na experiência e nos avanços do REVIGET (Rede de Vigilância Epidemio-Genômica da Tuberculose), o projeto amplia esse modelo para diferentes patógenos de relevância em saúde pública.\nO REVIGEN reúne instituições de pesquisa, laboratórios centrais (LACENs) e serviços de saúde para fortalecer a capacidade de diagnóstico, vigilância e resposta a doenças infecciosas de grande impacto, como tuberculose, infecções bacterianas resistentes, vírus emergentes, fungos e parasitas.\nPor meio do uso de sequenciamento de nova geração (NGS), bioinformática e análise integrada de dados clínicos, epidemiológicos e espaciais, o REVIGEN promove a medicina de precisão e a tomada de decisão baseada em evidências. A iniciativa também prioriza a formação de recursos humanos, a equidade regional e a sustentabilidade das ações no Sistema Único de Saúde (SUS), contribuindo para a modernização da vigilância em saúde e o enfrentamento de ameaças infecciosas no século XXI.\nInteressado em Participar? Preencha o formulário a Seguir"
-  },
-  {
-    "objectID": "revigen/index.html#formulários",
-    "href": "revigen/index.html#formulários",
-    "title": "REVIGEN",
-    "section": "Formulários",
-    "text": "Formulários\n\nEntre no Nosso Radar!\n\n\n\n📢 Gostou da palestra?\nGostaríamos de contar com a sua presença nos próximos encontros e compartilhar mais sobre as iniciativas da Revigen.\nPreencha o formulário para:\n\nGarantir sua participação em futuras atividades\nReceber conteúdos exclusivos\nSaber mais sobre a pós-graduação Revigen\n\n📝 Formulário 1: Frequência e Radar | 🔗 Acesse-o aqui\n\n\n\n\n\nInteresse em Turma Especial de Pós-Graduação?\n\n\n\n📢 Consulta Pública de Interesse – Turma Especial de Pós-Graduação (Mestrado/Doutorado)\nA Rede REVIGEN, está realizando uma consulta pública de interesse para identificar profissionais que tenham interesse em participar de uma Turma Especial de Pós-Graduação (Mestrado ou Doutorado), vinculada ao Programa de Pós-Graduação em Biologia Parasitária na Amazônia (UEPA/IEC), voltada a profissionais inseridos a instituições de saúde, principalmente nas regiões Norte e Nordeste do Brasil.\n⚠️ O preenchimento do formulário não caracteriza inscrição no processo seletivo, servindo apenas para mapear o interesse e apoiar o planejamento de uma futura chamada.\n📝 Formulário 2: Interesse na Pós-Graduação | 🔗 Acesse-o aqui\n📅 Prazo para preenchimento: até o dia 06/05/2026."
+    "text": "Nota\n\n\n\nA REVIGET deu origem à Rede REVIGEN, que amplia a vigilância genômica da tuberculose para outras doenças infecciosas de alta prevalência. Os registros de atividades da REVIGET continuam disponíveis em Novidades, Eventos e Capacitação.\n\n\nO projeto Consolidação da Rede de Vigilância Genômica da Tuberculose (REVIGET) Norte e Nordeste (N/NE) - Brasil foi estabelecido em dezembro de 2023 com financiamento do Departamento de HIV/AIDS, Tuberculose, Hepatites Virais e IST do Ministério da Saúde - DATHI/SVSA/MS e do Departamento de Ciência e Tecnologia do Ministério da Saúde – Decit/SECTICS/MS, o Conselho Nacional de Desenvolvimento Científico e Tecnológico – CNPq.\nAlém da capacitação, outros objetivos incluem a própria vigilância:\n\nVigilância de mutações associadas a TBDR por meio da criação e manutenção de banco de dados com informações combinadas de resultados dos testes fenotípicos laboratoriais de testes de susceptibilidade antimicrobiana (TSA) e genotípico (mutações) obtidos por meio do WGS.\nVigilância da distribuição de linhagens do complexo Mycobacterium tuberculosis circulantes no N/NE.\nVigilância da transmissão da tuberculose droga-resistente (TBDR) por meio da associação de dados do WGS e de geoprocessamento.\nVigilância de casos de Micobactérias Não Tuberculosas (MNT) resultantes de coinfecção com TB, desafiadoras no diagnóstico laboratorial.\nElaboração de recursos didáticos, instruções de trabalho e procedimento operacional padrão (POP) em português no tema do projeto.\nDisseminação Científica e popularização da ciência por meio da educação e ações em saúde.\n\nO protocolo da rede foi publicado na Frontiers in Public Health (2025). Veja em Publicações."
   }
 ]
