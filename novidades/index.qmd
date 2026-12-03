@@ -3,7 +3,7 @@ title: "Novidades"
 page-layout: full
 format: html
 ---
-<img src="novidades.png" style="width: 65%; display: block; margin: auto;" />
+<img src="novidades-banner.png" alt="Novidades da Rede REVIGEN" style="width: 100%; max-width: 900px; display: block; margin: auto; border-radius: 8px;" />
 
 <div style="text-align: center; font-style: italic;">
 
@@ -11,17 +11,158 @@ Confira os principais marcos da nossa trajetória! Nesta série, você acompanha
 
 Aqui valorizamos quem faz ciência, saúde pública e vigilância genômica acontecerem nas regiões Norte e Nordeste do Brasil.
 
+</div>
+
 ---
 
 <div style="text-align: justify">
 
 ## 2026
 
+## THE UNION 2026 – RIO DE JANEIRO 🫁
+::: {.card}
+**Data: 17-11-2026**
+
+A REVIGEN participou da *World Conference on Lung Health 2026*, da The Union, realizada de 17 a 20 de novembro de 2026, no Rio de Janeiro.
+
+A conferência é um dos principais fóruns internacionais sobre tuberculose e saúde pulmonar. A participação fortalece as parcerias da rede e a troca de experiências em vigilância genômica.
+
+::: {.news-gallery}
+![](2026-11-17_TheUnion_1.jpg){fig-alt="Foto da novidade"}
+![](2026-11-17_TheUnion_2.jpg){fig-alt="Foto da novidade"}
+:::
+:::
+
+---
+
+## 90 ANOS DO INSTITUTO EVANDRO CHAGAS 🏛️
+::: {.card}
+**Data: 11-11-2026**
+
+Há 90 anos, o Instituto Evandro Chagas (IEC) contribui para a ciência e a saúde pública. Para celebrar essa trajetória, o IEC realizou seu Congresso Científico nos dias 11 e 12 de novembro de 2026, em Belém.
+
+A programação reuniu a história do instituto, mesas-redondas, debates atuais sobre ciência e saúde pública e diversos trabalhos científicos.
+
+A REVIGEN orgulha-se de fazer parte dessa história. Representantes da rede apresentaram colaborações, perspectivas e desafios, com ênfase no fortalecimento da vigilância genômica. Ao final do evento, membros da REVIGEN receberam prêmios de melhores e-pôsteres.
+
+::: {.news-gallery}
+![](2026-11-11_90anosIEC_1.jpg){fig-alt="Foto da novidade"}
+![](2026-11-11_90anosIEC_2.jpg){fig-alt="Foto da novidade"}
+![](2026-11-11_90anosIEC_3.jpg){fig-alt="Foto da novidade"}
+:::
+:::
+
+---
+
+## WORKSHOP NTM GENOMICS E NTM-PROFILER 🧬
+::: {.card}
+**Data: 09-11-2026**
+
+Nos dias 9 e 10 de novembro de 2026, a REVIGEN promoveu o workshop *NTM Genomics and NTM-Profiler: From Sequencing Data to Genomic Interpretation*, em parceria com o Centro Universitário do Estado do Pará (CESUPA).
+
+O workshop foi ministrado pela Dra. Emilyn Costa (Stellenbosch University) e pelo Dr. Jody Phelan (London School of Hygiene & Tropical Medicine), com apoio da Dra. Ismari Perini.
+
+Os participantes aplicaram ferramentas de bioinformática à análise genômica de micobactérias não tuberculosas (MNT), com foco na identificação de espécies, na detecção de resistência a drogas e na interpretação dos resultados com o NTM-Profiler.
+
+::: {.news-gallery}
+![](2026-11-09_NTMGenomics_1.jpg){fig-alt="Foto da novidade"}
+![](2026-11-09_NTMGenomics_2.jpg){fig-alt="Foto da novidade"}
+![](2026-11-09_NTMGenomics_3.jpg){fig-alt="Foto da novidade"}
+:::
+:::
+
+---
+
+## CURSO DE REVISÃO SISTEMÁTICA DA LITERATURA 📚
+::: {.card}
+**Data: 03-11-2026**
+
+Nos dias 3 e 4 de novembro de 2026, a REVIGEN e o Programa de Pós-Graduação em Biologia Parasitária na Amazônia (PPGBPA/UEPA) realizaram o curso *Revisão Sistemática da Literatura: da pergunta ao PRISMA*.
+
+O curso foi ministrado pela Dra. Emilyn Costa (Stellenbosch University), no Centro de Ciências Biológicas e da Saúde (CCBS/UEPA), em formato presencial e on-line. Os participantes trabalharam as principais etapas de uma revisão sistemática, da pergunta de pesquisa ao relato pelo PRISMA.
+
+::: {.news-gallery}
+![](2026-11-03_RevisaoSistematica_1.jpg){fig-alt="Foto da novidade"}
+:::
+:::
+
+---
+
+## PREMIAÇÃO NO SEMINÁRIO PIBIC IEC/CENP – MARIA EDUARDA AMARAL 🏆
+::: {.card}
+**Data: 01-10-2026**
+
+De 29 de setembro a 1º de outubro de 2026, ocorreu o XXXI Seminário do PIBIC IEC/CENP. Bolsistas apresentaram os trabalhos do ciclo 2025–2026 e cinco estudantes foram premiados.
+
+A bolsista PIBIC IEC/CNPq Maria Eduarda Amaral, orientanda da Dra. Karla Lima e membro da REVIGEN, conquistou o 2º lugar. Parabéns, Maria Eduarda!
+
+::: {.news-gallery}
+![](2026-10-01_PremiacaoPIBIC_1.jpg){fig-alt="Foto da novidade"}
+:::
+:::
+
+---
+
+## MEDTROP 2026 – BRASÍLIA 🧫
+::: {.card}
+**Data: 16-08-2026**
+
+De 16 a 19 de agosto de 2026, a REVIGEN participou do MEDTROP, em Brasília (DF).
+
+Adriano, Alex, Ingrid e Leonardo, alunos e membros das redes REVIGEN e REVIGET, apresentaram resumos com resultados das atividades de pesquisa. A coordenadora geral, Dra. Karla Lima, reuniu-se com representantes e participantes da rede para discutir novas colaborações.
+
+::: {.news-gallery}
+![](2026-08-16_MEDTROP2026_1.jpg){fig-alt="Foto da novidade"}
+![](2026-08-16_MEDTROP2026_2.jpg){fig-alt="Foto da novidade"}
+:::
+:::
+
+---
+
+## WORKSHOP REDCap – 2ª EDIÇÃO 💻
+::: {.card}
+**Data: 13-08-2026**
+
+Nos dias 13 e 14 de agosto de 2026, a REVIGEN realizou a 2ª edição on-line do Workshop REDCap, ministrado pelo MSc. Davi Marcon.
+
+Foram dois dias de aprendizado e troca de experiências no uso da plataforma REDCap, para qualificar as atividades de pesquisa e vigilância da rede.
+:::
+
+---
+
+## 1ª CAPACITAÇÃO EM SEQUENCIAMENTO DE GENOMA COMPLETO (WGS) 🧬
+::: {.card}
+**Data: 01-06-2026**
+
+De 1 a 12 de junho de 2026, a REVIGEN realizou sua primeira capacitação em sequenciamento de genoma completo (WGS), com atividades teóricas, práticas de laboratório e análises de bioinformática.
+
+A capacitação foi conduzida pela MSc. Danna Santos, pela MSc. Layana Rufino, pelo MSc. Alex Brito e pelo MSc. Davi Marcon. Participaram Francis Pereira e Roberto Silva (LACEN-AP) e Thiago Brasil (Universidade Federal do Ceará).
+
+A atividade ocorreu no Laboratório de Biologia Molecular da Seção de Bacteriologia e Micologia do IEC, sob coordenação da Dra. Karla Lima. Contou com a integração de outras áreas da REVIGEN: Seção de Arbovirologia (Dra. Ana Cecília Ribeiro Cruz), Seção de Virologia (Dra. Luana da Silva Soares Farias) e LABReBAC (Dra. Danielle Murici Brasiliense).
+:::
+
+---
+
+## CURSO REDCap PARA GESTORES – 1ª EDIÇÃO 💻
+::: {.card}
+**Data: 21-05-2026**
+
+Nos dias 21, 22, 28 e 29 de maio de 2026, a REVIGEN e o Setor de Tecnologia, Inovação e Comunicação do IEC ofereceram o curso *Sistema REDCap – Introdução e Conceitos para Gestores*, ministrado pelo MSc. Davi Marcon, nas modalidades presencial e EAD.
+
+O curso foi direcionado às subcoordenações do projeto. O objetivo foi apresentar os conceitos, funcionalidades e aplicações do REDCap na gestão e no monitoramento de dados de pesquisa.
+:::
+
+---
+
 ## APROVAÇÃO NO MESTRADO: ADRIANO FELIPE E JOSÉ ANDERSON 🏆
 ::: {.card}
 **Data: 10-03-2026**
 
 No dia 10 de março de 2026, os alunos Adriano Felipe e José Anderson foram aprovados no mestrado através do Programa de Pós-Graduação em Biologia Parasitária na Amazônia (UEPA). A conquista marca mais um passo importante na formação de jovens pesquisadores comprometidos com a ciência e a saúde pública na região amazônica. Parabéns, Adriano e José!
+
+::: {.news-gallery}
+![](2026-03-10_AprovacaoMmestrado_AF_JA.jpeg){fig-alt="Foto da novidade"}
+:::
 :::
 
 ---
@@ -35,6 +176,10 @@ A REVIGEN lançou uma consulta pública para uma Turma Especial de Pós-Graduaç
 A iniciativa busca mapear o interesse de profissionais da saúde das regiões Norte e Nordeste, apoiando o planejamento de futuras chamadas.
 
 ⚠️ O preenchimento não caracteriza inscrição no processo seletivo.
+
+::: {.news-gallery}
+![](2026-03-06_consultadeinteresse.jpg){fig-alt="Foto da novidade"}
+:::
 :::
 
 ---
@@ -46,6 +191,10 @@ A iniciativa busca mapear o interesse de profissionais da saúde das regiões No
 O evento abordou a integração do sequenciamento do genoma completo no cuidado de pacientes com TB resistente, com foco em contextos de recursos limitados e laboratórios supranacionais da OMS.
 
 Reforça-se o papel estratégico da genômica no enfrentamento da doença.
+
+::: {.news-gallery}
+![](2026-02-27_2WebinarInternReviget.jpeg){fig-alt="Foto da novidade"}
+:::
 :::
 
 ---
@@ -57,6 +206,11 @@ Reforça-se o papel estratégico da genômica no enfrentamento da doença.
 Defesa da dissertação *“Análise epidemio-genômica da tuberculose resistente à rifampicina no estado do Pará”*.
 
 O estudo contribui para o entendimento da transmissão, epidemiologia e resistência na TB amazônica.
+
+::: {.news-gallery}
+![](2026-01-27_DefesaMestradoLayana1.jpeg){fig-alt="Foto da novidade"}
+![](2026-01-27_DefesaMestradoLayana2.png){fig-alt="Foto da novidade"}
+:::
 :::
 
 ---
@@ -74,6 +228,13 @@ A formação incluiu:
 - Intervenções baseadas em evidências  
 
 Uma experiência internacional de alto impacto.
+
+::: {.news-gallery}
+![](2026-01-05_CursoHarvardBrasil1.jpeg){fig-alt="Foto da novidade"}
+![](2026-01-05_CursoHarvardBrasil2.jpeg){fig-alt="Foto da novidade"}
+![](2026-01-05_CursoHarvardBrasil3.jpeg){fig-alt="Foto da novidade"}
+![](2026-01-05_CursoHarvardBrasil4.jpeg){fig-alt="Foto da novidade"}
+:::
 :::
 
 ---
@@ -84,14 +245,16 @@ Uma experiência internacional de alto impacto.
 ::: {.card}
 **Data: 18-12-2025**
 
-Evento realizado no Instituto Evandro Chagas marcando o início da REVIGEN.
+O Marco Zero da REVIGEN foi realizado no Instituto Evandro Chagas (IEC) e marcou o início da Rede Genômica para Medicina de Precisão e Vigilância de Doenças Infecciosas de Alta Prevalência.
 
-Reuniu gestores e pesquisadores para estruturar ações integradas em:
-- Genômica  
-- Epidemiologia  
-- Clínica  
+O encontro reuniu gestores, pesquisadores e parceiros de diferentes instituições. A programação incluiu a mesa de abertura institucional, a apresentação dos pacotes de trabalho, as diretrizes técnicas e operacionais da rede e sessões de trabalho por Doença Infecciosa de Alta Prevalência (DIAP).
 
-Com foco no fortalecimento do SUS.
+A REVIGET deu origem a essa nova fase. A REVIGEN amplia o escopo da rede para outros patógenos, com foco no fortalecimento do SUS e no avanço da vigilância genômica.
+
+::: {.news-gallery}
+![](2025-12-18_MarcozeroREVIGEN1.jpeg){fig-alt="Foto da novidade"}
+![](2025-12-18_MarcozeroREVIGEN2.jpeg){fig-alt="Foto da novidade"}
+:::
 :::
 
 ---
@@ -103,6 +266,13 @@ Com foco no fortalecimento do SUS.
 Tema: *Da Genômica à Clínica*
 
 Evento integrou profissionais da saúde e lideranças da rede, promovendo a aplicação prática do catálogo de mutações da OMS no manejo da TB.
+
+::: {.news-gallery}
+![](2025-12-17_WorkshopClinico1.jpeg){fig-alt="Foto da novidade"}
+![](2025-12-17_WorkshopClinico2.jpeg){fig-alt="Foto da novidade"}
+![](2025-12-17_WorkshopClinico3.jpeg){fig-alt="Foto da novidade"}
+![](2025-12-17_WorkshopClinico4.jpeg){fig-alt="Foto da novidade"}
+:::
 :::
 
 ---
@@ -116,6 +286,12 @@ Defesas com nota 10 abordando:
 - Micobactérias não tuberculosas  
 
 Parabéns aos alunos!
+
+::: {.news-gallery}
+![](2025-12-12_DefesaTCCJAB1.jpeg){fig-alt="Foto da novidade"}
+![](2025-12-12_DefesaTCCJAB2.jpeg){fig-alt="Foto da novidade"}
+![](2025-12-12_DefesaTCCJAB3.jpeg){fig-alt="Foto da novidade"}
+:::
 :::
 
 ---
@@ -126,6 +302,10 @@ Parabéns aos alunos!
 
 Aprovada no programa de Epidemiologia e Vigilância em Saúde (IEC).  
 Mais um talento formado na rede!
+
+::: {.news-gallery}
+![](2025-12-11_AprovacaoAnaBeatrizMestrado.jpeg){fig-alt="Foto da novidade"}
+:::
 :::
 
 ---
@@ -135,6 +315,13 @@ Mais um talento formado na rede!
 **Data: 10-11-2025**
 
 Participação do IEC com destaque para contribuições em saúde global e TB.
+
+::: {.news-gallery}
+![](2025-11-10_COP30_1.jpeg){fig-alt="Foto da novidade"}
+![](2025-11-10_COP30_2.jpeg){fig-alt="Foto da novidade"}
+![](2025-11-10_COP30_3.jpeg){fig-alt="Foto da novidade"}
+![](2025-11-10_COP30_4.jpeg){fig-alt="Foto da novidade"}
+:::
 :::
 
 ---
@@ -146,6 +333,13 @@ Participação do IEC com destaque para contribuições em saúde global e TB.
 Participação integrada de equipes REVIGET (BA, PA, CE e Fiocruz).
 
 Fortalecimento da colaboração científica nacional.
+
+::: {.news-gallery}
+![](2025-11-02_MEDTROP2025_1.jpeg){fig-alt="Foto da novidade"}
+![](2025-11-02_MEDTROP2025_2.jpeg){fig-alt="Foto da novidade"}
+![](2025-11-02_MEDTROP2025_3.jpeg){fig-alt="Foto da novidade"}
+![](2025-11-02_MEDTROP2025_4.jpeg){fig-alt="Foto da novidade"}
+:::
 :::
 
 ---
@@ -160,6 +354,11 @@ Discussão sobre:
 - Sequenciamento genômico  
 
 Com especialistas internacionais.
+
+::: {.news-gallery}
+![](2025-10-20_2WebinarInternacional1.jpeg){fig-alt="Foto da novidade"}
+![](2025-10-20_2WebinarInternacional2.jpeg){fig-alt="Foto da novidade"}
+:::
 :::
 
 ---
@@ -174,6 +373,12 @@ Resultado direto de:
 - Capacitação  
 - Colaboração  
 - Transferência de tecnologia
+
+::: {.news-gallery}
+![](2025-10-13_IndependenteWGSCE1.jpeg){fig-alt="Foto da novidade"}
+![](2025-10-13_IndependenteWGSCE2.jpeg){fig-alt="Foto da novidade"}
+![](2025-10-13_IndependenteWGSCE3.jpeg){fig-alt="Foto da novidade"}
+:::
 :::
 
 ---
@@ -185,6 +390,11 @@ Resultado direto de:
 Workshop sobre resistência antimicrobiana e diagnóstico genômico da TB em São Paulo.
 
 Destaque para capacitação profissional em WGS.
+
+::: {.news-gallery}
+![](2025-10-09_GENTB-ProCura1.jpeg){fig-alt="Foto da novidade"}
+![](2025-10-09_GENTB-ProCura2.jpeg){fig-alt="Foto da novidade"}
+:::
 :::
 
 ---
@@ -199,6 +409,11 @@ Foco em:
 - Educação em saúde  
 - Prevenção da TB  
 - Engajamento comunitário
+
+::: {.news-gallery}
+![](2025-09-29_Acaosocial1.jpeg){fig-alt="Foto da novidade"}
+![](2025-09-29_Acaosocial2.jpeg){fig-alt="Foto da novidade"}
+:::
 :::
 
 ---
@@ -210,6 +425,11 @@ Foco em:
 Ciência em espaço cultural!
 
 Divulgação científica sobre TB e genômica para a comunidade.
+
+::: {.news-gallery}
+![](2025-09-05_BONODORI1.jpeg){fig-alt="Foto da novidade"}
+![](2025-09-05_BONODORI2.jpeg){fig-alt="Foto da novidade"}
+:::
 :::
 
 ---
@@ -220,6 +440,10 @@ Divulgação científica sobre TB e genômica para a comunidade.
 
 Aprovada na UFAM.  
 Mais uma conquista da rede!
+
+::: {.news-gallery}
+![](2025-08-20_AprovacaoMestradoLilian.jpeg){fig-alt="Foto da novidade"}
+:::
 :::
 
 ---
@@ -231,6 +455,12 @@ Mais uma conquista da rede!
 Equipe REVIGET apresentou trabalhos em um dos maiores eventos de genética do país.
 
 Fortalecimento da formação científica.
+::: {.news-gallery}
+![](2025-08-13_CBG_1.jpg){fig-alt="Foto da novidade"}
+![](2025-08-13_CBG_2.jpg){fig-alt="Foto da novidade"}
+![](2025-08-13_CBG_4.jpg){fig-alt="Foto da novidade"}
+![](2025-08-13_CBG_6.JPG){fig-alt="Foto da novidade"}
+:::
 </div>
 :::
 
@@ -245,7 +475,7 @@ Fortalecimento da formação científica.
 No dia 12 de maio de 2025, o bolsita REVIGET Davi Marcon foi aprovado no doutorado do Programa de Pós-Graduação em Biologia Parasitária na Amazônia (PPGBPA/UEPA/IEC). A conquista marca mais um passo importante na formação de jovens pesquisadores comprometidos com a ciência e a saúde pública na região amazônica. Parabéns, Davi!
 
 <div style="display: flex; flex-wrap: wrap; gap: 10px;">
-  <img src="x" style="width: 48%;" />
+  <img src="2025-05-12_Aprovacao_Davi.png" style="width: 48%;" />
 </div>
 :::
 
