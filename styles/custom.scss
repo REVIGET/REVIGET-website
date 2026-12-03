@@ -400,3 +400,50 @@ div.gradient-text {
   margin-bottom: 1rem;
   border-left: 4px solid $revigen-teal;
 }
+
+/* -- instituições: grade de parceiros -- */
+.partner-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 1.2rem;
+  margin: 1rem 0 2rem 0;
+}
+.partner-card {
+  background: #fff;
+  border: 1px solid #e3e3e3;
+  border-top: 4px solid $revigen-yellow;
+  border-radius: 8px;
+  padding: 1.2rem;
+  font-size: 0.95rem;
+  line-height: 1.45;
+}
+.partner-card img {
+  display: block;
+  height: 110px;
+  width: 100%;
+  object-fit: contain;
+  margin: 0 auto 1rem auto;
+}
+.partner-logo-text {
+  height: 110px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 1rem;
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 700;
+  font-size: 2.6rem;
+  letter-spacing: 1px;
+  color: $revigen-teal;
+}
+.funder-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 2.5rem;
+  margin: 1.5rem 0 2rem 0;
+}
+.funder-row p { display: contents; }
+.funder-row img { height: 70px; width: auto; max-width: 320px; object-fit: contain; }
+.funder-row .partner-logo-text { height: 70px; margin: 0; font-size: 2rem; }
