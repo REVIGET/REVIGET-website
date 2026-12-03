@@ -6,8 +6,8 @@ people_group: "student"
 group: "para"
 email: monteiropantoja954@gmail.com
 education:
-  - Graduação (em andamento) | Ciências Biológicas, Universidade do Estado do Pará (UEPA)
-subtitle: "Graduando em Ciências Biológicas | Instituto Evandro Chagas"
+  - Graduação | Ciências Biológicas, Universidade do Estado do Pará (UEPA) <br> Mestrado (em andamento) | Biologia Parasitária na Amazônia, Universidade do Estado do Pará
+subtitle: "Mestrando em Biologia Parasitária na Amazônia | Universidade do Estado do Pará"
 description: "Bolsista REVIGET"
 image: avatar.jpg
 listing:
@@ -52,7 +52,7 @@ about:
 
 <div style="text-align: justify">
 
-José é graduando do sexto semestre de Ciências Biológicas pela Universidade do Estado do Pará (UEPA), foi bolsista de iniciação científica no Instituto Evandro Chagas (IEC). Possui experiência em análise de dados epidemiológicos com foco na epidemiologia da tuberculose.
+José é biólogo e mestrando no Programa de Pós-Graduação em Biologia Parasitária na Amazônia da Universidade do Estado do Pará (UEPA). Foi bolsista de iniciação científica no Instituto Evandro Chagas (IEC). Possui experiência em análise de dados epidemiológicos, com foco na epidemiologia da tuberculose e das micobactérias não tuberculosas.
 
 ## Education
 {{< meta education >}}

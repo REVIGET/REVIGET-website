@@ -78,6 +78,10 @@ Abra a pasta `REVIGET-website` no Positron (*File → Open Folder*).
    ```
 6. **Confira a publicação:** em <https://github.com/REVIGET/REVIGET-website/actions>, o fluxo **pages build and deployment** deve aparecer com ✅ verde. Depois abra <https://www.reviget.org> e recarregue com `Ctrl+Shift+R` (ou `Cmd+Shift+R` no Mac).
 
+> ⚠️ **Regra de ouro:** edite sempre os arquivos `.qmd` e salve no `main` (passo 5). **Nunca edite os arquivos `.html` direto no GitHub** (branch `gh-pages`). A próxima pessoa que publicar vai apagar essas mudanças sem perceber. Isso já aconteceu: edições de perfis feitas em maio/2026 direto no HTML se perderam e precisaram ser refeitas.
+>
+> Por isso, **sempre rode `git pull` antes de publicar**.
+
 > A pasta `_site/` não vai para o Git (está no `.gitignore`). O site publicado fica no branch `gh-pages`. O fluxo antigo `scp-to-server.yml` não é usado.
 
 ---
