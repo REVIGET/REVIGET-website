@@ -1,0 +1,53 @@
+---
+title: "Participe da REVIGEN"
+page-layout: full
+format: html
+---
+
+<div style="text-align: justify">
+
+Quer acompanhar ou participar das atividades da Rede REVIGEN? Veja abaixo as formas de se conectar com a rede. Para conhecer o projeto, acesse [O que é a REVIGEN?](../about.qmd).
+
+</div>
+
+---
+
+## Entre no nosso radar!
+<div style="text-align: justify">
+
+::: {.card}
+<img src="images/revigen-radar.png" style="float: left; width: 50%; margin-right: 15px;" alt="Entre no radar da REVIGEN" />
+
+**📢 Gostou da palestra?**
+
+Queremos contar com a sua presença nos próximos encontros e compartilhar mais sobre as iniciativas da REVIGEN.
+
+Preencha o formulário para:
+
+- garantir sua participação em futuras atividades;
+- receber conteúdos exclusivos;
+- saber mais sobre a pós-graduação REVIGEN.
+
+📝 **Formulário 1: Frequência e Radar** | 🔗 [Acesse aqui](https://forms.gle/q2jm85YrsYsuAm3Z6)
+:::
+
+</div>
+
+---
+
+## Turma Especial de Pós-Graduação (Mestrado/Doutorado)
+<div style="text-align: justify">
+
+::: {.card}
+<img src="images/consultaposgrad.jpeg" style="float: left; width: 50%; margin-right: 15px;" alt="Consulta pública de interesse - Turma Especial de Pós-Graduação" />
+
+**✅ Consulta pública de interesse encerrada**
+
+A Rede REVIGEN realizou uma consulta pública de interesse para mapear profissionais que desejam participar de uma Turma Especial de Pós-Graduação (Mestrado ou Doutorado). A turma será vinculada ao Programa de Pós-Graduação em Biologia Parasitária na Amazônia (PPGBPA - UEPA/IEC) e é voltada a profissionais de instituições de saúde, principalmente das regiões Norte e Nordeste do Brasil.
+
+O prazo para preenchimento encerrou em 06/05/2026. Obrigado a todos que responderam!
+
+📢 O edital do processo seletivo será divulgado em [Novidades](../novidades/index.qmd) e nas redes sociais da REVIGEN.
+:::
+
+</div>

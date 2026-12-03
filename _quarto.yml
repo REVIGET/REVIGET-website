@@ -1,25 +1,26 @@
 project:
   type: website
   render:
-    - "*.qmd"
+    - "**/*.qmd"
     - "!publications/_template/"
     - "!people/_template/"
 
-
 website:
-  title: "REVIGET Consortium"
+  title: "REVIGEN"
   site-url: "https://reviget.org/"
   repo-url: "https://github.com/REVIGET/REVIGET-website"
-  favicon: images/favicon.reviget.png
-  #google-analytics: "UA-177339812-1"
+  favicon: images/favicon.revigen.png
+  description: "Rede Genômica para Medicina de Precisão e Vigilância de Doenças Infecciosas de Alta Prevalência no Norte e Nordeste do Brasil (REVIGEN-DIAP N/NE)"
   twitter-card: true
-  #back-to-top-navigation: true
+  open-graph: true
+  image: images/logo.revigen.png
   page-navigation: false
   search: true
+
   page-footer:
     background: "#F6F5F3"
-    center: © 2024  &middot; Made with {{< fa brands r-project >}} and
-      [![](https://quarto.org/quarto.png){fig-alt="Quarto" width=65px}](https://quarto.org/) and [Masiello Group](https://github.com/MasielloGroup/MasielloGroupWebsite) template.
+    center: © 2024–2026 Rede REVIGEN &middot; Feito com {{< fa brands r-project >}} e
+      [![](https://quarto.org/quarto.png){fig-alt="Quarto" width=65px}](https://quarto.org/)
     right:
       - icon: github
         href: https://github.com/REVIGET/REVIGET-website
@@ -27,50 +28,33 @@ website:
   navbar:
     search: true
     title: false
-    logo: images/logo.reviget.png
+    logo: images/logo.revigen.mark.png
     background: "#F6F5F3"
-    logo-alt: "REVIGET Consortium"
+    logo-alt: "Rede REVIGEN"
     left:
-      - href: about.qmd
-        text: Sobre nós
+      - text: sobre
+        menu:
+          - href: about.qmd
+            text: A REVIGEN
+          - href: reviget.qmd
+            text: "Origem: REVIGET"
       - href: instituicoes/index.qmd
         text: instituições
       - href: people/index.qmd
         text: pessoas
       - href: capacitacao/index.qmd
         text: capacitação
-#      - href: sites/index.qmd
-#        text: locais
       - href: publications/index.qmd
-#      - text: "NSF DMREF"
-#        href: dmref/index.qmd
-#      - href: codes/index.qmd
-#        text: Codes
       - href: eventos/index.qmd
         text: eventos
+      - href: novidades/index.qmd
+        text: novidades
+      - href: revigen/index.qmd
+        text: participe
       - href: contato.qmd
         text: contato
 
-  sidebar:
-#  link each group of sidebar entries with a navbar entry by matching their titles and listing the page linked from the navbar as the first content in the sidebar
-    - id: dmref
-      title: "NSF DMREF"
-      # logo: "images/dmref-logo.png"
-      logo-href: dmref/index.qmd #avail quarto v 1.5
-      contents:
-        - href: dmref/index.qmd
-          text: Welcome to REVIGET
-        - href: dmref/people/index.qmd
-          text: The REVIGET Team
-#        - href: dmref/publications/index.qmd
-#          text: DMREF-Related Publications
-#        - href: dmref/codes/index.qmd
-#          text: Computer Codes
-#        - href: dmref/data/index.qmd
-#          text: Team Data
-
-    - id: empty-to-suppress-sidebars-on-other-pages
-
+lang: pt
 
 format:
   html:

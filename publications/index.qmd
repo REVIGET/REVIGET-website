@@ -7,18 +7,36 @@ page-layout: full
 
 <div style="text-align: justify">
 
+## Produção Científica
 
-**Artigo 1** | 🔗 [Acesse o artigo aqui](https://www.frontiersin.org/journals/microbiology/articles/10.3389/fmicb.2024.1514862/full)
+<div style="text-align: justify">
 
-Marcon DJ, Sharma A, Souza AB, Barros RB, Andrade VDGD, Guimarães RJPS, Lima LNG, Monteiro LHMT, Quaresma AJPG, Ribeiro LR, Suffys PN, Warren RM, Alberio CAA, Lima KVB, Conceição EC. *Comprehensive genomic surveillance reveals transmission profiles of extensively drug-resistant tuberculosis cases in Pará, Brazil*. *Front Microbiol*. 2025 Jan 22;15:1514862. PMID 39911713; PMC11794272.  
+### 🧬 Artigo 1  
+**Vigilância genômica de tuberculose extensivamente resistente no Pará**
 
+Marcon DJ, Sharma A, Souza AB, Barros RB, Andrade VDGD, Guimarães RJPS, Lima LNG, Monteiro LHMT, Quaresma AJPG, Ribeiro LR, Suffys PN, Warren RM, Alberio CAA, Lima KVB, Conceição EC.
+*Comprehensive genomic surveillance reveals transmission profiles of extensively drug-resistant tuberculosis cases in Pará, Brazil*. *Frontiers in Microbiology*. 2025.
+
+Este estudo descreve perfis de transmissão de casos de tuberculose extensivamente resistente no Pará, destacando o papel da vigilância genômica na compreensão da disseminação de cepas de alto impacto em saúde pública.
+
+🔗 [Acesse o artigo](https://www.frontiersin.org/journals/microbiology/articles/10.3389/fmicb.2024.1514862/full)
 
 </div>
-
 
 ---
 
 <hr>
 
-:::{#pubs}
+
+<div style="text-align: justify">
+### 🌍 Artigo 2  
+**Protocolo da rede REVIGET para vigilância epidemiológico-genômica da tuberculose**
+
+Conceição EC, Lima KVB, Frota CC, Bessa TCB, Ferreira AA, Sharma A, Marcon DJ, Ribeiro LR, Souza AB, Santos DKC, Alberio CAA, Guimarães RJPS, Furlaneto IP, Freitas LEO, Amador EO, Jesus HNR, Barreto LBPF, Lourenço MCS, de Oliveira T, Warren RM, e consórcio REVIGET.
+*Consolidation of a genomic epidemiological surveillance network for tuberculosis (REVIGET) in northern and northeastern Brazil: a study protocol*. *Frontiers in Public Health*. 2025.
+
+Este protocolo apresenta a consolidação da rede REVIGET no Norte e Nordeste do Brasil, integrando vigilância genômica, dados epidemiológicos e fortalecimento institucional para apoiar o controle da tuberculose e a tomada de decisão em saúde pública.
+
+🔗 [Acesse o artigo](https://www.frontiersin.org/journals/public-health/articles/10.3389/fpubh.2025.1668926/full)
 :::
+

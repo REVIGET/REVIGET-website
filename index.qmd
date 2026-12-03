@@ -1,55 +1,62 @@
 ---
-# title: 'Welcome to the REVIGET Consortium website.: <span style="color:#757883">Genomic surveillance for Tuberculosis</span>'
-# subtitle: "Genomic surveillance for Tuberculosis"
+pagetitle: "REVIGEN — Rede Genômica para Medicina de Precisão e Vigilância de Doenças Infecciosas"
 page-layout: full
+toc: false
 ---
-<div class="gradient-text">
 
-<div class="welcome-headline">
-Rede de Vigilância Genômica da Tuberculose Norte e Nordeste (REVIGET N/NE)<br>
-</div>
-<div class="welcome-subheadline">
-Tuberculosis Genomic Surveillance Network North and Northeast (REVIGET N/NE)
-</div>
-</div>
+::: {.revigen-hero}
+::: grid
+::: {.g-col-12 .g-col-md-5 .hero-logo}
+![](images/logo.revigen.png){fig-alt="Logo da Rede REVIGEN" width=100%}
+:::
 
-::::{.cmm-background}
+::: {.g-col-12 .g-col-md-7 .hero-text}
+::: {.gradient-text}
+::: {.welcome-headline}
+Rede Genômica para Medicina de Precisão e Vigilância de Doenças Infecciosas de Alta Prevalência no Norte e Nordeste do Brasil
+:::
+:::
+
+::: {.welcome-subheadline}
+REVIGEN-DIAP N/NE
+:::
+
+[Conheça a REVIGEN](about.qmd){.btn .btn-primary .me-2 .mb-2}
+[Participe](revigen/index.qmd){.btn .btn-outline-primary .mb-2}
+:::
+:::
+:::
+
 ::: {.content-container}
-::: {.welcome }
 
+## Bem-vindo ao site da Rede REVIGEN! {.text-center}
+
+::: {.lead .text-center}
+A REVIGEN integra genômica, dados clínicos e epidemiológicos para apoiar a medicina de precisão e a vigilância em saúde no SUS.
+:::
 
 ::: grid
-::: {.g-col-12 .g-col-lg-4 .welcome-text .sand-background style="padding: 15px;"}
+::: {.g-col-12 .g-col-md-4 .revigen-card}
+### {{< fa dna >}} Sequenciamento multipatógeno
+Sequenciamento de nova geração (NGS) de bactérias, vírus, fungos e parasitas de alta prevalência nas regiões Norte e Nordeste.
+:::
 
-Bem-vindo ao site do Projeto REVIGET!
+::: {.g-col-12 .g-col-md-4 .revigen-card}
+### {{< fa laptop-code >}} Bioinformática e dados integrados
+Pipelines padronizados e uma plataforma digital que integra dados genômicos, clínicos e epidemiológicos à RNDS.
+:::
 
-Uma iniciativa financiada pelo CNPq, Brasil.
+::: {.g-col-12 .g-col-md-4 .revigen-card}
+### {{< fa graduation-cap >}} Formação e engajamento
+Capacitação de profissionais do SUS, turma especial de pós-graduação e participação da sociedade civil.
+:::
+:::
 
+::: {.funding-note .text-center}
+Instituto Nacional de Ciência e Tecnologia (INCT) apoiado pela Chamada MCTI/CNPq/MS/CAPES/FAPs nº 46/2024.<br>
+Consórcio: Instituto Evandro Chagas (IEC/SVSA/MS), Universidade do Estado do Pará (UEPA), Stellenbosch University (África do Sul) e London School of Hygiene & Tropical Medicine (Reino Unido).
 
-
------
-
-
-
-Welcome to the REVIGET Project website!
-
-An initiative funded by CNPq, Brazil.
-
-
-
-
+*A REVIGEN amplia a experiência da [Rede REVIGET](reviget.qmd), dedicada à vigilância genômica da tuberculose.*
 :::
 
 :::
-
-
-
-:::
-:::
-::::
-
-
-<div class="welcome-subheadline">
-
-</div>
-</div>

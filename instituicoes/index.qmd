@@ -1,5 +1,5 @@
 ---
-title: Quais são as instituições do REVIGET?
+title: Quais são as instituições da REVIGEN?
 listing:
   id: instituicoes
 page-layout: full
@@ -7,19 +7,33 @@ page-layout: full
 ![](featured.jpg)
 <div style="text-align: justify">
 
-O REVIGET é um consórcio de pesquisadores que inclui representantes de instituições de diagnóstico, pesquisa e ensino superior brasileiras e internacional.
+A REVIGEN é um consórcio nacional e internacional de pesquisa, ensino e vigilância em saúde. A rede está em consolidação: novas instituições brasileiras serão incluídas ao longo do projeto.
 
-- Instituto Evandro Chagas, Ananindeua, Pará, Brasil (Instituição proponente).
-- Laboratórios Central do Amazonas.
-- Laboratórios Central da Bahia.
-- Laboratórios Central do Ceará.
-- Laboratórios Central do Pará.
+### Consórcio coordenador
+
+- **Instituto Evandro Chagas (IEC/SVSA/MS)**, Ananindeua, Pará, Brasil — instituição proponente e coordenadora.
+- **Universidade do Estado do Pará (UEPA)**, Belém, Pará, Brasil — Programa de Pós-Graduação em Biologia Parasitária na Amazônia (PPGBPA), em parceria com o IEC.
+- **Stellenbosch University**, Cidade do Cabo, África do Sul:
+  - Centre for Epidemic Response and Innovation (CERI), School for Data Science and Computational Thinking — Prof. Tulio de Oliveira e Dra. Emilyn Costa Conceição;
+  - Tuberculosis Genomics (TBG), Division of Molecular Biology and Human Genetics, Faculty of Medicine and Health Sciences — Prof. Rob Warren.
+
+### Parceiro internacional
+
+- **London School of Hygiene & Tropical Medicine (LSHTM)**, Londres, Reino Unido — Dr. Jody Phelan.
+
+### Instituições brasileiras da rede (em consolidação)
+
+A REVIGEN parte das instituições que construíram a [Rede REVIGET](../reviget.qmd):
+
+- Laboratório Central do Amazonas.
+- Laboratório Central da Bahia.
+- Laboratório Central do Ceará.
+- Laboratório Central do Pará.
 - Fundação Oswaldo Cruz, Instituto Gonçalo Moniz, Salvador, Bahia, Brasil.
 - Fundação Oswaldo Cruz, Instituto Nacional de Infectologia, Rio de Janeiro, Rio de Janeiro, Brasil.
 - Fundação Oswaldo Cruz, Instituto Oswaldo Cruz, Rio de Janeiro, Rio de Janeiro, Brasil.
 - Universidade Federal do Ceará, Fortaleza, Ceará, Brasil.
 - Universidade Federal do Pará, Hospital Universitário João de Barros Barreto, Belém, Pará, Brasil.
-- Universidade do Estado do Pará, Belém, Pará, Brasil.
 - Secretaria do Estado do Pará, Belém, Pará, Brasil.
-- Stellenbosch University, Faculty of Medicine and Health Sciences, Division of Molecular Biology and Human Genetics, Tuberculosis Genomics, Cidade do Cabo, África do Sul.
-- Stellenbosch University, School for Data Science and Computational Thinking in the Faculty of Science, Centre for Epidemic Response and Innovation, Cidade do Cabo, África do Sul.
+
+</div>

@@ -8,7 +8,7 @@ email: "karlalima@iec.gov.br"
 education:
   -  Doutora em Genética e Biologia Molecular (UFPA) <br> Mestre em Farmacologia de Produtos Naturais (UFPA) <br> Graduada em Farmácia (UFPA) | 1994.
 description: "Pesquisadora em Saúde Pública, coordenadora do Laboratório de Micobactérias (IEC/SVSA/MS), Profa Adjunta IV (UEPA), Bolsista de Produtividade em Pesquisa nível 2 (CNPq)"
-subtitle: "Coordenadora Geral do REVIGET"
+subtitle: "Coordenadora Geral da REVIGEN e do REVIGET"
 # project: "dmref"
 affiliation: Instituto Evandro Chagas
 image: avatar.jpg

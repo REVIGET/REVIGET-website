@@ -1,23 +1,81 @@
 ---
-title: "O que é “REVIGET”?"
-about: 
-  id: contact
-  template: solana
+title: "O que é a REVIGEN?"
 page-layout: full
-
 ---
 
-![](images/about.jpg){width=100%}
+![](images/logo.revigen.png){fig-alt="Logo da Rede REVIGEN" width=40% fig-align="center"}
 
 <div style="text-align: justify">
 
-O projeto Consolidação da Rede de Vigilância Genômica da Tuberculose (REVIGET) Norte e Nordeste (N/NE) - Brasil foi estabelecido em dezembro de 2023 com financiamento do Departamento de HIV/AIDS, Tuberculose, Hepatites Virais e IST do Ministério da Saúde - DATHI/SVSA/MS e do Departamento de Ciência e Tecnologia do Ministério da Saúde – Decit/SECTICS/MS, o Conselho Nacional de Desenvolvimento Científico e Tecnológico – CNPq.
+A **Rede Genômica para Medicina de Precisão e Vigilância de Doenças Infecciosas de Alta Prevalência no Norte e Nordeste do Brasil (REVIGEN-DIAP N/NE)** é um Instituto Nacional de Ciência e Tecnologia (INCT) apoiado pela Chamada MCTI/CNPq/MS/CAPES/FAPs nº 46/2024.
 
-Além da capacitação, outros objetivos incluem a própria vigilância:
+A rede reúne instituições de pesquisa, Laboratórios Centrais de Saúde Pública (LACENs) e serviços de saúde. O objetivo é levar o sequenciamento genômico para a rotina de diagnóstico e vigilância do SUS. A rede é coordenada por um consórcio entre o Instituto Evandro Chagas (IEC/SVSA/MS), a Universidade do Estado do Pará (UEPA) e a Stellenbosch University (África do Sul), com a parceria da London School of Hygiene & Tropical Medicine (Reino Unido). As instituições brasileiras da rede estão em consolidação. Veja [Instituições](instituicoes/index.qmd).
 
-- Vigilância de mutações associadas a TBDR por meio da criação e manutenção de banco de dados com informações combinadas de resultados dos testes fenotípicos laboratoriais de testes de susceptibilidade antimicrobiana (TSA) e genotípico (mutações) obtidos por meio do WGS.
-- Vigilância da distribuição de linhagens do complexo Mycobacterium tuberculosis circulantes no N/NE.
-- Vigilância da transmissão da tuberculose droga-resistente (TBDR) por meio da associação de dados do WGS e de geoprocessamento.
-- Vigilância de casos de Micobactérias Não Tuberculosas (MNT) resultantes de coinfecção com TB, desafiadoras no diagnóstico laboratorial.
-- Elaboração de recursos didáticos, instruções de trabalho e procedimento operacional padrão (POP) em português no tema do projeto.
-- Disseminação Científica e popularização da ciência por meio da educação e ações em saúde.
+O marco zero da REVIGEN foi realizado em 18 de dezembro de 2025, no IEC.
+
+## Por que a REVIGEN?
+
+O Brasil ampliou o sequenciamento genômico de vírus nos LACENs durante a pandemia de COVID-19. Para bactérias, fungos e parasitas, o uso do sequenciamento ainda está restrito à pesquisa.
+
+Os principais desafios são:
+
+- dados genômicos ainda não integrados aos dados clínicos e epidemiológicos;
+- resultados complexos e pouco acionáveis na prática clínica;
+- escassez de bioinformatas no SUS;
+- ausência de uma plataforma genômico-clínica integrada.
+
+As regiões Norte e Nordeste ocupam 63% do território nacional e concentram as maiores vulnerabilidades estruturais e epidemiológicas. Por isso, a REVIGEN começa por elas.
+
+## Objetivo geral
+
+Consolidar uma rede genômica no Norte e Nordeste para fortalecer a medicina de precisão, a vigilância epidemiológica e a resposta a emergências em saúde pública no Brasil.
+
+## Eixos de atuação
+
+- **Sequenciamento genômico:** sequenciar múltiplos patógenos de alta prevalência para orientar estratégias de resposta.
+- **Bioinformática:** padronizar pipelines e integrar ferramentas digitais à Rede Nacional de Dados em Saúde (RNDS).
+- **Plataforma digital:** desenvolver uma plataforma interativa que integre dados genômicos, clínicos e epidemiológicos.
+- **Saúde Única e clima:** avaliar o impacto das mudanças climáticas por meio da vigilância epidemio-genômica nos biomas Amazônia, Mata Atlântica e Caatinga.
+- **Cooperação científica:** manter um consórcio nacional e internacional para apoiar a implantação do sequenciamento genômico.
+- **Ensino e divulgação:** produzir recursos educacionais e promover ações de capacitação e disseminação científica.
+- **Formação:** capacitar profissionais de saúde e implantar uma turma especial de pós-graduação (mestrado e doutorado) no IEC.
+- **Participação social:** fortalecer a participação da sociedade civil no controle das doenças infecciosas de alta prevalência.
+
+## Doenças infecciosas de alta prevalência (DIAP)
+
+| Grupo | Agentes |
+|:------|:--------|
+| Tuberculose e micobacterioses | Complexo *Mycobacterium tuberculosis* e micobactérias não tuberculosas (MNT) |
+| ISTs e resistência bacteriana | *Salmonella* sp., *Klebsiella* sp., *Neisseria gonorrhoeae*, *Chlamydia trachomatis* |
+| Vírus respiratórios | Influenza, SARS-CoV-2 |
+| Arboviroses | Dengue |
+| Parasitoses | *Plasmodium* sp., *Leishmania* sp., geo-helmintos |
+| Micoses | *Candida* sp., *Cryptococcus* sp., *Sporothrix* sp. |
+
+## Pacotes de trabalho (PCTs)
+
+| PCT | Tema |
+|:---:|:-----|
+| 1 | Gerenciamento do projeto e bancos de dados |
+| 2 | Requisitos éticos e epidemiológicos |
+| 3 | Ecossistema clínico |
+| 4 | Ecossistema laboratorial |
+| 5 | Bioinformática e ferramentas digitais |
+| 6 | Análise de dados |
+| 7 | Integração do sequenciamento genômico à RNDS e plataformas |
+| 8 | Produção de recursos didáticos |
+| 9 | Capacitação, disseminação e comunicação científica |
+| 10 | Engajamento político-social |
+
+## Coordenação
+
+- **Dra. Karla Valéria Batista Lima** — Coordenadora Geral (Instituto Evandro Chagas)
+- **Dra. Emilyn Costa Conceição** — Vice-coordenadora (CERI, Stellenbosch University)
+
+Consórcio: Instituto Evandro Chagas, Universidade do Estado do Pará, Stellenbosch University (CERI — Prof. Tulio de Oliveira e Dra. Emilyn Costa Conceição; Tuberculosis Genomics — Prof. Rob Warren) e London School of Hygiene & Tropical Medicine (Dr. Jody Phelan).
+
+## Origem
+
+A REVIGEN nasceu da experiência da [Rede de Vigilância Genômica da Tuberculose (REVIGET)](reviget.qmd), que implantou o sequenciamento genômico de micobactérias em LACENs do Norte e Nordeste. A REVIGEN amplia esse modelo para outros patógenos de relevância em saúde pública.
+
+</div>

@@ -5,7 +5,7 @@ first: Emilyn
 people_group: "stellenbosch"
 group: "capacitadores"
 email: "emilyncosta@sun.ac.za"
-subtitle: "Capacitadora em WGS e Análise de Dados."
+subtitle: "Vice-coordenadora da REVIGEN. Capacitadora em WGS e Análise de Dados."
 affiliation: Stellenbosch University
 education:
   - Doutorado em Microbiologia | Universidade Federal do Rio de Janeiro e Universidade Paris-Sud <br> Mestrado em Doenças Infecciosas | Universidade Estadual do Pará) <br> Graduada em Bióloga | Universidade Federal do Pará

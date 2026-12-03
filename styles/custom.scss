@@ -1,7 +1,13 @@
 /*-- scss:defaults --*/
 
-// Colors
-$primary: #4b2e83; 
+// Colors — REVIGEN brand palette (see GUIA_EDICAO.md)
+$revigen-teal: #005F57;
+$revigen-green: #25645C;
+$revigen-blue: #5F9BD4;
+$revigen-lightblue: #37A3E3;
+$revigen-yellow: #E8C634;
+$primary: $revigen-teal;
+$link-color: $revigen-teal;
 $sand_old: #f0eeeb;
 $sand: #F6F5F3;
 $gold: #e8e3d3;
@@ -29,19 +35,13 @@ h1, .h1 {
 div.gradient-text {
   background: linear-gradient(
     45deg,
-    #e8e3d3,
-    #4b2e83,
-    #4b2e83,
-    #757883,
-    #202020,
-    #007bc2,
-    #4b2e83,
-    #007bc2,
-    #757883,
-    #757883,
-    #202020,
-    #e8e3d3
-
+    #005F57,
+    #25645C,
+    #5F9BD4,
+    #005F57,
+    #37A3E3,
+    #25645C,
+    #005F57
   );
   background-size: 800%;
   //font-weight: 900;
@@ -350,4 +350,30 @@ div.gradient-text {
 .listing-pub-url {
   font-size: 13px;
 
+}
+
+/* -- REVIGEN homepage -- */
+.revigen-hero {
+  max-width: 1150px;
+  margin: 1.5rem auto 2rem auto;
+  padding: 0 1.5em;
+  align-items: center;
+}
+.revigen-hero .grid { align-items: center; }
+.hero-logo img { max-width: 420px; display: block; margin: 0 auto; }
+.hero-text .welcome-headline { font-size: 2.3rem; letter-spacing: -1px; line-height: 1.15; }
+.hero-text .welcome-subheadline { color: $revigen-green; margin: 0.8rem 0; }
+.welcome-en { color: #5c6b68; font-style: italic; margin-bottom: 1.2rem; }
+.revigen-card {
+  border-top: 4px solid $revigen-yellow;
+  background: $sand;
+  border-radius: 8px;
+  padding: 1.2rem 1.2rem 0.6rem 1.2rem;
+}
+.revigen-card h3 { color: $revigen-teal; font-size: 1.15rem; margin-top: 0; }
+.funding-note { margin: 2rem auto 1rem auto; max-width: 850px; color: #4a4a4a; font-size: 0.95rem; }
+.welcome-en-block { max-width: 850px; margin: 0 auto 2rem auto; color: #5c6b68; }
+@media (max-width: 768px) {
+  .hero-text .welcome-headline { font-size: 1.6rem; }
+  .hero-logo img { max-width: 260px; }
 }

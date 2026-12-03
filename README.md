@@ -1,24 +1,26 @@
-## Welcome to the REVIGET-website Repository
+## Repositório do site da Rede REVIGEN (www.reviget.org)
 
-This website is built with [Quarto](https://quarto.org), an open source scientific and technical publishing system.
+Site da Rede REVIGEN. O domínio reviget.org foi mantido.
 
-Note: the `_utils` directory contains helper scripts used when migrating from Wowchemy / Hugo Academic to Quarto.
+➡️ **Guia completo para quem edita o site: [GUIA_EDICAO.md](GUIA_EDICAO.md)**
 
+O site é feito com o [Quarto](https://quarto.org), um sistema de publicação científica e técnica de código aberto.
 
-## Notes to self
+A pasta `_utils` contém scripts auxiliares usados na migração do Wowchemy / Hugo Academic para o Quarto.
 
-### Adding publications
-use `just newpub` for creation of new directory and input prompts for new record.
+## Resumo rápido
 
-### Adding new people
-use `just newperson` for creation of new directory and input prompts for new record.
+### Adicionar publicações
+Use `just newpub` para criar a pasta e preencher os dados da nova publicação.
 
-### Deployment 
+### Adicionar pessoas
+Use `just newperson` para criar a pasta e preencher os dados da nova pessoa.
 
-- use long-running `updates` branch for deploy previews
-- `quarto render` locally and include `_site` in version control
-- GitHub action `scp-to-server.yml` deploys to server
+### Publicação do site
 
+- Publique com `quarto publish gh-pages` (GitHub Pages, domínio próprio reviget.org).
+- Depois, faça commit e `git push` do código-fonte no branch `main`.
+- O fluxo antigo `scp-to-server.yml` não é usado (a pasta `_site/` está no `.gitignore`).
 
-### Acknowledgement
-We are very grateful to the [Masiello Group Website](https://github.com/MasielloGroup/MasielloGroupWebsite) for providing the quarto source code of their wonderful website, which we used as a foundation for REVIGET website.
+### Agradecimento
+Agradecemos ao [Masiello Group Website](https://github.com/MasielloGroup/MasielloGroupWebsite) pelo código-fonte em Quarto, usado como base para o site da REVIGET e, agora, da REVIGEN.

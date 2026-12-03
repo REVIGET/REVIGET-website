@@ -1,0 +1,700 @@
+---
+title: "Novidades"
+page-layout: full
+format: html
+---
+<img src="novidades.png" style="width: 65%; display: block; margin: auto;" />
+
+<div style="text-align: center; font-style: italic;">
+
+Confira os principais marcos da nossa trajetória! Nesta série, você acompanha as conquistas, eventos e novidades da Rede REVIGEN e de sua origem, a Rede REVIGET.
+
+Aqui valorizamos quem faz ciência, saúde pública e vigilância genômica acontecerem nas regiões Norte e Nordeste do Brasil.
+
+---
+
+<div style="text-align: justify">
+
+## 2026
+
+## APROVAÇÃO NO MESTRADO: ADRIANO FELIPE E JOSÉ ANDERSON 🏆
+::: {.card}
+**Data: 10-03-2026**
+
+No dia 10 de março de 2026, os alunos Adriano Felipe e José Anderson foram aprovados no mestrado através do Programa de Pós-Graduação em Biologia Parasitária na Amazônia (UEPA). A conquista marca mais um passo importante na formação de jovens pesquisadores comprometidos com a ciência e a saúde pública na região amazônica. Parabéns, Adriano e José!
+:::
+
+---
+
+## CONSULTA PÚBLICA DE INTERESSE – REVIGEN 📢
+::: {.card}
+**Data: 06-03-2026**
+
+A REVIGEN lançou uma consulta pública para uma Turma Especial de Pós-Graduação (Mestrado/Doutorado), vinculada ao PPGBPA (UEPA/IEC).
+
+A iniciativa busca mapear o interesse de profissionais da saúde das regiões Norte e Nordeste, apoiando o planejamento de futuras chamadas.
+
+⚠️ O preenchimento não caracteriza inscrição no processo seletivo.
+:::
+
+---
+
+## 2º WEBINAR INTERNACIONAL REVIGET 🌍
+::: {.card}
+**Data: 27-02-2026**
+
+O evento abordou a integração do sequenciamento do genoma completo no cuidado de pacientes com TB resistente, com foco em contextos de recursos limitados e laboratórios supranacionais da OMS.
+
+Reforça-se o papel estratégico da genômica no enfrentamento da doença.
+:::
+
+---
+
+## DEFESA DE MESTRADO: LAYANA RUFINO 🎓
+::: {.card}
+**Data: 27-01-2026**
+
+Defesa da dissertação *“Análise epidemio-genômica da tuberculose resistente à rifampicina no estado do Pará”*.
+
+O estudo contribui para o entendimento da transmissão, epidemiologia e resistência na TB amazônica.
+:::
+
+---
+
+## CURSO HARVARD-BRASIL 🇧🇷🇺🇸
+::: {.card}
+**Data: 05-01-2026**
+
+Danna Santos e Davi Marcon participaram do curso colaborativo em saúde pública Harvard-Brasil.
+
+A formação incluiu:
+- Vigilância epidemiológica  
+- Políticas públicas  
+- Equidade em saúde  
+- Intervenções baseadas em evidências  
+
+Uma experiência internacional de alto impacto.
+:::
+
+---
+
+## 2025
+
+## MARCO ZERO – REVIGEN 🚀
+::: {.card}
+**Data: 18-12-2025**
+
+Evento realizado no Instituto Evandro Chagas marcando o início da REVIGEN.
+
+Reuniu gestores e pesquisadores para estruturar ações integradas em:
+- Genômica  
+- Epidemiologia  
+- Clínica  
+
+Com foco no fortalecimento do SUS.
+:::
+
+---
+
+## WORKSHOP CLÍNICO REVIGET 🧬
+::: {.card}
+**Data: 17-12-2025**
+
+Tema: *Da Genômica à Clínica*
+
+Evento integrou profissionais da saúde e lideranças da rede, promovendo a aplicação prática do catálogo de mutações da OMS no manejo da TB.
+:::
+
+---
+
+## DEFESA TCC – JOSÉ, ADRIANO E ANA BEATRIZ 🎓
+::: {.card}
+**Data: 12-12-2025**
+
+Defesas com nota 10 abordando:
+- Vigilância epidemiológica da TB  
+- Micobactérias não tuberculosas  
+
+Parabéns aos alunos!
+:::
+
+---
+
+## APROVAÇÃO MESTRADO – ANA BEATRIZ 🏆
+::: {.card}
+**Data: 11-12-2025**
+
+Aprovada no programa de Epidemiologia e Vigilância em Saúde (IEC).  
+Mais um talento formado na rede!
+:::
+
+---
+
+## COP30 – BELÉM 🌎
+::: {.card}
+**Data: 10-11-2025**
+
+Participação do IEC com destaque para contribuições em saúde global e TB.
+:::
+
+---
+
+## MEDTROP 2025 🧫
+::: {.card}
+**Data: 02-11-2025**
+
+Participação integrada de equipes REVIGET (BA, PA, CE e Fiocruz).
+
+Fortalecimento da colaboração científica nacional.
+:::
+
+---
+
+## WEBINAR REVIGET 🎥
+::: {.card}
+**Data: 20-10-2025**
+
+Discussão sobre:
+- TB multidroga resistente  
+- Uso clínico de dados laboratoriais  
+- Sequenciamento genômico  
+
+Com especialistas internacionais.
+:::
+
+---
+
+## WGS INDEPENDENTE – LACEN-CE 🧬
+::: {.card}
+**Data: 13-10-2025**
+
+Marco histórico: realização independente de WGS no Ceará.
+
+Resultado direto de:
+- Capacitação  
+- Colaboração  
+- Transferência de tecnologia
+:::
+
+---
+
+## GEN-TB PRÓCURA 🧪
+::: {.card}
+**Data: 09-10-2025**
+
+Workshop sobre resistência antimicrobiana e diagnóstico genômico da TB em São Paulo.
+
+Destaque para capacitação profissional em WGS.
+:::
+
+---
+
+## AÇÃO SOCIAL REVIGET CE ❤️
+::: {.card}
+**Data: 29-09-2025**
+
+Ação com população em situação de rua em Fortaleza.
+
+Foco em:
+- Educação em saúde  
+- Prevenção da TB  
+- Engajamento comunitário
+:::
+
+---
+
+## BON ODORI – SALVADOR 🌸
+::: {.card}
+**Data: 05-09-2025**
+
+Ciência em espaço cultural!
+
+Divulgação científica sobre TB e genômica para a comunidade.
+:::
+
+---
+
+## APROVAÇÃO MESTRADO – LILIAN 🏆
+::: {.card}
+**Data: 20-08-2025**
+
+Aprovada na UFAM.  
+Mais uma conquista da rede!
+:::
+
+---
+
+## CONGRESSO DE GENÉTICA (CBG 2025) 🧬
+::: {.card}
+**Data: 13-08-2025**
+
+Equipe REVIGET apresentou trabalhos em um dos maiores eventos de genética do país.
+
+Fortalecimento da formação científica.
+</div>
+:::
+
+---
+
+<div style="text-align: justify">
+
+## APROVAÇÃO DA CANDIDATURA AO DOUTORADO: DAVI MARCON - PARÁ 🏆
+::: {.card}
+**Data: 12-05-2025**    
+
+No dia 12 de maio de 2025, o bolsita REVIGET Davi Marcon foi aprovado no doutorado do Programa de Pós-Graduação em Biologia Parasitária na Amazônia (PPGBPA/UEPA/IEC). A conquista marca mais um passo importante na formação de jovens pesquisadores comprometidos com a ciência e a saúde pública na região amazônica. Parabéns, Davi!
+
+<div style="display: flex; flex-wrap: wrap; gap: 10px;">
+  <img src="x" style="width: 48%;" />
+</div>
+:::
+
+---
+
+## APROVAÇÃO DA CANDIDATURA AO MESTRADO: DANNA SANTOS - PARÁ 🏆
+::: {.card}
+**Data: 29-04-2025**    
+
+No dia 29 de abril de 2025, a bolsita REVIGET Danna Santos foi aprovada no mestrado do Programa de Pós-Graduação em Biologia Parasitária na Amazônia (PPGBPA/UEPA/IEC). A conquista marca mais um passo importante na formação de jovens pesquisadores comprometidos com a ciência e a saúde pública na região amazônica. Parabéns, Danna!
+
+<div style="display: flex; flex-wrap: wrap; gap: 10px;">
+  <img src="2025-04-29_Aprovacao_Danna.png" style="width: 48%;" />
+</div>
+:::
+
+---
+
+## ENGAJAMENTO SOCIAL: RÁDIO OLIBERAL - PARÁ 🎙️
+::: {.card}
+**Data: 28-04-2025**    
+
+🎙️ No dia 28 de abril de 2025, às 9h da manhã, a Dra. Karla Lima participou ao vivo do programa Manhã Liberal Mais, na sede do jornal O Liberal, em Belém. Na entrevista, ela falou sobre os aspectos essenciais da tuberculose: o que é, sintomas, formas de transmissão, diagnóstico e tratamento 🧫💊.
+
+Além disso, apresentou o trabalho da REVIGET e como a ciência pode atuar para enfrentar esse importante problema de saúde pública.
+
+📺 A entrevista completa está disponível no YouTube, entre os minutos 48:06 e 57:50, neste link do [YouTube](https://www.youtube.com/live/0OSCZuIuQCc?si=aIqkwZS1D1BhA0jg&t=2886) (☝️ o link já leva direto para o início da participação!)
+
+📻 Informação de qualidade, acessível e com responsabilidade! 🎙️
+
+<div style="display: flex; flex-wrap: wrap; gap: 10px;">
+  <img src="2025-04-28_Radio_1.jpeg" style="width: 48%;" />
+  <img src="2025-04-28_Radio_2.jpeg" style="width: 48%;" />
+  <img src="2025-04-28_Radio_3.jpeg" style="width: 48%;" />
+  <img src="2025-04-28_Radio_4.jpeg" style="width: 48%;" />
+  <img src="2025-04-28_Radio_5.jpeg" style="width: 48%;" />
+</div>
+:::
+
+## WEBINAR: DIA MUNDIAL DA TB 2025 📊
+::: {.card}
+**Data: 31-03-2025**    
+
+📢 Webinar com especialistas sobre TB, vigilância genômica e estratégias de enfrentamento da doença. Participaram Dra. Theolis Bessa, Dr. Carlos Albério, Dra. Emilyn Costa, Dr. Eduardo Alves e Dra. Karla Lima.
+
+No dia 31 de março de 2025, das 11h às 12h, reunimos especialistas para um painel imperdível sobre tuberculose, vigilância genômica e estratégias para o enfrentamento da doença no Brasil.
+
+🔎 Programação:
+🫁 O que é a REVIGET e como ela impacta a Região N/NE? – Dra. Theolis Bessa (FIOCRUZ-BA).   
+🩺 Como tratarmos a tuberculose no Brasil? – Dr. Carlos Albério (HUJBB-UFPA).   
+🧬 Como usar sequenciamento genômico (tNGS e WGS) para Medicina de Precisão e Vigilância da TB-DR? – Dra. Emilyn Costa (Stellenbosch University).   
+📊 Qual o panorama epidemiológico e quais perspectivas do Programa Nacional no enfrentamento da TB-DR? – Dr. Eduardo Alves (CGTM).   
+📍Coordenadora REVIGET e Mediadora - Dra. Karla Lima (IEC-PA).   
+
+<div style="display: flex; flex-wrap: wrap; gap: 10px;">
+  <img src="2025-03-31_Webinar_WTDay_1.jpeg" style="width: 48%;" />
+  <img src="2025-03-31_Webinar_WTDay_2.jpeg" style="width: 48%;" />
+  <img src="2025-03-31_Webinar_WTDay_3.png" style="width: 48%;" />
+</div>
+:::
+
+
+---
+
+## QUALIFICAÇÃO DE MESTRADO: LAYANA RUFINO - PARÁ ↻ ◌⏳
+::: {.card}
+**Data: 21-03-2025**    
+
+Layana Rufino qualificou sua dissertação sobre TB resistente à rifampicina 🫁. O trabalho conta com orientação da Dra. Fernanda Sagica e coorientação da Dra. Emilyn Costa.
+
+No dia 21 de março de 2025, a bolsista da Rede REVIGET, Layana Rufino, realizou a qualificação de sua dissertação de mestrado no Programa de Pós-Graduação em Vigilância em Saúde (PPGVES/IEC). O trabalho intitula-se “Análise epidemiogenômica da tuberculose resistente à rifampicina no estado do Pará” e está sendo desenvolvido sob orientação da Dra. Fernanda do Espírito Santo Sagica e coorientação da Dra. Emilyn Costa Conceição. A banca examinadora foi composta pelos pesquisadores Carlos Augusto Abreu Alberio e Karla Valéria Batista Lima. A qualificação ocorreu pela manhã, em ambiente virtual. Parabéns, Layana, por mais esse passo na trajetória acadêmica e científica!
+
+
+<div style="display: flex; flex-wrap: wrap; gap: 10px;">
+  <img src="2025-03-21_Qualificacao_Lay_1.jpeg" style="width: 48%;" />
+</div>
+:::
+
+
+---
+
+## GRADUAÇÃO: LILIAN FREITAS - AMAZONAS 👩🏻‍🎓
+::: {.card}
+**Data: 28-02-2025**    
+
+Lilian Freitas recebeu o título de bacharela em Biomedicina e honra ao mérito do CRBM-4. Parabéns por essa etapa! 💝
+
+No dia 28 de fevereiro de 2025, a bolsista REVIGET, Lilian Freitas obteve o título de bacharela em biomedicina pelo Centro Universitário Fametro, recebendo também uma honra ao mérito do Conselho Regional de Biomedicina da 4a região pelo seu desempenho acadêmico. Parabéns Lilian, este marco representa o início de novas responsabilidades e oportunidades no exercício da profissão.
+
+<div style="display: flex; flex-wrap: wrap; gap: 10px;">
+  <img src="2025-02-28_Graduacao_Lilian_1.jpeg" style="width: 48%;" />
+  <img src="2025-02-28_Graduacao_Lilian_2.jpeg" style="width: 48%;" />
+  <img src="2025-02-28_Graduacao_Lilian_3.jpeg" style="width: 48%;" />
+  <img src="2025-02-28_Graduacao_Lilian_4.jpeg" style="width: 48%;" />
+  <img src="2025-02-28_Graduacao_Lilian_5.jpeg" style="width: 48%;" />
+  <img src="2025-02-28_Graduacao_Lilian_6.jpeg" style="width: 48%;" />
+</div>
+:::
+
+
+---
+
+## DEFESA MESTRADO: DAVI MARCON - PARÁ 👨🏼‍🎓
+::: {.card}
+**Data: 24-02-2025**    
+
+Davi defendeu sua dissertação sobre epidemiologia genômica da TB após introdução da bedaquilina. Parabéns pela excelente defesa! 👏🏽🥳
+
+No dia 24 de fevereiro de 2025, o bolsita REVIGET Davi Josué Marcon defendeu sua dissertação de mestrado intitulada “Epidemiologia genômica da tuberculose droga-resistente no estado do Pará após a introdução da bedaquilina”, no Programa de Pós-Graduação em Biologia Parasitária na Amazônia (PPGBPA/UEPA/IEC). A defesa ocorreu pela manhã, no campus CCBS da UEPA, sob orientação da Profª Dra. Karla Valéria Batista Lima e coorientação do Dr. Carlos Augusto Abreu Alberio. A banca avaliadora foi composta por Fabiano Cordeiro Moreira, Síntia Silva de Almeida e Carlos Alberto Marques de Carvalho. Parabéns, Davi, por essa importante conquista e pela contribuição científica à vigilância genômica da TB no Pará!
+
+<div style="display: flex; flex-wrap: wrap; gap: 10px;">
+  <img src="2025-02-24_Defesa_Davi_1.jpeg" style="width: 48%;" />
+  <img src="2025-02-24_Defesa_Davi_2.jpeg" style="width: 48%;" />
+</div>
+:::
+
+
+---
+
+## APROVAÇÃO DA CANDIDATURA AO DOUTORADO: THIAGO BRASIL - CEARÁ 🏆
+::: {.card}
+**Data: 19-02-2025**    
+
+Thiago foi aprovado no doutorado em Patologia da UFC. Um novo passo na trajetória científica! 🙌🏿
+
+No dia 19 de fevereiro de 2025, Thiago Pinto Brasil foi aprovado no doutorado do Programa de Pós-Graduação em Patologia da Universidade Federal do Ceará (PPG Patologia/UFC). A aprovação representa mais um passo importante na trajetória acadêmica de Thiago e reforça o compromisso com a formação de excelência na pesquisa em saúde!
+
+<div style="display: flex; flex-wrap: wrap; gap: 10px;">
+  <img src="2025-02-19_Aprovacao_Thiago.jpeg" style="width: 48%;" />
+</div>
+:::
+
+
+---
+
+## INÍCIO DAS CAPACITAÇÕES ONLINE DE BIOINFO 💻
+::: {.card}
+**Data: 11-02-2025**    
+
+Capacitação online em bioinformática do REVIGET começou com a Dra. Emilyn Costa 👩🏻‍💻 e Abhinav Sharma 👨🏾‍💻. Formação técnica essencial para vigilância genômica da TB.
+
+No dia 11 de fevereiro de 2025, teve o início da capacitação online em bioinformática promovida pelo Projeto REVIGET. As aulas e atividades estão sendo realizadas em ambiente virtual. Foi ministrada, nesse primeiro dia, pela Dra. Emilyn Costa Conceição, capacitadora principal em Laboratório e Interpretação dos Dados de Bioinformática, e pelo doutorando Abhinav Sharma, capacitador Principal em Bioinformática. A capacitação têm como objetivo fortalecer as competências técnicas das equipes dos quatro estados estratégicos das regiões Norte e Nordeste: Amazonas, Pará, Ceará e Bahia que estão envolvidas na vigilância genômica da tuberculose, com foco na análise de dados genômicos e no uso de ferramentas bioinformáticas aplicadas à saúde pública.
+
+
+<div style="display: flex; flex-wrap: wrap; gap: 10px;">
+  <img src="2025-02-11_InicioBIOINFO.png" style="width: 48%;" />
+</div>
+:::
+
+
+---
+
+## GRADUAÇÃO: DANNA SANTOS - PARÁ 👩🏻‍🎓
+::: {.card}
+**Data: 23-01-2025**    
+
+Danna Santos colou grau em Biomedicina, sendo homenageada como 3ª melhor aluna da turma. Sucesso! 🎊
+
+No dia 23 de janeiro de 2025, no auditório do Centro de Ciências Naturais e Tecnologia da Universidade do Estado do Pará (CCNT/UEPA), a bolsista REVIGET Danna Santos participou da solenidade de colação de grau e recebeu o título de bacharela em Biomedicina pela turma de 2021. Na ocasião, foi homenageada com Menção Honrosa como 3ª melhor aluna do curso. Parabéns Danna, pela conquista!
+
+<div style="display: flex; flex-wrap: wrap; gap: 10px;">
+  <img src="2025-01-23_Graduacao_Danna_1.png" style="width: 48%;" />
+  <img src="2025-01-23_Graduacao_Danna_2.jpg" style="width: 48%;" />
+</div>
+:::
+
+
+---
+
+## PUBLICAÇÃO DE ARTIGO - PARÁ (MARCON et al. 2025) 📚
+::: {.card}
+**Data: 09-01-2025**    
+
+O artigo do mestrado de Davi foi publicado na *Frontiers in Microbiology*, abordando a transmissão de TB extensivamente resistente no Pará.
+
+O bolsista da Rede REVIGET, Davi Josué Marcon, teve seu artigo publicado no dia 1º de setembro de 2025 na revista Frontiers in Microbiology. Intitulado “Comprehensive genomic surveillance reveals transmission profiles of extensively drug-resistant tuberculosis cases in Pará, Brazil”, o estudo apresenta uma análise aprofundada da vigilância genômica de casos de tuberculose extensivamente resistente no estado do Pará, contribuindo para o entendimento da dinâmica de transmissão e reforçando a importância da genômica na resposta à TB no Brasil.
+
+Parabenizamos o autor pela relevante contribuição científica! 🎉🥂🎉
+
+<div style="display: flex; flex-wrap: wrap; gap: 10px;">
+  <img src="2025-01-09_Artigo.png" style="width: 48%;" />
+</div>
+:::
+
+
+---
+
+## TESE DE TCC: DANNA SANTOS - PARÁ 👩🏻‍🏫
+::: {.card}
+**Data: 09-12-2024**    
+
+Danna defendeu a sua tese de conclusão de curso (TCC) intitulado sobre variantes de resistência à bedaquilina. Nota 10!
+
+No dia 9 de dezembro de 2024, no Centro de Ciências Biológicas e da Saúde da Universidade do Estado do Pará (CCBS/UEPA), a bolsista REVIGET Danna Santos defendeu seu Trabalho de Conclusão de Curso intitulado "Análise estrutural in silico baseada em modelagem molecular: Explorando variantes de resistência à bedaquilina em Mycobacterium tuberculosis". A pesquisa foi orientada pela Dra. Karla Lima e coorientada por Davi Marcon. Danna foi aprovada com nota 10. Parabéns pela excelente defesa e dedicação à pesquisa científica!
+
+<div style="display: flex; flex-wrap: wrap; gap: 10px;">
+  <img src="2024-12-09_Defesa_Danna.jpg" style="width: 48%;" />
+</div>
+:::
+
+
+---
+
+## WORKSHOP REVIGET - BAHIA 🧬
+::: {.card}
+**Data: 02-12-2024**    
+
+Última edição do Workshop REVIGET no ano de 2024 em Salvador-BA, com grandes especialistas em TB e vigilância genômica.
+
+Na segunda-feira (02/11/2024), foi realizada a última edição do Workshop da Rede de Vigilância Genômica da Tuberculose (REVIGET), no Auditório Sonia Andrade, Fiocruz Bahia. 
+
+O evento contou com a participação de grandes nomes da área, como: 
+
+🧬Dra. Theolis Costa Barbosa Bessa - Coordenadora do projeto REVIGET na Bahia.   
+🫁Francisco Dos Santos Santana - Coordenação de Vigilância Epidemiológica de Agravos Transmissíveis (COAGRAVOS).   
+🧪Andréa Salvador de Almeida - Diretoria de Vigilância da Saúde da Secretaria Municipal de Saúde de Salvador.   
+🦠Dra. Arabela Leal e Silva de Mello - Diretora do Laboratório Central de Saúde Pública Prof. Gonçalo Moniz.   
+🔬Dra. Marilda de Souza Gonçalves - Diretora do Instituto Gonçalo Moniz - Fiocruz Bahia.   
+🧫Dra. Eliana Dias Matos - membro do serviço técnico especializado do Ministério da Saúde e serviço técnico especializado da Secretaria de Saúde do Estado da Bahia para a tuberculose.   
+🧬Dra. Karla Valéria Batista Lima - Coordenadora do projeto REVIGET.   
+Esta é a última de quatro edições do evento, que já ocorreram no Amazonas, Ceará e Pará.   
+Agradecemos a todos os participantes por terem contribuído para o sucesso deste importante evento. Seguimos juntos no compromisso de fortalecer a vigilância genômica da tuberculose! 🫁🧬✅
+
+
+<div style="display: flex; flex-wrap: wrap; gap: 10px;">
+  <img src="2024-12-02_Workshop_BA_1.jpeg" style="width: 48%;" />
+  <img src="2024-12-02_Workshop_BA_2.jpg" style="width: 48%;" />
+  <img src="2024-12-02_Workshop_BA_3.jpeg" style="width: 48%;" />
+  <img src="2024-12-02_Workshop_BA_4.jpeg" style="width: 48%;" />
+  <img src="2024-12-02_Workshop_BA_5.jpeg" style="width: 48%;" />
+  <img src="2024-12-02_Workshop_BA_6.jpg" style="width: 48%;" />
+</div>
+:::
+
+
+---
+
+## WORKSHOP REVIGET - PARÁ 🧬
+::: {.card}
+**Data: 29-11-2024**    
+
+Terceira edição do Workshop REVIGET no LACEN-PA, fortalecendo parcerias no estado do Pará.
+
+Na sexta-feira (29/11/2024), foi realizada a terceira edição do Workshop da Rede de Vigilância Genômica da Tuberculose (REVIGET), no Auditório do Laboratório Central do Estado do Pará (LACEN-PA). 
+
+O evento contou com a participação de grandes nomes da área, como: 
+
+🧬 Dra. Karla Valéria Batista Lima, coordenadora do Projeto REVIGET (IEC).  
+🫁 Dr. Carlos Augusto Abreu Alberio, Médico pneumologista Hospital Universitário João de Barros Barreto (HUJBB).   
+🦠 Lúcia Helena Martins Tavares Monteiro, Coordenadora Estadual da Tuberculose (SESPA).   
+🔬 Dra. Lívia Carício Martins, Diretora do Instituto Evandro Chagas (IEC).   
+🧫 Valnete das Graças Dantas Andrade, Diretora técnica do Laboratório Central do Estado do Pará (LACEN-PA).   
+Esta é a terceira de quatro edições do evento, que já ocorreu no Amazonas e Ceará, e que ainda ocorrerá na Bahia.    
+Agradecemos a todos os participantes por terem contribuído para o sucesso deste importante evento. Seguimos juntos no compromisso de fortalecer a vigilância genômica da tuberculose! 🫁🧬✅
+
+
+<div style="display: flex; flex-wrap: wrap; gap: 10px;">
+  <img src="2024-11-29_Workshop_PA_1.jpeg" style="width: 48%;" />
+  <img src="2024-11-29_Workshop_PA_2.jpeg" style="width: 48%;" />
+  <img src="2024-11-29_Workshop_PA_3.jpeg" style="width: 48%;" />
+  <img src="2024-11-29_Workshop_PA_4.jpeg" style="width: 48%;" />
+  <img src="2024-11-29_Workshop_PA_5.jpg" style="width: 48%;" />
+</div>
+:::
+
+
+---
+
+## 📢 WORKSHOP REVIGET - CEARÁ 🧬
+::: {.card}
+**Data: 21-11-2024**    
+
+Segunda edição do Workshop REVIGET em Fortaleza-CE, com participação de instituições locais.
+
+Na quinta-feira (21/11/2024), foi realizada a segunda edição do Workshop da Rede de Vigilância Genômica da Tuberculose (REVIGET), no Auditório da Escola de Saúde Pública, Fortaleza - CE. 
+
+O evento contou com a participação de grandes nomes da área, como: 
+
+🔬 Dra. Cristiane Cunha Frota - coordenadora REVIGET do Ceará, professora da Faculdade de Medicina da Universidade Federal do Ceará.   
+🧬 Dra. Emilyn Costa – Pesquisadora de pós-doutorado no TB Genomics, Universidade de Stellenbosch, África do Sul.   
+🦠 Antônio Silva Lima Neto - Secretário Executivo de Vigilância em Saúde da Secretaria de Saúde do Ceará.   
+🧫 Ítalo José Mesquita Cavalcante - Diretor-geral LACEN-CE.   
+🫁 Dr. Carlos Garcia Filho - Epidemiologista da Coordenadoria de Vigilância Epidemiológica da Secretaria de Saúde do Ceará.   
+Esta é a segunda de quatro edições do evento, que já ocorreu no Amazonas e que também ocorrerão no Pará e Bahia.   
+Agradecemos a todos os participantes por terem contribuído para o sucesso deste importante evento. Seguimos juntos no compromisso de fortalecer a vigilância genômica da tuberculose! 🫁🧬✅
+
+
+<div style="display: flex; flex-wrap: wrap; gap: 10px;">
+  <img src="2024-11-21_Workshop_CE_1.jpg" style="width: 48%;" />
+  <img src="2024-11-21_Workshop_CE_2.jpg" style="width: 48%;" />
+  <img src="2024-11-21_Workshop_CE_3.jpg" style="width: 48%;" />
+  <img src="2024-11-21_Workshop_CE_4.jpg" style="width: 48%;" />
+  <img src="2024-11-21_Workshop_CE_5.jpg" style="width: 48%;" />
+  <img src="2024-11-21_Workshop_CE_6.jpg" style="width: 48%;" />
+  <img src="2024-11-21_Workshop_CE_7.jpg" style="width: 48%;" />
+</div>
+:::
+
+
+---
+
+## 📢 WORKSHOP REVIGET - Amazonas 🧬
+::: {.card}
+**Data: 11-11-2024**    
+
+Primeira edição do Workshop REVIGET em Manaus/AM.
+
+Nesta segunda-feira (11/11), foi realizada a primeira edição do Workshop da Rede de Vigilância Genômica da Tuberculose (REVIGET), no auditório da Fundação de Vigilância em Saúde do Amazonas – Dra. Rosemary Costa Pinto (FVS-RCP), em Manaus/AM. 
+
+O evento contou com a participação de grandes nomes da área, como: 
+
+🧪Dr. Maurício Ogusku – Pesquisador do Instituto Nacional de Pesquisas da Amazônia.   
+🧬 Dra. Emilyn Costa – Pesquisadora de pós-doutorado no TB Genomics, Universidade de Stellenbosch, África do Sul.    
+🔬Dra. Luciana Fé – Diretora de Ensino, Pesquisa e Inovação da FVS-RCP.   
+🫁 Dra. Karla Lima – Coordenadora do projeto Reviget.   
+🦠 Dr. Marco Oliveira – Diretor do Laboratório Central de Saúde Pública do Amazonas.   
+🧫 Adriana Ayden Ferreira - Farmacêutica Bioquímica responsável pelo setor de tuberculose no Laboratório Central de Saúde Pública do Amazonas.   
+ 
+Esta é a primeira de quatro edições do evento, que também ocorrerão no Ceará, Pará e Bahia. 
+Agradecemos a todos os participantes por contribuírem para o sucesso deste importante evento. Seguimos juntos no compromisso de fortalecer a vigilância genômica da tuberculose! 🫁🧬✅
+
+
+<div style="display: flex; flex-wrap: wrap; gap: 10px;">
+  <img src="2024-11-11_Workshop_AM_1.jpg" style="width: 48%;" />
+  <img src="2024-11-11_Workshop_AM_2.jpg" style="width: 48%;" />
+  <img src="2024-11-11_Workshop_AM_3.jpg" style="width: 48%;" />
+  <img src="2024-11-11_Workshop_AM_5.jpg" style="width: 48%;" />
+  <img src="2024-11-11_Workshop_AM_6.jpg" style="width: 48%;" />
+</div>
+:::
+
+
+---
+
+## PARTICIPAÇÃO NO CONGRESSO MEDTROP 2024 🗣
+::: {.card}
+**Data: 23-09-2024**    
+
+Participação da equipe REVIGET no 59º MEDTROP em São Paulo.
+
+Nos dias 22 a 25 de setembro de 2024, a equipe REVIGET teve o privilégio de estar presente no 59º MEDTROP - Congresso Brasileiro da Sociedade Brasileira de Medicina Tropical, realizado em São Paulo. 
+
+O evento reuniu grandes especialistas e instituições, proporcionando debates importantes e inovadores para o futuro da saúde pública no Brasil. Nossa participação reforça o compromisso da equipe REVIGET em colaborar com o desenvolvimento científico e fortalecer medidas de vigilância epidemiológica e genômica no combate à tuberculose. 
+
+💡 Seguimos engajados na missão de construir um futuro mais saudável para todos! 
+
+🎥 Confira alguns momentos! 
+
+
+<div style="display: flex; flex-wrap: wrap; gap: 10px;">
+  <img src="2024-09-23_MEDTROP2024_1.jpeg" style="width: 48%;" />
+  <img src="2024-09-23_MEDTROP2024_2.jpeg" style="width: 48%;" />
+  <img src="2024-09-23_MEDTROP2024_3.jpeg" style="width: 48%;" />
+  <img src="2024-09-23_MEDTROP2024_4.jpeg" style="width: 48%;" />
+  <img src="2024-09-23_MEDTROP2024_5.jpeg" style="width: 48%;" />
+  <img src="2024-09-23_MEDTROP2024_6.jpeg" style="width: 48%;" />
+  <img src="2024-09-23_MEDTROP2024_7.jpeg" style="width: 48%;" />
+  <img src="2024-09-23_MEDTROP2024_8.jpeg" style="width: 48%;" />
+
+</div>
+:::
+
+
+---
+
+## TREINAMENTO EM NB3 NA ÁFRICA DO SUL 👩🏻‍💻📓✍🏻💡
+::: {.card}
+**Data: 09-07-2024**    
+
+Capacitação em NB3 na Universidade de Stellenbosch, com participação de pesquisadoras da REVIGET.
+
+Estamos felizes em compartilhar alguns momentos marcantes de nossa recente capacitação, que ocorreu no dai 09 de julho de 2024 na Universidade de Stellenbosch na África do Sul @stellenboschuni @su_mbhg. Nossas pesquisadoras, Dra. @karlalima.pa (@iec_br) e Dra. @cristianefrota71 (@ufcinforma), participaram do treinamento no laboratório de nível de Biossegurança 3 (NB3) que representa um marco em nossa trajetória de pesquisa e desenvolvimento na área da #Tuberculose no Brasil.
+
+
+A oportunidade foi concedida pela Chamada @cnpq_oficial /MCTI-FNDCT CT-Transversal No 29/2022: Capacitação estratégica de Recursos Humanos para atuação em ambientes de alto nível de contenção biológica.
+
+A experiência foi possível com a colaboração com o grupo de pesquisa @tbgenomics liderado pelo Prof Rob Warren da @suhealthsci e South Africa Medical Research Concil (#SAMRC).
+
+Além do Prof Rob Warren, outros membros do REVIGET também pertencem a @stellenboschuni. A Dra Emilyn Costa (@tbgenomics) e o Bioinformata Abhinav Sharma (do grupo de pesquisa Bionformatics Research Unit) e o renomado Prof Túlio de Oliveira (do Center of Epidemics Centre for Epidemic Response & Innovation - @ceri_news).
+
+As principais atividades foram:   
+
+🔹 Certificação de Boas Praticas Laboratoriais e Clínicas.  
+🔹 Capacitação ao NB3 conduzido pelo Dr. Cebisa.   
+🔹Processamento de amostras para diagnóstico de Micobactérias (cultura e Teste de Susceptibilidade Antimicrobiana) guiado pelas pesquisadoras Noorjhan e Cláudia.   
+🔹 Análise de dados do MGIT com Dr. Frik.   
+🔹 Discussão sobre o pipeline MAGMA com Abhinav Sharma.   
+🔹 Visita técnica ao laboratório CERI guiado pelo Prof. Túlio de Oliveira.   
+ 
+A combinação de infraestrutura avançada e colaborações internacionais torna Stellenbosch um centro de excelência para pesquisa em biossegurança e microbiologia, além de colaborar em projetos conjuntos para o controle e erradicação da tuberculose.
+
+<div style="display: flex; flex-wrap: wrap; gap: 10px;">
+  <img src="2024-07-09_NB3_1.png" style="width: 48%;" />
+  <img src="2024-07-09_NB3_2.png" style="width: 48%;" />
+  <img src="2024-07-09_NB3_3.png" style="width: 48%;" />
+  <img src="2024-07-09_NB3_4.png" style="width: 48%;" />
+  <img src="2024-07-09_NB3_5.png" style="width: 48%;" />
+  <img src="2024-07-09_NB3_6.png" style="width: 48%;" />
+  <img src="2024-07-09_NB3_7.png" style="width: 48%;" />
+  <img src="2024-07-09_NB3_8.png" style="width: 48%;" />
+  <img src="2024-07-09_NB3_9.png" style="width: 48%;" />
+  <img src="2024-07-09_NB3_10.png" style="width: 48%;" />
+</div>
+:::
+
+---
+
+## PARTICIPAÇÅO CONGRESSO INTERNACIONAL - ESM
+::: {.card}
+**Data: 23-06-2024**    
+
+O REVIGET foi representado no 44º Congresso Anual da Sociedade Europeia de Micobacteriologia que ocorreu de 23 a 26 de junho, em Oud Sint-Jan, Bruges, Bélgica, pela Dra Karla Lima, Dra Emilyn Costa e Dr. Philip Suffys. Na ocasião, a Dra Kara Lima apresentou os dados preliminares do GEMIBRA (Genomas de Micobactêrias no Brasil). Foi um momento de aprendizado e de reencontro com colaboradores como o Dr. Jody Phelan.
+
+<div style="display: flex; flex-wrap: wrap; gap: 10px;">
+  <img src="2024-06-23_ESM_2.jpeg" style="width: 48%;" />
+  <img src="2024-06-23_ESM_1.png" style="width: 48%;" />
+  <img src="2024-06-23_ESM_3.png" style="width: 48%;" />
+  <img src="2024-06-23_ESM_4.png" style="width: 48%;" />
+</div>
+:::
+
+---
+
+## DEFESA MESTRADO: THIAGO BRASIL - CEARÁ 👨🏻‍🎓
+::: {.card}
+**Data: 18-06-2024**    
+
+Thiago Brasil defendeu dissertação sobre mutações associadas à resistência aos fármacos de TB.
+
+No dia 18 de junho de 2024, Thiago Brasil defendeu sua dissertação de mestrado no Programa de Pós-Graduação em Patologia da Universidade Federal do Ceará (PPG Patologia/UFC), na área de concentração em Doenças Infecto-Parasitárias. Intitulada “Análise das mutações relacionadas à resistência aos fármacos de 1ª e 2ª linha no tratamento da tuberculose pulmonar”, a dissertação foi apresentada como requisito parcial para obtenção do título de Mestre em Patologia. A banca examinadora foi composta pelas professoras Cristiane Cunha Frota (orientadora), Elizabeth Clara Barroso, Karla Valéria Batista Lima e Maria Jânia Teixeira. Parabenizamos Thiago pela importante contribuição científica e pela conquista acadêmica!
+
+<div style="display: flex; flex-wrap: wrap; gap: 10px;">
+  <img src="2024-06-18_DefesaThiago_1.jpeg" style="width: 48%;" />
+  <img src="2024-06-18_DefesaThiago_2.jpeg" style="width: 48%;" />
+</div>
+:::
+
+---
+
+## Marco Zero REVIGET 🚀
+::: {.card}
+**Data: 13-06-2024**   
+
+🎉 Que dia incrível! Em 13 de junho de 2024, celebramos em Brasília o marco zero do Projeto REVIGET financiado pelo CNPq. A energia estava contagiante e mal podemos esperar para compartilhar os próximos passos com vocês!   
+
+#REVIGET #MarcoZero #Brasília #Entusiasmo #Desenvolvimento
+
+<div style="display: flex; flex-wrap: wrap; gap: 10px;">
+  <img src="2024_05-13_Marcozero_1.png" style="width: 100%;" />
+</div>
+
+:::
