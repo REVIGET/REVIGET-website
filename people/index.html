@@ -7,7 +7,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
 
-<title>Quem somos? – REVIGEN</title>
+<title>Pessoas – REVIGEN</title>
 <style>
 code{white-space: pre-wrap;}
 span.smallcaps{font-variant: small-caps;}
@@ -75,175 +75,7 @@ ul.task-list li input[type="checkbox"] {
 <script>
 
   window.document.addEventListener("DOMContentLoaded", function (_event) {
-    const listingTargetEl = window.document.querySelector('#listing-pi .list');
-    if (!listingTargetEl) {
-      // No listing discovered, do not attach.
-      return; 
-    }
-
-    const options = {
-      valueNames: ['listing-project','listing-website','listing-lang','listing-format','listing-language','listing-title','listing-last','listing-first','listing-people_group','listing-group','listing-email','listing-education','listing-description','listing-subtitle','listing-affiliation','listing-image','listing-listing','listing-page-layout','listing-about','listing-path','listing-outputHref','listing-author','listing-filename','listing-file-modified','listing-reading-time','listing-word-count',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-file-modified-sort'] },{ data: ['listing-reading-time-sort'] },{ data: ['listing-word-count-sort'] }],
-      
-      searchColumns: ["listing-project","listing-website","listing-lang","listing-format","listing-language","listing-title","listing-last","listing-first","listing-people_group","listing-group","listing-email","listing-education","listing-description","listing-subtitle","listing-affiliation","listing-image","listing-listing","listing-page-layout","listing-about","listing-path","listing-outputHref","listing-author","listing-filename","listing-file-modified","listing-reading-time","listing-word-count"],
-    };
-
-    window['quarto-listings'] = window['quarto-listings'] || {};
-    window['quarto-listings']['listing-pi'] = new List('listing-pi', options);
-
-    if (window['quarto-listing-loaded']) {
-      window['quarto-listing-loaded']();
-    }
-  });
-
-  window.addEventListener('hashchange',() => {
-    if (window['quarto-listing-loaded']) {
-      window['quarto-listing-loaded']();
-    }
-  })
-  
-
-  window.document.addEventListener("DOMContentLoaded", function (_event) {
-    const listingTargetEl = window.document.querySelector('#listing-para .list');
-    if (!listingTargetEl) {
-      // No listing discovered, do not attach.
-      return; 
-    }
-
-    const options = {
-      valueNames: ['listing-project','listing-website','listing-lang','listing-format','listing-language','listing-title','listing-last','listing-first','listing-people_group','listing-group','listing-email','listing-education','listing-subtitle','listing-description','listing-image','listing-listing','listing-page-layout','listing-about','listing-path','listing-outputHref','listing-author','listing-filename','listing-file-modified','listing-reading-time','listing-word-count',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-file-modified-sort'] },{ data: ['listing-reading-time-sort'] },{ data: ['listing-word-count-sort'] }],
-      
-      searchColumns: ["listing-project","listing-website","listing-lang","listing-format","listing-language","listing-title","listing-last","listing-first","listing-people_group","listing-group","listing-email","listing-education","listing-subtitle","listing-description","listing-image","listing-listing","listing-page-layout","listing-about","listing-path","listing-outputHref","listing-author","listing-filename","listing-file-modified","listing-reading-time","listing-word-count"],
-    };
-
-    window['quarto-listings'] = window['quarto-listings'] || {};
-    window['quarto-listings']['listing-para'] = new List('listing-para', options);
-
-    if (window['quarto-listing-loaded']) {
-      window['quarto-listing-loaded']();
-    }
-  });
-
-  window.addEventListener('hashchange',() => {
-    if (window['quarto-listing-loaded']) {
-      window['quarto-listing-loaded']();
-    }
-  })
-  
-
-  window.document.addEventListener("DOMContentLoaded", function (_event) {
-    const listingTargetEl = window.document.querySelector('#listing-amazonas .list');
-    if (!listingTargetEl) {
-      // No listing discovered, do not attach.
-      return; 
-    }
-
-    const options = {
-      valueNames: ['listing-project','listing-website','listing-lang','listing-format','listing-language','listing-title','listing-last','listing-first','listing-people_group','listing-group','listing-email','listing-education','listing-subtitle','listing-description','listing-image','listing-listing','listing-page-layout','listing-about','listing-path','listing-outputHref','listing-author','listing-filename','listing-file-modified','listing-reading-time','listing-word-count',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-file-modified-sort'] },{ data: ['listing-reading-time-sort'] },{ data: ['listing-word-count-sort'] }],
-      
-      searchColumns: ["listing-project","listing-website","listing-lang","listing-format","listing-language","listing-title","listing-last","listing-first","listing-people_group","listing-group","listing-email","listing-education","listing-subtitle","listing-description","listing-image","listing-listing","listing-page-layout","listing-about","listing-path","listing-outputHref","listing-author","listing-filename","listing-file-modified","listing-reading-time","listing-word-count"],
-    };
-
-    window['quarto-listings'] = window['quarto-listings'] || {};
-    window['quarto-listings']['listing-amazonas'] = new List('listing-amazonas', options);
-
-    if (window['quarto-listing-loaded']) {
-      window['quarto-listing-loaded']();
-    }
-  });
-
-  window.addEventListener('hashchange',() => {
-    if (window['quarto-listing-loaded']) {
-      window['quarto-listing-loaded']();
-    }
-  })
-  
-
-  window.document.addEventListener("DOMContentLoaded", function (_event) {
-    const listingTargetEl = window.document.querySelector('#listing-ceara .list');
-    if (!listingTargetEl) {
-      // No listing discovered, do not attach.
-      return; 
-    }
-
-    const options = {
-      valueNames: ['listing-project','listing-website','listing-lang','listing-format','listing-language','listing-title','listing-last','listing-first','listing-people_group','listing-group','listing-email','listing-education','listing-subtitle','listing-description','listing-image','listing-listing','listing-page-layout','listing-about','listing-path','listing-outputHref','listing-author','listing-filename','listing-file-modified','listing-reading-time','listing-word-count',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-file-modified-sort'] },{ data: ['listing-reading-time-sort'] },{ data: ['listing-word-count-sort'] }],
-      
-      searchColumns: ["listing-project","listing-website","listing-lang","listing-format","listing-language","listing-title","listing-last","listing-first","listing-people_group","listing-group","listing-email","listing-education","listing-subtitle","listing-description","listing-image","listing-listing","listing-page-layout","listing-about","listing-path","listing-outputHref","listing-author","listing-filename","listing-file-modified","listing-reading-time","listing-word-count"],
-    };
-
-    window['quarto-listings'] = window['quarto-listings'] || {};
-    window['quarto-listings']['listing-ceara'] = new List('listing-ceara', options);
-
-    if (window['quarto-listing-loaded']) {
-      window['quarto-listing-loaded']();
-    }
-  });
-
-  window.addEventListener('hashchange',() => {
-    if (window['quarto-listing-loaded']) {
-      window['quarto-listing-loaded']();
-    }
-  })
-  
-
-  window.document.addEventListener("DOMContentLoaded", function (_event) {
-    const listingTargetEl = window.document.querySelector('#listing-bahia .list');
-    if (!listingTargetEl) {
-      // No listing discovered, do not attach.
-      return; 
-    }
-
-    const options = {
-      valueNames: ['listing-project','listing-website','listing-lang','listing-format','listing-language','listing-title','listing-last','listing-first','listing-people_group','listing-group','listing-email','listing-education','listing-subtitle','listing-description','listing-image','listing-listing','listing-page-layout','listing-about','listing-path','listing-outputHref','listing-author','listing-filename','listing-file-modified','listing-reading-time','listing-word-count',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-file-modified-sort'] },{ data: ['listing-reading-time-sort'] },{ data: ['listing-word-count-sort'] }],
-      
-      searchColumns: ["listing-project","listing-website","listing-lang","listing-format","listing-language","listing-title","listing-last","listing-first","listing-people_group","listing-group","listing-email","listing-education","listing-subtitle","listing-description","listing-image","listing-listing","listing-page-layout","listing-about","listing-path","listing-outputHref","listing-author","listing-filename","listing-file-modified","listing-reading-time","listing-word-count"],
-    };
-
-    window['quarto-listings'] = window['quarto-listings'] || {};
-    window['quarto-listings']['listing-bahia'] = new List('listing-bahia', options);
-
-    if (window['quarto-listing-loaded']) {
-      window['quarto-listing-loaded']();
-    }
-  });
-
-  window.addEventListener('hashchange',() => {
-    if (window['quarto-listing-loaded']) {
-      window['quarto-listing-loaded']();
-    }
-  })
-  
-
-  window.document.addEventListener("DOMContentLoaded", function (_event) {
-    const listingTargetEl = window.document.querySelector('#listing-riodejaneiro .list');
-    if (!listingTargetEl) {
-      // No listing discovered, do not attach.
-      return; 
-    }
-
-    const options = {
-      valueNames: [{ data: ['index'] },{ data: ['categories'] }],
-      
-      searchColumns: [],
-    };
-
-    window['quarto-listings'] = window['quarto-listings'] || {};
-    window['quarto-listings']['listing-riodejaneiro'] = new List('listing-riodejaneiro', options);
-
-    if (window['quarto-listing-loaded']) {
-      window['quarto-listing-loaded']();
-    }
-  });
-
-  window.addEventListener('hashchange',() => {
-    if (window['quarto-listing-loaded']) {
-      window['quarto-listing-loaded']();
-    }
-  })
-  
-
-  window.document.addEventListener("DOMContentLoaded", function (_event) {
-    const listingTargetEl = window.document.querySelector('#listing-capacitadores .list');
+    const listingTargetEl = window.document.querySelector('#listing-coordenacao .list');
     if (!listingTargetEl) {
       // No listing discovered, do not attach.
       return; 
@@ -256,7 +88,7 @@ ul.task-list li input[type="checkbox"] {
     };
 
     window['quarto-listings'] = window['quarto-listings'] || {};
-    window['quarto-listings']['listing-capacitadores'] = new List('listing-capacitadores', options);
+    window['quarto-listings']['listing-coordenacao'] = new List('listing-coordenacao', options);
 
     if (window['quarto-listing-loaded']) {
       window['quarto-listing-loaded']();
@@ -271,7 +103,7 @@ ul.task-list li input[type="checkbox"] {
   
 
   window.document.addEventListener("DOMContentLoaded", function (_event) {
-    const listingTargetEl = window.document.querySelector('#listing-colaboradores .list');
+    const listingTargetEl = window.document.querySelector('#listing-consorcio .list');
     if (!listingTargetEl) {
       // No listing discovered, do not attach.
       return; 
@@ -284,7 +116,7 @@ ul.task-list li input[type="checkbox"] {
     };
 
     window['quarto-listings'] = window['quarto-listings'] || {};
-    window['quarto-listings']['listing-colaboradores'] = new List('listing-colaboradores', options);
+    window['quarto-listings']['listing-consorcio'] = new List('listing-consorcio', options);
 
     if (window['quarto-listing-loaded']) {
       window['quarto-listing-loaded']();
@@ -299,7 +131,35 @@ ul.task-list li input[type="checkbox"] {
   
 
   window.document.addEventListener("DOMContentLoaded", function (_event) {
-    const listingTargetEl = window.document.querySelector('#listing-piregional .list');
+    const listingTargetEl = window.document.querySelector('#listing-equipe .list');
+    if (!listingTargetEl) {
+      // No listing discovered, do not attach.
+      return; 
+    }
+
+    const options = {
+      valueNames: ['listing-project','listing-website','listing-lang','listing-format','listing-language','listing-title','listing-last','listing-first','listing-people_group','listing-group','listing-subtitle','listing-description','listing-image','listing-listing','listing-page-layout','listing-about','listing-path','listing-outputHref','listing-author','listing-filename','listing-file-modified','listing-reading-time','listing-word-count','listing-email','listing-education',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-file-modified-sort'] },{ data: ['listing-reading-time-sort'] },{ data: ['listing-word-count-sort'] }],
+      
+      searchColumns: ["listing-project","listing-website","listing-lang","listing-format","listing-language","listing-title","listing-last","listing-first","listing-people_group","listing-group","listing-subtitle","listing-description","listing-image","listing-listing","listing-page-layout","listing-about","listing-path","listing-outputHref","listing-author","listing-filename","listing-file-modified","listing-reading-time","listing-word-count","listing-email","listing-education"],
+    };
+
+    window['quarto-listings'] = window['quarto-listings'] || {};
+    window['quarto-listings']['listing-equipe'] = new List('listing-equipe', options);
+
+    if (window['quarto-listing-loaded']) {
+      window['quarto-listing-loaded']();
+    }
+  });
+
+  window.addEventListener('hashchange',() => {
+    if (window['quarto-listing-loaded']) {
+      window['quarto-listing-loaded']();
+    }
+  })
+  
+
+  window.document.addEventListener("DOMContentLoaded", function (_event) {
+    const listingTargetEl = window.document.querySelector('#listing-pesquisadores .list');
     if (!listingTargetEl) {
       // No listing discovered, do not attach.
       return; 
@@ -312,7 +172,35 @@ ul.task-list li input[type="checkbox"] {
     };
 
     window['quarto-listings'] = window['quarto-listings'] || {};
-    window['quarto-listings']['listing-piregional'] = new List('listing-piregional', options);
+    window['quarto-listings']['listing-pesquisadores'] = new List('listing-pesquisadores', options);
+
+    if (window['quarto-listing-loaded']) {
+      window['quarto-listing-loaded']();
+    }
+  });
+
+  window.addEventListener('hashchange',() => {
+    if (window['quarto-listing-loaded']) {
+      window['quarto-listing-loaded']();
+    }
+  })
+  
+
+  window.document.addEventListener("DOMContentLoaded", function (_event) {
+    const listingTargetEl = window.document.querySelector('#listing-reviget .list');
+    if (!listingTargetEl) {
+      // No listing discovered, do not attach.
+      return; 
+    }
+
+    const options = {
+      valueNames: ['listing-project','listing-website','listing-lang','listing-format','listing-language','listing-title','listing-last','listing-first','listing-people_group','listing-group','listing-email','listing-education','listing-subtitle','listing-description','listing-image','listing-listing','listing-page-layout','listing-about','listing-path','listing-outputHref','listing-author','listing-filename','listing-file-modified','listing-reading-time','listing-word-count','listing-grouo',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-file-modified-sort'] },{ data: ['listing-reading-time-sort'] },{ data: ['listing-word-count-sort'] }],
+      
+      searchColumns: ["listing-project","listing-website","listing-lang","listing-format","listing-language","listing-title","listing-last","listing-first","listing-people_group","listing-group","listing-email","listing-education","listing-subtitle","listing-description","listing-image","listing-listing","listing-page-layout","listing-about","listing-path","listing-outputHref","listing-author","listing-filename","listing-file-modified","listing-reading-time","listing-word-count","listing-grouo"],
+    };
+
+    window['quarto-listings'] = window['quarto-listings'] || {};
+    window['quarto-listings']['listing-reviget'] = new List('listing-reviget', options);
 
     if (window['quarto-listing-loaded']) {
       window['quarto-listing-loaded']();
@@ -357,13 +245,17 @@ window.Quarto = {
 };
 </script>
 
-<meta property="og:title" content="Quem somos? – REVIGEN">
-<meta property="og:image" content="https://reviget.org/people/lima-karla/avatar.jpg">
+<meta property="og:title" content="Pessoas – REVIGEN">
+<meta property="og:description" content="Quem faz a REVIGEN">
+<meta property="og:image" content="https://reviget.org/images/logo.revigen.png">
 <meta property="og:site_name" content="REVIGEN">
-<meta property="og:image:alt" content="Karla Valéria Batista Lima">
-<meta name="twitter:title" content="Quem somos? – REVIGEN">
-<meta name="twitter:image" content="https://reviget.org/people/lima-karla/avatar.jpg">
-<meta name="twitter:image:alt" content="Karla Valéria Batista Lima">
+<meta property="og:image:height" content="1261">
+<meta property="og:image:width" content="1200">
+<meta name="twitter:title" content="Pessoas – REVIGEN">
+<meta name="twitter:description" content="Quem faz a REVIGEN">
+<meta name="twitter:image" content="https://reviget.org/images/logo.revigen.png">
+<meta name="twitter:image-height" content="1261">
+<meta name="twitter:image-width" content="1200">
 <meta name="twitter:card" content="summary_large_image">
 </head>
 
@@ -447,14 +339,12 @@ window.Quarto = {
     <h2 id="toc-title">Nesta página</h2>
    
   <ul>
-  <li><a href="#coordenação-geral" id="toc-coordenação-geral" class="nav-link active" data-scroll-target="#coordenação-geral">Coordenação Geral 🇧🇷</a></li>
-  <li><a href="#capacitadores" id="toc-capacitadores" class="nav-link" data-scroll-target="#capacitadores">Capacitadores 🇿🇦 🇧🇷 🇮🇳</a></li>
-  <li><a href="#amazonas" id="toc-amazonas" class="nav-link" data-scroll-target="#amazonas">Amazonas 🇧🇷</a></li>
-  <li><a href="#para" id="toc-para" class="nav-link" data-scroll-target="#para">Para 🇧🇷</a></li>
-  <li><a href="#ceara" id="toc-ceara" class="nav-link" data-scroll-target="#ceara">Ceara 🇧🇷</a></li>
-  <li><a href="#bahia" id="toc-bahia" class="nav-link" data-scroll-target="#bahia">Bahia 🇧🇷</a></li>
-  <li><a href="#coordenação-regional" id="toc-coordenação-regional" class="nav-link" data-scroll-target="#coordenação-regional">Coordenação Regional 🇧🇷</a></li>
-  <li><a href="#rio-de-janeiro" id="toc-rio-de-janeiro" class="nav-link" data-scroll-target="#rio-de-janeiro">Rio de Janeiro 🇧🇷</a></li>
+  <li><a href="#coordenação-geral" id="toc-coordenação-geral" class="nav-link active" data-scroll-target="#coordenação-geral">Coordenação Geral</a></li>
+  <li><a href="#consórcio-internacional" id="toc-consórcio-internacional" class="nav-link" data-scroll-target="#consórcio-internacional">Consórcio internacional</a></li>
+  <li><a href="#equipe-executiva-e-estudantes" id="toc-equipe-executiva-e-estudantes" class="nav-link" data-scroll-target="#equipe-executiva-e-estudantes">Equipe executiva e estudantes</a></li>
+  <li><a href="#pesquisadores-e-parceiros" id="toc-pesquisadores-e-parceiros" class="nav-link" data-scroll-target="#pesquisadores-e-parceiros">Pesquisadores e parceiros</a></li>
+  <li><a href="#membros-da-rede-por-região" id="toc-membros-da-rede-por-região" class="nav-link" data-scroll-target="#membros-da-rede-por-região">Membros da rede por região</a></li>
+  <li><a href="#participaram-do-reviget" id="toc-participaram-do-reviget" class="nav-link" data-scroll-target="#participaram-do-reviget">Participaram do REVIGET</a></li>
   </ul>
 </nav>
     </div>
@@ -463,7 +353,8 @@ window.Quarto = {
 
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
-<h1 class="title">Quem somos?</h1>
+<h1 class="title">Pessoas</h1>
+<p class="subtitle lead">Quem faz a REVIGEN</p>
 </div>
 
 
@@ -480,9 +371,10 @@ window.Quarto = {
 </header>
 
 
+<p>A REVIGEN reúne pesquisadores, profissionais de saúde, gestores e estudantes de instituições do Norte, do Nordeste e de outras regiões do Brasil, em parceria com a Stellenbosch University (África do Sul) e a London School of Hygiene &amp; Tropical Medicine (Reino Unido). Clique em um perfil para ver a formação e as publicações.</p>
 <section id="coordenação-geral" class="level2">
-<h2 class="anchored" data-anchor-id="coordenação-geral">Coordenação Geral 🇧🇷</h2>
-<div id="listing-pi" class="quarto-listing quarto-listing-container-custom">
+<h2 class="anchored" data-anchor-id="coordenação-geral">Coordenação Geral</h2>
+<div id="listing-coordenacao" class="quarto-listing quarto-listing-container-custom">
 
 <div class="quarto-listing quarto-listing-container-grid">
 
@@ -525,29 +417,13 @@ window.Quarto = {
 
     
 
-</div>
-</div>
-
-<div class="listing-no-matching d-none">Nenhum item correspondente</div>
-</div>
-</section>
-<section id="capacitadores" class="level2">
-<h2 class="anchored" data-anchor-id="capacitadores">Capacitadores 🇿🇦 🇧🇷 🇮🇳</h2>
-<div id="listing-capacitadores" class="quarto-listing quarto-listing-container-custom">
-
-<div class="quarto-listing quarto-listing-container-grid">
-
-  <div class="list grid quarto-listing-cols-3">
-
-    
-
     <div class="g-col-1 listing-box">
 
       <a href="../people/costa-emilyn/index.html" role="button" class="quarto-grid-link">
         <div class="quarto-grid-item card h-100 card-left">
 
           <p class="card-img-top">
-            <img alt="Emilyn Costa Conceição" src="../people/costa-emilyn/avatar.jpeg" class="thumbnail-image card-img listing-box-image" style="height" 150px;"="">
+            <img alt="Emilyn Costa Conceição" src="../people/costa-emilyn/avatar.jpg" class="thumbnail-image card-img listing-box-image" style="height" 150px;"="">
           </p>
 
           <div class="card-body post-contents">
@@ -557,13 +433,13 @@ window.Quarto = {
             </div>
 
             <div class="listing-box-subtitle">
-              Vice-coordenadora da REVIGEN. Capacitadora em WGS e Análise de Dados.<br>
+              Vice-coordenadora da REVIGEN | Pesquisadora sênior e líder do Programa de Resistência Antimicrobiana (AMR) do CERI, Stellenbosch University<br>
             </div>
 
               <div class="listing-box-education">
 
                 
-                  Doutorado em Microbiologia | Universidade Federal do Rio de Janeiro e Universidade Paris-Sud <br> Mestrado em Doenças Infecciosas | Universidade Estadual do Pará) <br> Graduada em Bióloga | Universidade Federal do Pará<br>
+                  Doutorado em Microbiologia | Universidade Federal do Rio de Janeiro, com período sanduíche na Université Paris-Sud <br> Mestrado | Universidade do Estado do Pará <br> Graduação em Ciências Biológicas | Universidade Federal do Pará<br>
                   
 
               </div>
@@ -576,30 +452,47 @@ window.Quarto = {
 
     
 
+</div>
+</div>
+
+<div class="listing-no-matching d-none">Nenhum item correspondente</div>
+</div>
+</section>
+<section id="consórcio-internacional" class="level2">
+<h2 class="anchored" data-anchor-id="consórcio-internacional">Consórcio internacional</h2>
+<p>Pesquisadores do Centre for Epidemic Response and Innovation (CERI) e do grupo de Genômica da Tuberculose (TBG) da Stellenbosch University, e da London School of Hygiene &amp; Tropical Medicine (LSHTM).</p>
+<div id="listing-consorcio" class="quarto-listing quarto-listing-container-custom">
+
+<div class="quarto-listing quarto-listing-container-grid">
+
+  <div class="list grid quarto-listing-cols-3">
+
+    
+
     <div class="g-col-1 listing-box">
 
-      <a href="../people/sharma-abhinav/index.html" role="button" class="quarto-grid-link">
+      <a href="../people/phelan-jody/index.html" role="button" class="quarto-grid-link">
         <div class="quarto-grid-item card h-100 card-left">
 
           <p class="card-img-top">
-            <img alt="Abhinav Sharma" src="../people/sharma-abhinav/avatar.jpg" class="thumbnail-image card-img listing-box-image" style="height" 150px;"="">
+            <img alt="Jody Phelan" src="../people/phelan-jody/avatar.jpg" class="thumbnail-image card-img listing-box-image" style="height" 150px;"="">
           </p>
 
           <div class="card-body post-contents">
 
             <div class="listing-box-title">
-              Abhinav Sharma<br>
+              Jody Phelan<br>
             </div>
 
             <div class="listing-box-subtitle">
-              Capacitador em WGS (Bioinformática) e Análise de Dados<br>
+              Bioinformática e genômica de patógenos | London School of Hygiene &amp; Tropical Medicine (LSHTM), Reino Unido<br>
             </div>
 
               <div class="listing-box-education">
 
                 
-                  PhD Candidate | Bioinformática, Stellenbosch University<br>
-                  
+                    <p>  </p>
+                    
 
               </div>
 
@@ -627,7 +520,7 @@ window.Quarto = {
             </div>
 
             <div class="listing-box-subtitle">
-              Consultor para Análise e Interpretação de Dados<br>
+              Grupo de Genômica da Tuberculose (TBG) | Stellenbosch University<br>
             </div>
 
               <div class="listing-box-education">
@@ -662,7 +555,7 @@ window.Quarto = {
             </div>
 
             <div class="listing-box-subtitle">
-              Consultor para Análise e Interpretação de Dados<br>
+              Diretor do CERI (Centre for Epidemic Response and Innovation) | Stellenbosch University<br>
             </div>
 
               <div class="listing-box-education">
@@ -687,9 +580,9 @@ window.Quarto = {
 <div class="listing-no-matching d-none">Nenhum item correspondente</div>
 </div>
 </section>
-<section id="amazonas" class="level2">
-<h2 class="anchored" data-anchor-id="amazonas">Amazonas 🇧🇷</h2>
-<div id="listing-amazonas" class="quarto-listing quarto-listing-container-custom">
+<section id="equipe-executiva-e-estudantes" class="level2">
+<h2 class="anchored" data-anchor-id="equipe-executiva-e-estudantes">Equipe executiva e estudantes</h2>
+<div id="listing-equipe" class="quarto-listing quarto-listing-container-custom">
 
 <div class="quarto-listing quarto-listing-container-grid">
 
@@ -699,28 +592,28 @@ window.Quarto = {
 
     <div class="g-col-1 listing-box">
 
-      <a href="../people/junior-walter/index.html" role="button" class="quarto-grid-link">
+      <a href="../people/amaral-maria-eduarda/index.html" role="button" class="quarto-grid-link">
         <div class="quarto-grid-item card h-100 card-left">
 
           <p class="card-img-top">
-            <img alt="Walter André Junior" src="../people/junior-walter/avatar.jpg" class="thumbnail-image card-img listing-box-image" style="height" 150px;"="">
+            <img alt="Maria Eduarda Souza do Amaral" src="../people/amaral-maria-eduarda/avatar.jpg" class="thumbnail-image card-img listing-box-image" style="height" 150px;"="">
           </p>
 
           <div class="card-body post-contents">
 
             <div class="listing-box-title">
-              Walter André Junior<br>
+              Maria Eduarda Souza do Amaral<br>
             </div>
 
             <div class="listing-box-subtitle">
-              Farmacêutico-Bioquímico | Laboratório Central de Saúde Pública do Amazonas<br>
+              Graduanda em Ciências Biológicas | Universidade do Estado do Pará<br>
             </div>
 
               <div class="listing-box-education">
 
                 
-                  Farmácia e Bioquímica (Universidade XYZ) <br> Especializações em Docência no Ensino Superior, Análises Clínicas, Sexologia, Citologia Clínica e Farmácia Hospitalar<br>
-                  
+                    <p>  </p>
+                    
 
               </div>
 
@@ -729,22 +622,6 @@ window.Quarto = {
       </a>
 
     </div>
-
-    
-
-</div>
-</div>
-
-<div class="listing-no-matching d-none">Nenhum item correspondente</div>
-</div>
-</section>
-<section id="para" class="level2">
-<h2 class="anchored" data-anchor-id="para">Para 🇧🇷</h2>
-<div id="listing-para" class="quarto-listing quarto-listing-container-custom">
-
-<div class="quarto-listing quarto-listing-container-grid">
-
-  <div class="list grid quarto-listing-cols-3">
 
     
 
@@ -785,28 +662,28 @@ window.Quarto = {
 
     <div class="g-col-1 listing-box">
 
-      <a href="../people/alberio-carlos/index.html" role="button" class="quarto-grid-link">
+      <a href="../people/castro-adriano/index.html" role="button" class="quarto-grid-link">
         <div class="quarto-grid-item card h-100 card-left">
 
           <p class="card-img-top">
-            <img alt="Carlos Augusto Abreu Alberio" src="../people/alberio-carlos/avatar.jpg" class="thumbnail-image card-img listing-box-image" style="height" 150px;"="">
+            <img alt="Adriano Felipe Barbosa Castro" src="../people/castro-adriano/avatar.jpg" class="thumbnail-image card-img listing-box-image" style="height" 150px;"="">
           </p>
 
           <div class="card-body post-contents">
 
             <div class="listing-box-title">
-              Carlos Augusto Abreu Alberio<br>
+              Adriano Felipe Barbosa Castro<br>
             </div>
 
             <div class="listing-box-subtitle">
-              Consultor e Médico Pneumologista | Universidade Federal do Pará<br>
+              Biólogo | Vigilância epidemiológica e análise de dados<br>
             </div>
 
               <div class="listing-box-education">
 
                 
-                  Doutor em Doenças Tropicais (UFPA) <br> Especialista em Pneumologia e Tisiologia (UNIFESP) <br> Médico (UFPA)<br>
-                  
+                    <p>  </p>
+                    
 
               </div>
 
@@ -855,6 +732,41 @@ window.Quarto = {
 
     <div class="g-col-1 listing-box">
 
+      <a href="../people/gouveia-maria/index.html" role="button" class="quarto-grid-link">
+        <div class="quarto-grid-item card h-100 card-left">
+
+          <p class="card-img-top">
+            <img alt="Maria Isabel Montoril Gouveia" src="../people/gouveia-maria/avatar.jpg" class="thumbnail-image card-img listing-box-image" style="height" 150px;"="">
+          </p>
+
+          <div class="card-body post-contents">
+
+            <div class="listing-box-title">
+              Maria Isabel Montoril Gouveia<br>
+            </div>
+
+            <div class="listing-box-subtitle">
+              Mestra em Epidemiologia e Vigilância em Saúde | Instituto Evandro Chagas<br>
+            </div>
+
+              <div class="listing-box-education">
+
+                
+                  Graduação | Ciências Biológicas, Universidade do Estado do Pará (UEPA) <br> Mestrado | Epidemiologia e Vigilância em Saúde, Instituto Evandro Chagas (IEC)<br>
+                  
+
+              </div>
+
+          </div>
+        </div>
+      </a>
+
+    </div>
+
+    
+
+    <div class="g-col-1 listing-box">
+
       <a href="../people/marcon-davi/index.html" role="button" class="quarto-grid-link">
         <div class="quarto-grid-item card h-100 card-left">
 
@@ -876,111 +788,6 @@ window.Quarto = {
 
                 
                   Graduação | Biotecnologia, Universidade Federal do Pará <br> Mestrado e Doutorado (em andamento) | Biologia Parasitária na Amazônia, Universidade do Estado do Pará<br>
-                  
-
-              </div>
-
-          </div>
-        </div>
-      </a>
-
-    </div>
-
-    
-
-    <div class="g-col-1 listing-box">
-
-      <a href="../people/dias-emilly/index.html" role="button" class="quarto-grid-link">
-        <div class="quarto-grid-item card h-100 card-left">
-
-          <p class="card-img-top">
-            <img alt="Emilly Gabriele Ribeiro Dias" src="../people/dias-emilly/avatar.jpg" class="thumbnail-image card-img listing-box-image" style="height" 150px;"="">
-          </p>
-
-          <div class="card-body post-contents">
-
-            <div class="listing-box-title">
-              Emilly Gabriele Ribeiro Dias<br>
-            </div>
-
-            <div class="listing-box-subtitle">
-              Pesquisadora em epidemiologia da tuberculose e analista de bigdata<br>
-            </div>
-
-              <div class="listing-box-education">
-
-                
-                  Biomédica (Universidade da Amazônia) <br> Mestrado e Doutorado (em andamento) em Biologia Parasitária na Amazônia (Universidade do Estado do Pará/IEC)<br>
-                  
-
-              </div>
-
-          </div>
-        </div>
-      </a>
-
-    </div>
-
-    
-
-    <div class="g-col-1 listing-box">
-
-      <a href="../people/amador-emmily/index.html" role="button" class="quarto-grid-link">
-        <div class="quarto-grid-item card h-100 card-left">
-
-          <p class="card-img-top">
-            <img alt="Emmily Oliveira Amador" src="../people/amador-emmily/avatar.jpg" class="thumbnail-image card-img listing-box-image" style="height" 150px;"="">
-          </p>
-
-          <div class="card-body post-contents">
-
-            <div class="listing-box-title">
-              Emmily Oliveira Amador<br>
-            </div>
-
-            <div class="listing-box-subtitle">
-              Doutoranda em Biologia Parasitária na Amazônia, UEPA | Docente<br>
-            </div>
-
-              <div class="listing-box-education">
-
-                
-                  Graduação | Farmácia, Universidade da Amazônia <br> Mestrado | Biologia Parasitária na Amazônia, Universidade do Estado do Pará<br>
-                  
-
-              </div>
-
-          </div>
-        </div>
-      </a>
-
-    </div>
-
-    
-
-    <div class="g-col-1 listing-box">
-
-      <a href="../people/furlaneto-ismari/index.html" role="button" class="quarto-grid-link">
-        <div class="quarto-grid-item card h-100 card-left">
-
-          <p class="card-img-top">
-            <img alt="Ismari Perini Furlaneto" src="../people/furlaneto-ismari/avatar.jpg" class="thumbnail-image card-img listing-box-image" style="height" 150px;"="">
-          </p>
-
-          <div class="card-body post-contents">
-
-            <div class="listing-box-title">
-              Ismari Perini Furlaneto<br>
-            </div>
-
-            <div class="listing-box-subtitle">
-              Docente do curso de medicina do Centro Universitário do Estado do Pará<br>
-            </div>
-
-              <div class="listing-box-education">
-
-                
-                  Doutorado em Biologia Parasitária na Amazônia (Universidade do Estado do Pará/Instituto Evandro Chagas) <br> Mestrado em Doenças Tropicais (Universidade Federal do Pará) <br> Especialização em Educação em Saúde (Faculdade de Medicina da Universidade de São Paulo) <br> Bacharelado em Farmácia (Centro Universitário do Estado do Pará)<br>
                   
 
               </div>
@@ -1065,27 +872,113 @@ window.Quarto = {
 
     <div class="g-col-1 listing-box">
 
-      <a href="../people/monteiro-lucia/index.html" role="button" class="quarto-grid-link">
+      <a href="../people/santos-ana-beatriz/index.html" role="button" class="quarto-grid-link">
         <div class="quarto-grid-item card h-100 card-left">
 
           <p class="card-img-top">
-            <img alt="Lúcia Helena Martins Tavares Monteiro" src="../people/monteiro-lucia/avatar.jpg" class="thumbnail-image card-img listing-box-image" style="height" 150px;"="">
+            <img alt="Ana Beatriz Henrique dos Santos" src="../people/santos-ana-beatriz/avatar.jpg" class="thumbnail-image card-img listing-box-image" style="height" 150px;"="">
           </p>
 
           <div class="card-body post-contents">
 
             <div class="listing-box-title">
-              Lúcia Helena Martins Tavares Monteiro<br>
+              Ana Beatriz Henrique dos Santos<br>
             </div>
 
             <div class="listing-box-subtitle">
-              Consultora do estado do Pará no projeto REVIGET<br>
+              Mestranda | Análise de dados epidemiológicos da tuberculose<br>
             </div>
 
               <div class="listing-box-education">
 
                 
-                  Graduação em Medicina <br> Pós-graduação em Saúde Pública <br> Mestrado em Epidemiologia<br>
+                    <p>  </p>
+                    
+
+              </div>
+
+          </div>
+        </div>
+      </a>
+
+    </div>
+
+    
+
+    <div class="g-col-1 listing-box">
+
+      <a href="../people/santos-bianca/index.html" role="button" class="quarto-grid-link">
+        <div class="quarto-grid-item card h-100 card-left">
+
+          <p class="card-img-top">
+            <img alt="Bianca Tamires Silva dos Santos" src="../people/santos-bianca/avatar.jpg" class="thumbnail-image card-img listing-box-image" style="height" 150px;"="">
+          </p>
+
+          <div class="card-body post-contents">
+
+            <div class="listing-box-title">
+              Bianca Tamires Silva dos Santos<br>
+            </div>
+
+            <div class="listing-box-subtitle">
+              Bióloga, professora e pesquisadora<br>
+            </div>
+
+              <div class="listing-box-education">
+
+                
+                    <p>  </p>
+                    
+
+              </div>
+
+          </div>
+        </div>
+      </a>
+
+    </div>
+
+    
+
+</div>
+</div>
+
+<div class="listing-no-matching d-none">Nenhum item correspondente</div>
+</div>
+</section>
+<section id="pesquisadores-e-parceiros" class="level2">
+<h2 class="anchored" data-anchor-id="pesquisadores-e-parceiros">Pesquisadores e parceiros</h2>
+<div id="listing-pesquisadores" class="quarto-listing quarto-listing-container-custom">
+
+<div class="quarto-listing quarto-listing-container-grid">
+
+  <div class="list grid quarto-listing-cols-3">
+
+    
+
+    <div class="g-col-1 listing-box">
+
+      <a href="../people/alberio-carlos/index.html" role="button" class="quarto-grid-link">
+        <div class="quarto-grid-item card h-100 card-left">
+
+          <p class="card-img-top">
+            <img alt="Carlos Augusto Abreu Alberio" src="../people/alberio-carlos/avatar.jpg" class="thumbnail-image card-img listing-box-image" style="height" 150px;"="">
+          </p>
+
+          <div class="card-body post-contents">
+
+            <div class="listing-box-title">
+              Carlos Augusto Abreu Alberio<br>
+            </div>
+
+            <div class="listing-box-subtitle">
+              Consultor e Médico Pneumologista | Universidade Federal do Pará<br>
+            </div>
+
+              <div class="listing-box-education">
+
+                
+                  Doutor em Doenças Tropicais (UFPA) <br> Especialista em Pneumologia e Tisiologia (UNIFESP) <br> Médico (UFPA)<br>
                   
 
               </div>
@@ -1100,27 +993,62 @@ window.Quarto = {
 
     <div class="g-col-1 listing-box">
 
-      <a href="../people/gouveia-maria/index.html" role="button" class="quarto-grid-link">
+      <a href="../people/gomez-marcela/index.html" role="button" class="quarto-grid-link">
         <div class="quarto-grid-item card h-100 card-left">
 
           <p class="card-img-top">
-            <img alt="Maria Isabel Montoril Gouveia" src="../people/gouveia-maria/avatar.jpg" class="thumbnail-image card-img listing-box-image" style="height" 150px;"="">
+            <img alt="Marcela Kelly Astete Gómez" src="../people/gomez-marcela/avatar.png" class="thumbnail-image card-img listing-box-image" style="height" 150px;"="">
           </p>
 
           <div class="card-body post-contents">
 
             <div class="listing-box-title">
-              Maria Isabel Montoril Gouveia<br>
+              Marcela Kelly Astete Gómez<br>
             </div>
 
             <div class="listing-box-subtitle">
-              Mestra em Epidemiologia e Vigilância em Saúde | Instituto Evandro Chagas<br>
+              Especialista em Biologia Molecular e Sequenciamento de Nova Geração<br>
             </div>
 
               <div class="listing-box-education">
 
                 
-                  Graduação | Ciências Biológicas, Universidade do Estado do Pará (UEPA) <br> Mestrado | Epidemiologia e Vigilância em Saúde, Instituto Evandro Chagas (IEC)<br>
+                  Graduação | Biomedicina, Universidade Tiradentes (UNIT), Aracaju, Sergipe (2003) <br> Especialização | Citogenética Humana, Universidade Católica do Salvador (UCSAL) (2007) <br> Mestrado | Biotecnologia em Saúde e Medicina Investigativa (PgBSMI), Fundação Oswaldo Cruz (FIOCRUZ-BA) (2011)<br>
+                  
+
+              </div>
+
+          </div>
+        </div>
+      </a>
+
+    </div>
+
+    
+
+    <div class="g-col-1 listing-box">
+
+      <a href="../people/barreto-leonardo/index.html" role="button" class="quarto-grid-link">
+        <div class="quarto-grid-item card h-100 card-left">
+
+          <p class="card-img-top">
+            <img alt="Leonardo Bruno Paz Ferreira Barreto" src="../people/barreto-leonardo/avatar.png" class="thumbnail-image card-img listing-box-image" style="height" 150px;"="">
+          </p>
+
+          <div class="card-body post-contents">
+
+            <div class="listing-box-title">
+              Leonardo Bruno Paz Ferreira Barreto<br>
+            </div>
+
+            <div class="listing-box-subtitle">
+              Tecnologista em Saúde Pública e Especialista em Micobactérias<br>
+            </div>
+
+              <div class="listing-box-education">
+
+                
+                  [object Object]<br>
                   
 
               </div>
@@ -1170,92 +1098,6 @@ window.Quarto = {
 
     <div class="g-col-1 listing-box">
 
-      <a href="../people/guimaraes-ricardo/index.html" role="button" class="quarto-grid-link">
-        <div class="quarto-grid-item card h-100 card-left">
-
-          <p class="card-img-top">
-            <img alt="Ricardo José de Paula Souza e Guimarães" src="../people/guimaraes-ricardo/avatar.jpg" class="thumbnail-image card-img listing-box-image" style="height" 150px;"="">
-          </p>
-
-          <div class="card-body post-contents">
-
-            <div class="listing-box-title">
-              Ricardo José de Paula Souza e Guimarães<br>
-            </div>
-
-            <div class="listing-box-subtitle">
-              Tecnologista em Geoprocessamento no projeto REVIGET<br>
-            </div>
-
-              <div class="listing-box-education">
-
-                
-                  Ciências Biológicas (Universidade de Taubaté) <br> Especialização em Informática na Saúde (UFRN) <br> Mestrado em Sensoriamento Remoto (INPE) <br> Doutorado em Biomedicina (Instituto de Ensino e Pesquisa da Santa Casa de Belo Horizonte) <br> Pós-doutorado em Ciências da Saúde (Instituto René Rachou/Fiocruz-MG)<br>
-                  
-
-              </div>
-
-          </div>
-        </div>
-      </a>
-
-    </div>
-
-    
-
-    <div class="g-col-1 listing-box">
-
-      <a href="../people/andrade-valnete/index.html" role="button" class="quarto-grid-link">
-        <div class="quarto-grid-item card h-100 card-left">
-
-          <p class="card-img-top">
-            <img alt="Valnete das Graças Dantas Andrade" src="../people/andrade-valnete/avatar.jpg" class="thumbnail-image card-img listing-box-image" style="height" 150px;"="">
-          </p>
-
-          <div class="card-body post-contents">
-
-            <div class="listing-box-title">
-              Valnete das Graças Dantas Andrade<br>
-            </div>
-
-            <div class="listing-box-subtitle">
-              Consultora do LACEN-PA no projeto REVIGET<br>
-            </div>
-
-              <div class="listing-box-education">
-
-                
-                  Farmácia (UFPA) <br> MBA em Gestão de Negócios-Saúde (FGV) <br> Especialista em Biossegurança para Laboratório de Saúde Pública (ENSP-FIOCRUZ) <br> Especialista em Gestão Pública (Centro Universitário Toledo)<br>
-                  
-
-              </div>
-
-          </div>
-        </div>
-      </a>
-
-    </div>
-
-    
-
-</div>
-</div>
-
-<div class="listing-no-matching d-none">Nenhum item correspondente</div>
-</div>
-</section>
-<section id="ceara" class="level2">
-<h2 class="anchored" data-anchor-id="ceara">Ceara 🇧🇷</h2>
-<div id="listing-ceara" class="quarto-listing quarto-listing-container-custom">
-
-<div class="quarto-listing quarto-listing-container-grid">
-
-  <div class="list grid quarto-listing-cols-3">
-
-    
-
-    <div class="g-col-1 listing-box">
-
       <a href="../people/brasil-thiago/index.html" role="button" class="quarto-grid-link">
         <div class="quarto-grid-item card h-100 card-left">
 
@@ -1277,353 +1119,6 @@ window.Quarto = {
 
                 
                   Bacharelado | Biomedicina, Centro Universitário Christus (Unichristus) <br> Especialização | Microbiologia Clínica, Centro Universitário Christus (Unichristus) <br> Mestrado | Patologia, Faculdade de Medicina, Universidade Federal do Ceará (UFC)<br>
-                  
-
-              </div>
-
-          </div>
-        </div>
-      </a>
-
-    </div>
-
-    
-
-    <div class="g-col-1 listing-box">
-
-      <a href="../people/sancho-soraya/index.html" role="button" class="quarto-grid-link">
-        <div class="quarto-grid-item card h-100 card-left">
-
-          <p class="card-img-top">
-            <img alt="Soraya de Oliveira Sancho" src="../people/sancho-soraya/avatar.png" class="thumbnail-image card-img listing-box-image" style="height" 150px;"="">
-          </p>
-
-          <div class="card-body post-contents">
-
-            <div class="listing-box-title">
-              Soraya de Oliveira Sancho<br>
-            </div>
-
-            <div class="listing-box-subtitle">
-              Pós-doutora em Biotecnologia | Universidade Federal do Ceará<br>
-            </div>
-
-              <div class="listing-box-education">
-
-                
-                  Graduação | Engenharia de Alimentos, Universidade Federal do Ceará (UFC) <br> Especialização | Vigilância Sanitária de Alimentos, Universidade Estadual do Ceará (UECE) <br> Mestrado | Tecnologia de Alimentos, Universidade Federal do Ceará (UFC) <br> Doutorado | Biotecnologia, Rede Nordeste de Biotecnologia (Renorbio) - UFC <br> Pós-doutorado | Biotecnologia, Universidade Federal do Ceará (UFC) <br> Pós-doutorado | Tecnologia de Alimentos, Universidade Federal do Ceará (UFC) <br> Pós-doutorado | Ciência e Tecnologia de Alimentos, Universidade Federal do Ceará (UFC)<br>
-                  
-
-              </div>
-
-          </div>
-        </div>
-      </a>
-
-    </div>
-
-    
-
-</div>
-</div>
-
-<div class="listing-no-matching d-none">Nenhum item correspondente</div>
-</div>
-</section>
-<section id="bahia" class="level2">
-<h2 class="anchored" data-anchor-id="bahia">Bahia 🇧🇷</h2>
-<div id="listing-bahia" class="quarto-listing quarto-listing-container-custom">
-
-<div class="quarto-listing quarto-listing-container-grid">
-
-  <div class="list grid quarto-listing-cols-3">
-
-    
-
-    <div class="g-col-1 listing-box">
-
-      <a href="../people/gomez-marcela/index.html" role="button" class="quarto-grid-link">
-        <div class="quarto-grid-item card h-100 card-left">
-
-          <p class="card-img-top">
-            <img alt="Marcela Kelly Astete Gómez" src="../people/gomez-marcela/avatar.png" class="thumbnail-image card-img listing-box-image" style="height" 150px;"="">
-          </p>
-
-          <div class="card-body post-contents">
-
-            <div class="listing-box-title">
-              Marcela Kelly Astete Gómez<br>
-            </div>
-
-            <div class="listing-box-subtitle">
-              Especialista em Biologia Molecular e Sequenciamento de Nova Geração<br>
-            </div>
-
-              <div class="listing-box-education">
-
-                
-                  Graduação | Biomedicina, Universidade Tiradentes (UNIT), Aracaju, Sergipe (2003) <br> Especialização | Citogenética Humana, Universidade Católica do Salvador (UCSAL) (2007) <br> Mestrado | Biotecnologia em Saúde e Medicina Investigativa (PgBSMI), Fundação Oswaldo Cruz (FIOCRUZ-BA) (2011)<br>
-                  
-
-              </div>
-
-          </div>
-        </div>
-      </a>
-
-    </div>
-
-    
-
-    <div class="g-col-1 listing-box">
-
-      <a href="../people/duarte-tonya/index.html" role="button" class="quarto-grid-link">
-        <div class="quarto-grid-item card h-100 card-left">
-
-          <p class="card-img-top">
-            <img alt="Tonya Azevedo Duarte" src="../people/duarte-tonya/avatar.jpg" class="thumbnail-image card-img listing-box-image" style="height" 150px;"="">
-          </p>
-
-          <div class="card-body post-contents">
-
-            <div class="listing-box-title">
-              Tonya Azevedo Duarte<br>
-            </div>
-
-            <div class="listing-box-subtitle">
-              Professora Associada | UFBA<br>
-            </div>
-
-              <div class="listing-box-education">
-
-                
-                  Graduação em Medicina Veterinária, Universidade Federal da Bahia (UFBA) <br> Mestrado em Patologia Experimental, Universidade Federal da Bahia (UFBA) <br> Doutorado em Ciências, Universidade Federal do Rio de Janeiro (UFRJ)<br>
-                  
-
-              </div>
-
-          </div>
-        </div>
-      </a>
-
-    </div>
-
-    
-
-    <div class="g-col-1 listing-box">
-
-      <a href="../people/gabriel-ingrid/index.html" role="button" class="quarto-grid-link">
-        <div class="quarto-grid-item card h-100 card-left">
-
-          <p class="card-img-top">
-            <img alt="Ingrid Pimentel Silva Gabriel" src="../people/gabriel-ingrid/avatar.jpg" class="thumbnail-image card-img listing-box-image" style="height" 150px;"="">
-          </p>
-
-          <div class="card-body post-contents">
-
-            <div class="listing-box-title">
-              Ingrid Pimentel Silva Gabriel<br>
-            </div>
-
-            <div class="listing-box-subtitle">
-              Biomédica | Grupo de Pesquisa Clínica Fiocruz em Tuberculose<br>
-            </div>
-
-              <div class="listing-box-education">
-
-                
-                  Graduação em Biomedicina, União Metropolitana de Educação e Cultura (UNIME)<br>
-                  
-
-              </div>
-
-          </div>
-        </div>
-      </a>
-
-    </div>
-
-    
-
-    <div class="g-col-1 listing-box">
-
-      <a href="../people/nardy-vanessa/index.html" role="button" class="quarto-grid-link">
-        <div class="quarto-grid-item card h-100 card-left">
-
-          <p class="card-img-top">
-            <img alt="Vanessa Brandão Nardy" src="../people/nardy-vanessa/avatar.jpg" class="thumbnail-image card-img listing-box-image" style="height" 150px;"="">
-          </p>
-
-          <div class="card-body post-contents">
-
-            <div class="listing-box-title">
-              Vanessa Brandão Nardy<br>
-            </div>
-
-            <div class="listing-box-subtitle">
-              Analista Clínica | LACEN-BA<br>
-            </div>
-
-              <div class="listing-box-education">
-
-                
-                  Graduação em Ciências Biológicas, Universidade Estadual do Sudoeste da Bahia <br> Mestrado em Biotecnologia em Saúde e Medicina Investigativa, Fundação Oswaldo Cruz (FIOCRUZ)<br>
-                  
-
-              </div>
-
-          </div>
-        </div>
-      </a>
-
-    </div>
-
-    
-
-    <div class="g-col-1 listing-box">
-
-      <a href="../people/oliveira-erivelton/index.html" role="button" class="quarto-grid-link">
-        <div class="quarto-grid-item card h-100 card-left">
-
-          <p class="card-img-top">
-            <img alt="Erivelton Oliveira" src="../people/oliveira-erivelton/avatar.jpg" class="thumbnail-image card-img listing-box-image" style="height" 150px;"="">
-          </p>
-
-          <div class="card-body post-contents">
-
-            <div class="listing-box-title">
-              Erivelton Oliveira<br>
-            </div>
-
-            <div class="listing-box-subtitle">
-              Farmacêutico Bioquímico | LACEN-BA<br>
-            </div>
-
-              <div class="listing-box-education">
-
-                
-                  Graduação em Farmácia e Bioquímica (Universidade Federal da Bahia) <br> Especialização em Saúde Coletiva (ISC/UFBA) <br> Sanitarista (ESPBA) <br> Mestrado (Fiocruz/Bahia)<br>
-                  
-
-              </div>
-
-          </div>
-        </div>
-      </a>
-
-    </div>
-
-    
-
-    <div class="g-col-1 listing-box">
-
-      <a href="../people/pereira-felicidade/index.html" role="button" class="quarto-grid-link">
-        <div class="quarto-grid-item card h-100 card-left">
-
-          <p class="card-img-top">
-            <img alt="Felicidade Mota Pereira" src="../people/pereira-felicidade/avatar.jpg" class="thumbnail-image card-img listing-box-image" style="height" 150px;"="">
-          </p>
-
-          <div class="card-body post-contents">
-
-            <div class="listing-box-title">
-              Felicidade Mota Pereira<br>
-            </div>
-
-            <div class="listing-box-subtitle">
-              Farmacêutica Bioquímica | LACEN-BA<br>
-            </div>
-
-              <div class="listing-box-education">
-
-                
-                  Graduação em Farmácia e Bioquímica <br> Doutorado em Ciências com ênfase em Biotecnologia em Saúde e Medicina Investigativa (Fiocruz-Bahia)<br>
-                  
-
-              </div>
-
-          </div>
-        </div>
-      </a>
-
-    </div>
-
-    
-
-    <div class="g-col-1 listing-box">
-
-      <a href="../people/jesus-hendor/index.html" role="button" class="quarto-grid-link">
-        <div class="quarto-grid-item card h-100 card-left">
-
-          <p class="card-img-top">
-            <img alt="Hendor Neves Ribeiro de Jesus" src="../people/jesus-hendor/avatar.jpg" class="thumbnail-image card-img listing-box-image" style="height" 150px;"="">
-          </p>
-
-          <div class="card-body post-contents">
-
-            <div class="listing-box-title">
-              Hendor Neves Ribeiro de Jesus<br>
-            </div>
-
-            <div class="listing-box-subtitle">
-              Pesquisador em Genômica e Bioinformática | Fiocruz<br>
-            </div>
-
-              <div class="listing-box-education">
-
-                
-                  Bacharel em Biotecnologia (Universidade Federal da Bahia) <br> Mestrado em Bioquímica e Biologia Molecular (Universidade Federal da Bahia) <br> Doutorado em Bioquímica e Biologia Molecular (Universidade Federal da Bahia)<br>
-                  
-
-              </div>
-
-          </div>
-        </div>
-      </a>
-
-    </div>
-
-    
-
-</div>
-</div>
-
-<div class="listing-no-matching d-none">Nenhum item correspondente</div>
-</div>
-</section>
-<section id="coordenação-regional" class="level2">
-<h2 class="anchored" data-anchor-id="coordenação-regional">Coordenação Regional 🇧🇷</h2>
-<div id="listing-piregional" class="quarto-listing quarto-listing-container-custom">
-
-<div class="quarto-listing quarto-listing-container-grid">
-
-  <div class="list grid quarto-listing-cols-3">
-
-    
-
-    <div class="g-col-1 listing-box">
-
-      <a href="../people/ferreira-adriana/index.html" role="button" class="quarto-grid-link">
-        <div class="quarto-grid-item card h-100 card-left">
-
-          <p class="card-img-top">
-            <img alt="Adriana Ayden Ferreira" src="../people/ferreira-adriana/avatar.jpg" class="thumbnail-image card-img listing-box-image" style="height" 150px;"="">
-          </p>
-
-          <div class="card-body post-contents">
-
-            <div class="listing-box-title">
-              Adriana Ayden Ferreira<br>
-            </div>
-
-            <div class="listing-box-subtitle">
-              Levantamento e processamento de amostras, obtenção de dados e liberação de diagnósticos<br>
-            </div>
-
-              <div class="listing-box-education">
-
-                
-                  Farmácia com habilitação em Bioquímica (Universidade Federal do Amazonas) <br> Especialista em Epidemiologia Aplicada aos Serviços do SUS (Fiocruz)<br>
                   
 
               </div>
@@ -1673,27 +1168,27 @@ window.Quarto = {
 
     <div class="g-col-1 listing-box">
 
-      <a href="../people/bessa-theolis/index.html" role="button" class="quarto-grid-link">
+      <a href="../people/furlaneto-ismari/index.html" role="button" class="quarto-grid-link">
         <div class="quarto-grid-item card h-100 card-left">
 
           <p class="card-img-top">
-            <img alt="Theolis Costa Barbosa Bessa" src="../people/bessa-theolis/avatar.jpg" class="thumbnail-image card-img listing-box-image" style="height" 150px;"="">
+            <img alt="Ismari Perini Furlaneto" src="../people/furlaneto-ismari/avatar.jpg" class="thumbnail-image card-img listing-box-image" style="height" 150px;"="">
           </p>
 
           <div class="card-body post-contents">
 
             <div class="listing-box-title">
-              Theolis Costa Barbosa Bessa<br>
+              Ismari Perini Furlaneto<br>
             </div>
 
             <div class="listing-box-subtitle">
-              Tecnologista em Saúde Pública | Instituto Gonçalo Moniz - Fiocruz<br>
+              Docente do curso de medicina do Centro Universitário do Estado do Pará<br>
             </div>
 
               <div class="listing-box-education">
 
                 
-                  Bióloga (Universidade Federal da Bahia) <br> Mestrado em Imunologia (Universidade Federal da Bahia) <br> Doutorado em Patologia Humana (Universidade Federal da Bahia)<br>
+                  Doutorado em Biologia Parasitária na Amazônia (Universidade do Estado do Pará/Instituto Evandro Chagas) <br> Mestrado em Doenças Tropicais (Universidade Federal do Pará) <br> Especialização em Educação em Saúde (Faculdade de Medicina da Universidade de São Paulo) <br> Bacharelado em Farmácia (Centro Universitário do Estado do Pará)<br>
                   
 
               </div>
@@ -1706,45 +1201,29 @@ window.Quarto = {
 
     
 
-</div>
-</div>
-
-<div class="listing-no-matching d-none">Nenhum item correspondente</div>
-</div>
-</section>
-<section id="rio-de-janeiro" class="level2">
-<h2 class="anchored" data-anchor-id="rio-de-janeiro">Rio de Janeiro 🇧🇷</h2>
-<div id="listing-colaboradores" class="quarto-listing quarto-listing-container-custom">
-
-<div class="quarto-listing quarto-listing-container-grid">
-
-  <div class="list grid quarto-listing-cols-3">
-
-    
-
     <div class="g-col-1 listing-box">
 
-      <a href="../people/barreto-leonardo/index.html" role="button" class="quarto-grid-link">
+      <a href="../people/gabriel-ingrid/index.html" role="button" class="quarto-grid-link">
         <div class="quarto-grid-item card h-100 card-left">
 
           <p class="card-img-top">
-            <img alt="Leonardo Bruno Paz Ferreira Barreto" src="../people/barreto-leonardo/avatar.png" class="thumbnail-image card-img listing-box-image" style="height" 150px;"="">
+            <img alt="Ingrid Pimentel Silva Gabriel" src="../people/gabriel-ingrid/avatar.jpg" class="thumbnail-image card-img listing-box-image" style="height" 150px;"="">
           </p>
 
           <div class="card-body post-contents">
 
             <div class="listing-box-title">
-              Leonardo Bruno Paz Ferreira Barreto<br>
+              Ingrid Pimentel Silva Gabriel<br>
             </div>
 
             <div class="listing-box-subtitle">
-              Tecnologista em Saúde Pública e Especialista em Micobactérias<br>
+              Biomédica | Grupo de Pesquisa Clínica Fiocruz em Tuberculose<br>
             </div>
 
               <div class="listing-box-education">
 
                 
-                  [object Object]<br>
+                  Graduação em Biomedicina, União Metropolitana de Educação e Cultura (UNIME)<br>
                   
 
               </div>
@@ -1780,6 +1259,76 @@ window.Quarto = {
 
                 
                   Graduação | Farmácia, Universidade Federal do Rio de Janeiro (UFRJ) (1977) <br> Mestrado <br> Microbiologia, Universidade Federal do Rio de Janeiro (UFRJ) (1998) <br> Especialização | Microbiologia Clínica, Universidade Federal do Rio de Janeiro (UFRJ)<br>
+                  
+
+              </div>
+
+          </div>
+        </div>
+      </a>
+
+    </div>
+
+    
+
+    <div class="g-col-1 listing-box">
+
+      <a href="../people/nardy-vanessa/index.html" role="button" class="quarto-grid-link">
+        <div class="quarto-grid-item card h-100 card-left">
+
+          <p class="card-img-top">
+            <img alt="Vanessa Brandão Nardy" src="../people/nardy-vanessa/avatar.jpg" class="thumbnail-image card-img listing-box-image" style="height" 150px;"="">
+          </p>
+
+          <div class="card-body post-contents">
+
+            <div class="listing-box-title">
+              Vanessa Brandão Nardy<br>
+            </div>
+
+            <div class="listing-box-subtitle">
+              Analista Clínica | LACEN-BA<br>
+            </div>
+
+              <div class="listing-box-education">
+
+                
+                  Graduação em Ciências Biológicas, Universidade Estadual do Sudoeste da Bahia <br> Mestrado em Biotecnologia em Saúde e Medicina Investigativa, Fundação Oswaldo Cruz (FIOCRUZ)<br>
+                  
+
+              </div>
+
+          </div>
+        </div>
+      </a>
+
+    </div>
+
+    
+
+    <div class="g-col-1 listing-box">
+
+      <a href="../people/pereira-felicidade/index.html" role="button" class="quarto-grid-link">
+        <div class="quarto-grid-item card h-100 card-left">
+
+          <p class="card-img-top">
+            <img alt="Felicidade Mota Pereira" src="../people/pereira-felicidade/avatar.jpg" class="thumbnail-image card-img listing-box-image" style="height" 150px;"="">
+          </p>
+
+          <div class="card-body post-contents">
+
+            <div class="listing-box-title">
+              Felicidade Mota Pereira<br>
+            </div>
+
+            <div class="listing-box-subtitle">
+              Farmacêutica Bioquímica | LACEN-BA<br>
+            </div>
+
+              <div class="listing-box-education">
+
+                
+                  Graduação em Farmácia e Bioquímica <br> Doutorado em Ciências com ênfase em Biotecnologia em Saúde e Medicina Investigativa (Fiocruz-Bahia)<br>
                   
 
               </div>
@@ -1832,12 +1381,532 @@ window.Quarto = {
 
 <div class="listing-no-matching d-none">Nenhum item correspondente</div>
 </div>
-
-
-
 </section>
-
-<div class="quarto-listing quarto-listing-container-custom" id="listing-riodejaneiro">
+<section id="membros-da-rede-por-região" class="level2">
+<h2 class="anchored" data-anchor-id="membros-da-rede-por-região">Membros da rede por região</h2>
+<p>Lista dos 99 participantes que se cadastraram nos formulários da REVIGEN em 2026. As instituições brasileiras ainda estão em consolidação. Para atualizar seus dados, escreva para <a href="mailto:revigenbrasil@gmail.com">revigenbrasil@gmail.com</a>.</p>
+<div class="tabset-margin-container"></div><div class="panel-tabset">
+<ul class="nav nav-tabs" role="tablist"><li class="nav-item" role="presentation"><a class="nav-link active" id="tabset-1-1-tab" data-bs-toggle="tab" data-bs-target="#tabset-1-1" role="tab" aria-controls="tabset-1-1" aria-selected="true">Pará (57)</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-1-2-tab" data-bs-toggle="tab" data-bs-target="#tabset-1-2" role="tab" aria-controls="tabset-1-2" aria-selected="false">Amapá (14)</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-1-3-tab" data-bs-toggle="tab" data-bs-target="#tabset-1-3" role="tab" aria-controls="tabset-1-3" aria-selected="false">Acre (6)</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-1-4-tab" data-bs-toggle="tab" data-bs-target="#tabset-1-4" role="tab" aria-controls="tabset-1-4" aria-selected="false">Rondônia e Tocantins (2)</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-1-5-tab" data-bs-toggle="tab" data-bs-target="#tabset-1-5" role="tab" aria-controls="tabset-1-5" aria-selected="false">Nordeste (11)</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-1-6-tab" data-bs-toggle="tab" data-bs-target="#tabset-1-6" role="tab" aria-controls="tabset-1-6" aria-selected="false">Sudeste (5)</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-1-7-tab" data-bs-toggle="tab" data-bs-target="#tabset-1-7" role="tab" aria-controls="tabset-1-7" aria-selected="false">Internacional (4)</a></li></ul>
+<div class="tab-content">
+<div id="tabset-1-1" class="tab-pane active" role="tabpanel" aria-labelledby="tabset-1-1-tab">
+<table class="caption-top table">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Nome</th>
+<th style="text-align: left;">Função · Instituição</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">Karla Valéria Batista Lima</td>
+<td style="text-align: left;">Coordenadora Geral da REVIGEN · IEC</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Adriano Felipe Barbosa Castro</td>
+<td style="text-align: left;">Biólogo</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Alex Brito Souza</td>
+<td style="text-align: left;">Técnico em Pesquisa e Investigação Biomédica · IEC</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Aline Holanda Sousa Jucá</td>
+<td style="text-align: left;">Técnica em Pesquisa e Investigação Biomédica · IEC</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Ana Beatriz Henrique dos Santos</td>
+<td style="text-align: left;">Mestranda</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Ana Cecília Ribeiro Cruz</td>
+<td style="text-align: left;">Pesquisadora · IEC</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Arnaldo Jorge Martins Filho</td>
+<td style="text-align: left;">Pesquisador em Saúde Pública · IEC</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Bianca Tamires Silva dos Santos</td>
+<td style="text-align: left;">Bióloga, professora e pesquisadora</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Blenda Gonçalves Cabral</td>
+<td style="text-align: left;">Bolsista CNPq · IEC</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Carlos Augusto Abreu Alberio</td>
+<td style="text-align: left;">Professor e médico · UFPA</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Cintya de Oliveira Souza</td>
+<td style="text-align: left;">Pesquisadora em Saúde Pública · IEC</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Cledson Fonseca Sampaio</td>
+<td style="text-align: left;">Vice-presidente · Grupo de Apoio Solidariedade (GAS)</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Cláudia Regina Navas Pereira Loureiro</td>
+<td style="text-align: left;">Enfermeira · Referência Secundária de Tuberculose</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Daniel dos Santos Caldas</td>
+<td style="text-align: left;">Mestrando</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Daniela Cristina Soares Vieira da Silva</td>
+<td style="text-align: left;">Tecnologista em Vigilância de Doenças Transmissíveis · IEC</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Daniele Melo Sardinha</td>
+<td style="text-align: left;">Enfermeira, coordenação · SESPA</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Danielle Murici Brasiliense</td>
+<td style="text-align: left;">Pesquisadora · IEC</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Danna Karen Corrêa dos Santos</td>
+<td style="text-align: left;">Mestranda · PPGBPA/UEPA/IEC</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Davi Josué Marcon</td>
+<td style="text-align: left;">Doutorando · PPGBPA/UEPA</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Diana da Costa Lobato</td>
+<td style="text-align: left;">Enfermeira · SESPA</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Débora Oliveira Onuma</td>
+<td style="text-align: left;">Médica infectologista</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Evelyn Gomes Figueiredo</td>
+<td style="text-align: left;">Graduanda em Ciências Biológicas · UEPA</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Gabriel Silas Marinho Sousa</td>
+<td style="text-align: left;">Doutorando</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Gabriela Santos da Cruz</td>
+<td style="text-align: left;">Mestranda · UFPA</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Gleissy Adriane Lima Borges</td>
+<td style="text-align: left;">Farmacêutica Bioquímica</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Igor Brasil Costa</td>
+<td style="text-align: left;">Pesquisador Titular · IEC</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Ismari Perini Furlaneto</td>
+<td style="text-align: left;">Docente · CESUPA</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Jeanne Gonçalves Cabral</td>
+<td style="text-align: left;">Técnica em Pesquisa e Investigação Biomédica · IEC</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">José Anderson Monteiro Pantoja</td>
+<td style="text-align: left;">Mestrando · PPGBPA/UEPA</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">José Eudes de Carvalho Neri</td>
+<td style="text-align: left;">Médico infectologista · Ebserh</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">João Vitor Tavares Pamplona</td>
+<td style="text-align: left;">Bolsista CNPq (DTI)</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Juliana Conceição Dias Garcez</td>
+<td style="text-align: left;">Docente de graduação e pós-graduação</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Juliana Silva Cassoli</td>
+<td style="text-align: left;">Professora Adjunta · UFPA</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Layana Rufino Ribeiro</td>
+<td style="text-align: left;">Bolsista REVIGEN · IEC</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Leni Célia Reis Monteiro</td>
+<td style="text-align: left;">Técnica em Pesquisa e Investigação Biomédica · IEC</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Liliane Souza da Silva</td>
+<td style="text-align: left;">Enfermeira · Hospital Universitário João de Barros Barreto</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Livia Medeiros Neves Casseb</td>
+<td style="text-align: left;">Pesquisadora em Saúde Pública · IEC</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Lizandra Caroline dos Santos Souto</td>
+<td style="text-align: left;">Bolsista · LACEN-PA</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Luciana Damascena da Silva</td>
+<td style="text-align: left;">Tecnologista</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Lívia Maria Guimarães Dutra Guerra</td>
+<td style="text-align: left;">Técnica em Pesquisa e Investigação Biomédica · IEC</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Marcia Cristina Corrêa Vasconcelos</td>
+<td style="text-align: left;">Médica · Hospital Universitário João de Barros Barreto</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Maria Cleonice Aguiar Justino</td>
+<td style="text-align: left;">Coordenadora do Núcleo de Pesquisa Clínica (SAVIR) · IEC</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Maria Eduarda Souza do Amaral</td>
+<td style="text-align: left;">Graduanda em Ciências Biológicas · UEPA</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Maria Isabel Montoril Gouveia</td>
+<td style="text-align: left;">Fiotec · IEC</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Marliane Batista Campos</td>
+<td style="text-align: left;">Pesquisadora em Saúde Pública · IEC</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Nelson Veiga Gonçalves</td>
+<td style="text-align: left;">Professor · UEPA</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Patricia Danielle Lima de Lima</td>
+<td style="text-align: left;">Coordenação do PPGBPA · UEPA</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Pedro Henrique Oliveira Favacho</td>
+<td style="text-align: left;"></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Rafael Ribeiro Barata</td>
+<td style="text-align: left;">Biólogo molecular · IEC</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Rafaella Bonfim Barros</td>
+<td style="text-align: left;">Farmacêutica Bioquímica</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Rodrigo Santos de Oliveira</td>
+<td style="text-align: left;">Pesquisador auxiliar · Fiotec</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Sandro Patroca da Silva</td>
+<td style="text-align: left;">Bolsista de Produção Científica · Fiotec/IEC</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Sintia Silva de Almeida</td>
+<td style="text-align: left;">Bolsista de pós-doutorado · IEC</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Sônia Elenita Lopes Valente</td>
+<td style="text-align: left;">Médica pneumologista</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Tinara Leila de Souza Aarão</td>
+<td style="text-align: left;">Docente · UFPA</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Victor Cezar Gomes Melo</td>
+<td style="text-align: left;">Biomédico</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Wellington Caldas do Carmo</td>
+<td style="text-align: left;">Enfermeiro · SESPA</td>
+</tr>
+</tbody>
+</table>
+</div>
+<div id="tabset-1-2" class="tab-pane" role="tabpanel" aria-labelledby="tabset-1-2-tab">
+<table class="caption-top table">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Nome</th>
+<th style="text-align: left;">Função · Instituição</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">Aldo Aparecido Proietti Junior</td>
+<td style="text-align: left;">Professor Associado · UNIFAP</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Diuliana dos Santos Mendes</td>
+<td style="text-align: left;">Farmacêutica, chefe do Laboratório de Virologia · LACEN-AP</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Edcelha Soares D’Athaide Ribeiro</td>
+<td style="text-align: left;">Farmacêutica · LACEN-AP</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Francis Christian da Silva Pereira</td>
+<td style="text-align: left;">Biomédico · LACEN-AP</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Gelmires de Queiroz da Silva</td>
+<td style="text-align: left;">Biomédico · Governo do Amapá</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Julia Pantoja Marques</td>
+<td style="text-align: left;">Diagnóstico molecular de arboviroses · LACEN-AP</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Mario Cardoso Rodrigues</td>
+<td style="text-align: left;">Farmacêutico-bioquímico · LACEN-AP</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Márlisson Octávio da Silva Rêgo</td>
+<td style="text-align: left;">Farmacêutico-bioquímico · LACEN-AP</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Patrícia Andrade Viégas</td>
+<td style="text-align: left;">Médica veterinária · LACEN-AP</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Rivelton Riverson Pereira de Almeida</td>
+<td style="text-align: left;">Biomédico · LACEN-AP</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Roberto Rangel Chaves Silva</td>
+<td style="text-align: left;">Gerente de núcleo · LACEN-AP</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Robson Gonçalves Sabath Figueiredo</td>
+<td style="text-align: left;">Diretor · LACEN-AP</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Thaís Priscila Máximo Silva</td>
+<td style="text-align: left;">Biomédica · LACEN-AP</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Vitor Silva Rodrigues</td>
+<td style="text-align: left;">Enfermeiro · HU-UNIFAP</td>
+</tr>
+</tbody>
+</table>
+</div>
+<div id="tabset-1-3" class="tab-pane" role="tabpanel" aria-labelledby="tabset-1-3-tab">
+<table class="caption-top table">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Nome</th>
+<th style="text-align: left;">Função · Instituição</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">Brenda Machado Moura</td>
+<td style="text-align: left;">Gerente de assistência à saúde · LACEN-AC</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Fábio Guilherme Mesquita Lima</td>
+<td style="text-align: left;">Farmacêutico, analista em biologia molecular · LACEN-AC</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Janete Taynã Nascimento Rodrigues</td>
+<td style="text-align: left;">Gerente geral · LACEN-AC</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Leticia Pinto Hoffmann Cezarotto</td>
+<td style="text-align: left;">Farmacêutica · LACEN-AC</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Luciana Maia Farias de Carvalho</td>
+<td style="text-align: left;">Biomédica · LACEN-AC</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Mariana Araújo Costa</td>
+<td style="text-align: left;">Coordenadora de Biologia Molecular · LACEN-AC</td>
+</tr>
+</tbody>
+</table>
+</div>
+<div id="tabset-1-4" class="tab-pane" role="tabpanel" aria-labelledby="tabset-1-4-tab">
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th style="text-align: left;">Nome</th>
+<th style="text-align: left;">Função · Instituição</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">Alice Ruthe Mazutti</td>
+<td style="text-align: left;">Médica pneumologista e professora · Unirg (TO)</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Glaucilene da Silva Costa</td>
+<td style="text-align: left;">Bióloga · LACEN-RO</td>
+</tr>
+</tbody>
+</table>
+</div>
+<div id="tabset-1-5" class="tab-pane" role="tabpanel" aria-labelledby="tabset-1-5-tab">
+<table class="caption-top table">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Nome</th>
+<th style="text-align: left;">Função · Instituição</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">Alysson Fellipe Costa Telles</td>
+<td style="text-align: left;">Biomédico · LACEN-SE</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Anderson Brandão Leite</td>
+<td style="text-align: left;">Gerente · LACEN-AL</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Cristiane Cunha Frota</td>
+<td style="text-align: left;">Professora Titular · UFC</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Felicidade Mota Pereira</td>
+<td style="text-align: left;">Coordenadora técnica · LACEN-BA</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Gabriela Sant’Ana Menezes de Andrade</td>
+<td style="text-align: left;">Farmacêutica, analista clínica · LACEN-BA</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Ludmila Oliveira Carvalho Sena</td>
+<td style="text-align: left;">Responsável técnica de Biologia Molecular e Sequenciamento · LACEN-SE</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Marcela Kelly Astete Gómez</td>
+<td style="text-align: left;">Analista clínica · LACEN-BA</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Maria Luiza Aguiar Martins Moraes</td>
+<td style="text-align: left;">Bolsista de doutorado · UFS/LACEN-SE</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Thiago Pinto Brasil</td>
+<td style="text-align: left;">Pesquisador · UFC</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Vanessa Brandão Nardy</td>
+<td style="text-align: left;">Bióloga, analista clínica · LACEN-BA</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Victor Santana Santos</td>
+<td style="text-align: left;">Professor</td>
+</tr>
+</tbody>
+</table>
+</div>
+<div id="tabset-1-6" class="tab-pane" role="tabpanel" aria-labelledby="tabset-1-6-tab">
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th style="text-align: left;">Nome</th>
+<th style="text-align: left;">Função · Instituição</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">Anderson Fernandes de Brito</td>
+<td style="text-align: left;">Coordenador Científico · ITpS</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Barbara Aparecida Chaves</td>
+<td style="text-align: left;">Pesquisadora científica · ITpS</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Filipe Romero Rebello Moreira</td>
+<td style="text-align: left;">Pesquisador científico · ITpS</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Matheus de Andrade Silva</td>
+<td style="text-align: left;">Cientista de dados · ITpS</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Philip Noel Suffys</td>
+<td style="text-align: left;">Pesquisador em Saúde Pública · IOC/Fiocruz</td>
+</tr>
+</tbody>
+</table>
+</div>
+<div id="tabset-1-7" class="tab-pane" role="tabpanel" aria-labelledby="tabset-1-7-tab">
+<table class="caption-top table">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Nome</th>
+<th style="text-align: left;">Função · Instituição</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">Emilyn Costa Conceição</td>
+<td style="text-align: left;">Vice-coordenadora da REVIGEN · CERI, Stellenbosch University</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Jody Phelan</td>
+<td style="text-align: left;">LSHTM, Reino Unido</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Rob Warren</td>
+<td style="text-align: left;">TBG, Stellenbosch University</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Tulio de Oliveira</td>
+<td style="text-align: left;">CERI, Stellenbosch University</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+</div>
+</section>
+<section id="participaram-do-reviget" class="level2">
+<h2 class="anchored" data-anchor-id="participaram-do-reviget">Participaram do REVIGET</h2>
+<div class="callout callout-style-default callout-note callout-titled">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-1-contents" aria-controls="callout-1" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Pessoas que integraram o projeto REVIGET (2023–2025)
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-1" class="callout-1-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p>Agradecemos a todas as pessoas que construíram o REVIGET, a rede que deu origem à REVIGEN.</p>
+<div id="listing-reviget" class="quarto-listing quarto-listing-container-custom">
 
 <div class="quarto-listing quarto-listing-container-grid">
 
@@ -1845,11 +1914,510 @@ window.Quarto = {
 
     
 
+    <div class="g-col-1 listing-box">
+
+      <a href="../people/amador-emmily/index.html" role="button" class="quarto-grid-link">
+        <div class="quarto-grid-item card h-100 card-left">
+
+          <p class="card-img-top">
+            <img alt="Emmily Oliveira Amador" src="../people/amador-emmily/avatar.jpg" class="thumbnail-image card-img listing-box-image" style="height" 150px;"="">
+          </p>
+
+          <div class="card-body post-contents">
+
+            <div class="listing-box-title">
+              Emmily Oliveira Amador<br>
+            </div>
+
+            <div class="listing-box-subtitle">
+              Doutoranda em Biologia Parasitária na Amazônia, UEPA | Docente<br>
+            </div>
+
+              <div class="listing-box-education">
+
+                
+                  Graduação | Farmácia, Universidade da Amazônia <br> Mestrado | Biologia Parasitária na Amazônia, Universidade do Estado do Pará<br>
+                  
+
+              </div>
+
+          </div>
+        </div>
+      </a>
+
+    </div>
+
+    
+
+    <div class="g-col-1 listing-box">
+
+      <a href="../people/andrade-valnete/index.html" role="button" class="quarto-grid-link">
+        <div class="quarto-grid-item card h-100 card-left">
+
+          <p class="card-img-top">
+            <img alt="Valnete das Graças Dantas Andrade" src="../people/andrade-valnete/avatar.jpg" class="thumbnail-image card-img listing-box-image" style="height" 150px;"="">
+          </p>
+
+          <div class="card-body post-contents">
+
+            <div class="listing-box-title">
+              Valnete das Graças Dantas Andrade<br>
+            </div>
+
+            <div class="listing-box-subtitle">
+              Consultora do LACEN-PA no projeto REVIGET<br>
+            </div>
+
+              <div class="listing-box-education">
+
+                
+                  Farmácia (UFPA) <br> MBA em Gestão de Negócios-Saúde (FGV) <br> Especialista em Biossegurança para Laboratório de Saúde Pública (ENSP-FIOCRUZ) <br> Especialista em Gestão Pública (Centro Universitário Toledo)<br>
+                  
+
+              </div>
+
+          </div>
+        </div>
+      </a>
+
+    </div>
+
+    
+
+    <div class="g-col-1 listing-box">
+
+      <a href="../people/bessa-theolis/index.html" role="button" class="quarto-grid-link">
+        <div class="quarto-grid-item card h-100 card-left">
+
+          <p class="card-img-top">
+            <img alt="Theolis Costa Barbosa Bessa" src="../people/bessa-theolis/avatar.jpg" class="thumbnail-image card-img listing-box-image" style="height" 150px;"="">
+          </p>
+
+          <div class="card-body post-contents">
+
+            <div class="listing-box-title">
+              Theolis Costa Barbosa Bessa<br>
+            </div>
+
+            <div class="listing-box-subtitle">
+              Tecnologista em Saúde Pública | Instituto Gonçalo Moniz - Fiocruz<br>
+            </div>
+
+              <div class="listing-box-education">
+
+                
+                  Bióloga (Universidade Federal da Bahia) <br> Mestrado em Imunologia (Universidade Federal da Bahia) <br> Doutorado em Patologia Humana (Universidade Federal da Bahia)<br>
+                  
+
+              </div>
+
+          </div>
+        </div>
+      </a>
+
+    </div>
+
+    
+
+    <div class="g-col-1 listing-box">
+
+      <a href="../people/dias-emilly/index.html" role="button" class="quarto-grid-link">
+        <div class="quarto-grid-item card h-100 card-left">
+
+          <p class="card-img-top">
+            <img alt="Emilly Gabriele Ribeiro Dias" src="../people/dias-emilly/avatar.jpg" class="thumbnail-image card-img listing-box-image" style="height" 150px;"="">
+          </p>
+
+          <div class="card-body post-contents">
+
+            <div class="listing-box-title">
+              Emilly Gabriele Ribeiro Dias<br>
+            </div>
+
+            <div class="listing-box-subtitle">
+              Pesquisadora em epidemiologia da tuberculose e analista de bigdata<br>
+            </div>
+
+              <div class="listing-box-education">
+
+                
+                  Biomédica (Universidade da Amazônia) <br> Mestrado e Doutorado (em andamento) em Biologia Parasitária na Amazônia (Universidade do Estado do Pará/IEC)<br>
+                  
+
+              </div>
+
+          </div>
+        </div>
+      </a>
+
+    </div>
+
+    
+
+    <div class="g-col-1 listing-box">
+
+      <a href="../people/duarte-tonya/index.html" role="button" class="quarto-grid-link">
+        <div class="quarto-grid-item card h-100 card-left">
+
+          <p class="card-img-top">
+            <img alt="Tonya Azevedo Duarte" src="../people/duarte-tonya/avatar.jpg" class="thumbnail-image card-img listing-box-image" style="height" 150px;"="">
+          </p>
+
+          <div class="card-body post-contents">
+
+            <div class="listing-box-title">
+              Tonya Azevedo Duarte<br>
+            </div>
+
+            <div class="listing-box-subtitle">
+              Professora Associada | UFBA<br>
+            </div>
+
+              <div class="listing-box-education">
+
+                
+                  Graduação em Medicina Veterinária, Universidade Federal da Bahia (UFBA) <br> Mestrado em Patologia Experimental, Universidade Federal da Bahia (UFBA) <br> Doutorado em Ciências, Universidade Federal do Rio de Janeiro (UFRJ)<br>
+                  
+
+              </div>
+
+          </div>
+        </div>
+      </a>
+
+    </div>
+
+    
+
+    <div class="g-col-1 listing-box">
+
+      <a href="../people/ferreira-adriana/index.html" role="button" class="quarto-grid-link">
+        <div class="quarto-grid-item card h-100 card-left">
+
+          <p class="card-img-top">
+            <img alt="Adriana Ayden Ferreira" src="../people/ferreira-adriana/avatar.jpg" class="thumbnail-image card-img listing-box-image" style="height" 150px;"="">
+          </p>
+
+          <div class="card-body post-contents">
+
+            <div class="listing-box-title">
+              Adriana Ayden Ferreira<br>
+            </div>
+
+            <div class="listing-box-subtitle">
+              Levantamento e processamento de amostras, obtenção de dados e liberação de diagnósticos<br>
+            </div>
+
+              <div class="listing-box-education">
+
+                
+                  Farmácia com habilitação em Bioquímica (Universidade Federal do Amazonas) <br> Especialista em Epidemiologia Aplicada aos Serviços do SUS (Fiocruz)<br>
+                  
+
+              </div>
+
+          </div>
+        </div>
+      </a>
+
+    </div>
+
+    
+
+    <div class="g-col-1 listing-box">
+
+      <a href="../people/junior-walter/index.html" role="button" class="quarto-grid-link">
+        <div class="quarto-grid-item card h-100 card-left">
+
+          <p class="card-img-top">
+            <img alt="Walter André Junior" src="../people/junior-walter/avatar.jpg" class="thumbnail-image card-img listing-box-image" style="height" 150px;"="">
+          </p>
+
+          <div class="card-body post-contents">
+
+            <div class="listing-box-title">
+              Walter André Junior<br>
+            </div>
+
+            <div class="listing-box-subtitle">
+              Farmacêutico-Bioquímico | Laboratório Central de Saúde Pública do Amazonas<br>
+            </div>
+
+              <div class="listing-box-education">
+
+                
+                  Farmácia e Bioquímica (Universidade XYZ) <br> Especializações em Docência no Ensino Superior, Análises Clínicas, Sexologia, Citologia Clínica e Farmácia Hospitalar<br>
+                  
+
+              </div>
+
+          </div>
+        </div>
+      </a>
+
+    </div>
+
+    
+
+    <div class="g-col-1 listing-box">
+
+      <a href="../people/monteiro-lucia/index.html" role="button" class="quarto-grid-link">
+        <div class="quarto-grid-item card h-100 card-left">
+
+          <p class="card-img-top">
+            <img alt="Lúcia Helena Martins Tavares Monteiro" src="../people/monteiro-lucia/avatar.jpg" class="thumbnail-image card-img listing-box-image" style="height" 150px;"="">
+          </p>
+
+          <div class="card-body post-contents">
+
+            <div class="listing-box-title">
+              Lúcia Helena Martins Tavares Monteiro<br>
+            </div>
+
+            <div class="listing-box-subtitle">
+              Consultora do estado do Pará no projeto REVIGET<br>
+            </div>
+
+              <div class="listing-box-education">
+
+                
+                  Graduação em Medicina <br> Pós-graduação em Saúde Pública <br> Mestrado em Epidemiologia<br>
+                  
+
+              </div>
+
+          </div>
+        </div>
+      </a>
+
+    </div>
+
+    
+
+    <div class="g-col-1 listing-box">
+
+      <a href="../people/oliveira-erivelton/index.html" role="button" class="quarto-grid-link">
+        <div class="quarto-grid-item card h-100 card-left">
+
+          <p class="card-img-top">
+            <img alt="Erivelton Oliveira" src="../people/oliveira-erivelton/avatar.jpg" class="thumbnail-image card-img listing-box-image" style="height" 150px;"="">
+          </p>
+
+          <div class="card-body post-contents">
+
+            <div class="listing-box-title">
+              Erivelton Oliveira<br>
+            </div>
+
+            <div class="listing-box-subtitle">
+              Farmacêutico Bioquímico | LACEN-BA<br>
+            </div>
+
+              <div class="listing-box-education">
+
+                
+                  Graduação em Farmácia e Bioquímica (Universidade Federal da Bahia) <br> Especialização em Saúde Coletiva (ISC/UFBA) <br> Sanitarista (ESPBA) <br> Mestrado (Fiocruz/Bahia)<br>
+                  
+
+              </div>
+
+          </div>
+        </div>
+      </a>
+
+    </div>
+
+    
+
+    <div class="g-col-1 listing-box">
+
+      <a href="../people/quaresma-ana/index.html" role="button" class="quarto-grid-link">
+        <div class="quarto-grid-item card h-100 card-left">
+
+          <p class="card-img-top">
+            <img alt="Ana Judith Pires Garcia Quaresma" src="../people/quaresma-ana/avatar.jpeg" class="thumbnail-image card-img listing-box-image" style="height" 150px;"="">
+          </p>
+
+          <div class="card-body post-contents">
+
+            <div class="listing-box-title">
+              Ana Judith Pires Garcia Quaresma<br>
+            </div>
+
+            <div class="listing-box-subtitle">
+              Mestre em Biologia Parasitária na Amazônia | Chefe da Seção de Bacteriologia e Micologia do Instituto Evandro Chagas<br>
+            </div>
+
+              <div class="listing-box-education">
+
+                
+                  Mestrado | Biologia Parasitária na Amazônia, Universidade do Estado do Pará <br> Graduação | Farmácia, Centro Universitário do Estado do Pará <br> Especialização | Análises Clínicas com Ênfase no Diagnóstico de Doenças Tropicais, Universidade Federal do Pará<br>
+                  
+
+              </div>
+
+          </div>
+        </div>
+      </a>
+
+    </div>
+
+    
+
+    <div class="g-col-1 listing-box">
+
+      <a href="../people/jesus-hendor/index.html" role="button" class="quarto-grid-link">
+        <div class="quarto-grid-item card h-100 card-left">
+
+          <p class="card-img-top">
+            <img alt="Hendor Neves Ribeiro de Jesus" src="../people/jesus-hendor/avatar.jpg" class="thumbnail-image card-img listing-box-image" style="height" 150px;"="">
+          </p>
+
+          <div class="card-body post-contents">
+
+            <div class="listing-box-title">
+              Hendor Neves Ribeiro de Jesus<br>
+            </div>
+
+            <div class="listing-box-subtitle">
+              Pesquisador em Genômica e Bioinformática | Fiocruz<br>
+            </div>
+
+              <div class="listing-box-education">
+
+                
+                  Bacharel em Biotecnologia (Universidade Federal da Bahia) <br> Mestrado em Bioquímica e Biologia Molecular (Universidade Federal da Bahia) <br> Doutorado em Bioquímica e Biologia Molecular (Universidade Federal da Bahia)<br>
+                  
+
+              </div>
+
+          </div>
+        </div>
+      </a>
+
+    </div>
+
+    
+
+    <div class="g-col-1 listing-box">
+
+      <a href="../people/sancho-soraya/index.html" role="button" class="quarto-grid-link">
+        <div class="quarto-grid-item card h-100 card-left">
+
+          <p class="card-img-top">
+            <img alt="Soraya de Oliveira Sancho" src="../people/sancho-soraya/avatar.png" class="thumbnail-image card-img listing-box-image" style="height" 150px;"="">
+          </p>
+
+          <div class="card-body post-contents">
+
+            <div class="listing-box-title">
+              Soraya de Oliveira Sancho<br>
+            </div>
+
+            <div class="listing-box-subtitle">
+              Pós-doutora em Biotecnologia | Universidade Federal do Ceará<br>
+            </div>
+
+              <div class="listing-box-education">
+
+                
+                  Graduação | Engenharia de Alimentos, Universidade Federal do Ceará (UFC) <br> Especialização | Vigilância Sanitária de Alimentos, Universidade Estadual do Ceará (UECE) <br> Mestrado | Tecnologia de Alimentos, Universidade Federal do Ceará (UFC) <br> Doutorado | Biotecnologia, Rede Nordeste de Biotecnologia (Renorbio) - UFC <br> Pós-doutorado | Biotecnologia, Universidade Federal do Ceará (UFC) <br> Pós-doutorado | Tecnologia de Alimentos, Universidade Federal do Ceará (UFC) <br> Pós-doutorado | Ciência e Tecnologia de Alimentos, Universidade Federal do Ceará (UFC)<br>
+                  
+
+              </div>
+
+          </div>
+        </div>
+      </a>
+
+    </div>
+
+    
+
+    <div class="g-col-1 listing-box">
+
+      <a href="../people/sharma-abhinav/index.html" role="button" class="quarto-grid-link">
+        <div class="quarto-grid-item card h-100 card-left">
+
+          <p class="card-img-top">
+            <img alt="Abhinav Sharma" src="../people/sharma-abhinav/avatar.jpg" class="thumbnail-image card-img listing-box-image" style="height" 150px;"="">
+          </p>
+
+          <div class="card-body post-contents">
+
+            <div class="listing-box-title">
+              Abhinav Sharma<br>
+            </div>
+
+            <div class="listing-box-subtitle">
+              Capacitador em WGS (Bioinformática) e Análise de Dados<br>
+            </div>
+
+              <div class="listing-box-education">
+
+                
+                  PhD Candidate | Bioinformática, Stellenbosch University<br>
+                  
+
+              </div>
+
+          </div>
+        </div>
+      </a>
+
+    </div>
+
+    
+
+    <div class="g-col-1 listing-box">
+
+      <a href="../people/guimaraes-ricardo/index.html" role="button" class="quarto-grid-link">
+        <div class="quarto-grid-item card h-100 card-left">
+
+          <p class="card-img-top">
+            <img alt="Ricardo José de Paula Souza e Guimarães" src="../people/guimaraes-ricardo/avatar.jpg" class="thumbnail-image card-img listing-box-image" style="height" 150px;"="">
+          </p>
+
+          <div class="card-body post-contents">
+
+            <div class="listing-box-title">
+              Ricardo José de Paula Souza e Guimarães<br>
+            </div>
+
+            <div class="listing-box-subtitle">
+              Tecnologista em Geoprocessamento no projeto REVIGET<br>
+            </div>
+
+              <div class="listing-box-education">
+
+                
+                  Ciências Biológicas (Universidade de Taubaté) <br> Especialização em Informática na Saúde (UFRN) <br> Mestrado em Sensoriamento Remoto (INPE) <br> Doutorado em Biomedicina (Instituto de Ensino e Pesquisa da Santa Casa de Belo Horizonte) <br> Pós-doutorado em Ciências da Saúde (Instituto René Rachou/Fiocruz-MG)<br>
+                  
+
+              </div>
+
+          </div>
+        </div>
+      </a>
+
+    </div>
+
+    
+
 </div>
 </div>
 
 <div class="listing-no-matching d-none">Nenhum item correspondente</div>
-</div></main> <!-- /main -->
+</div>
+</div>
+</div>
+</div>
+
+
+
+</section>
+
+</main> <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">
   window.document.addEventListener("DOMContentLoaded", function (event) {
     const icon = "";
