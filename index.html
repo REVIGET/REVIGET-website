@@ -215,6 +215,80 @@ ul.task-list li input[type="checkbox"] {
 
 
 </main> <!-- /main -->
+<!--
+  Botão de idioma (PT ⇄ EN-GB)
+  Mostra a bandeira do Reino Unido no menu. Ao clicar, a página atual abre
+  traduzida pelo Google Tradutor. Na versão traduzida, aparece a bandeira do
+  Brasil para voltar ao original. Não é preciso editar nada nas páginas.
+-->
+<style>
+  .revigen-lang { display: inline-flex; align-items: center; margin: 0 .35rem; }
+  .revigen-lang a { display: inline-flex; align-items: center; gap: .35rem;
+    padding: .2rem .45rem; border-radius: 6px; text-decoration: none;
+    font-size: .8rem; font-weight: 700; color: #005F57; }
+  .revigen-lang a:hover { background: rgba(0,95,87,.08); }
+  .revigen-lang svg { width: 26px; height: 17px; border-radius: 2px;
+    box-shadow: 0 0 0 1px rgba(0,0,0,.15); flex: none; }
+  @media (max-width: 991.98px) { .revigen-lang { margin: .5rem 0; } }
+</style>
+<script>
+(function () {
+  var SITE = "reviget.org";                   // domínio oficial do site
+  var PROXY = "reviget-org.translate.goog";   // domínio do Google Tradutor
+
+  var flagUK = '<svg viewBox="0 0 60 30" aria-hidden="true">' +
+    '<clipPath id="rvg-s"><path d="M0,0 v30 h60 v-30 z"/></clipPath>' +
+    '<clipPath id="rvg-t"><path d="M30,15 h30 v15 z v15 h-30 z h-30 v-15 z v-15 h30 z"/></clipPath>' +
+    '<g clip-path="url(#rvg-s)">' +
+    '<path d="M0,0 v30 h60 v-30 z" fill="#012169"/>' +
+    '<path d="M0,0 L60,30 M60,0 L0,30" stroke="#fff" stroke-width="6"/>' +
+    '<path d="M0,0 L60,30 M60,0 L0,30" clip-path="url(#rvg-t)" stroke="#C8102E" stroke-width="4"/>' +
+    '<path d="M30,0 v30 M0,15 h60" stroke="#fff" stroke-width="10"/>' +
+    '<path d="M30,0 v30 M0,15 h60" stroke="#C8102E" stroke-width="6"/>' +
+    '</g></svg>';
+
+  var flagBR = '<svg viewBox="0 0 60 42" aria-hidden="true">' +
+    '<rect width="60" height="42" fill="#009C3B"/>' +
+    '<path d="M30 4 L56 21 L30 38 L4 21 Z" fill="#FFDF00"/>' +
+    '<circle cx="30" cy="21" r="9.5" fill="#002776"/>' +
+    '<path d="M20.8 19.2 Q30 16.5 39.2 22.6" stroke="#fff" stroke-width="1.6" fill="none"/>' +
+    '</svg>';
+
+  var host = window.location.hostname;
+  var onProxy = host.indexOf("translate.goog") !== -1;
+  var path = window.location.pathname;
+  var href, html, label;
+
+  if (onProxy) {
+    href = "https://" + SITE + path;
+    html = flagBR + "<span>PT</span>";
+    label = "Ver em português (página original)";
+  } else {
+    href = "https://" + PROXY + path +
+      "?_x_tr_sl=pt&_x_tr_tl=en&_x_tr_hl=en-GB&_x_tr_pto=wapp";
+    html = flagUK + "<span>EN</span>";
+    label = "Read this page in English (automatic translation)";
+  }
+
+  function add() {
+    if (document.querySelector(".revigen-lang")) return;
+    var box = document.createElement("div");
+    box.className = "revigen-lang";
+    box.innerHTML = '<a href="' + href + '" title="' + label + '" aria-label="' +
+      label + '" translate="no" class="notranslate">' + html + "</a>";
+    var tools = document.querySelector(".quarto-navbar-tools");
+    if (tools) {
+      tools.appendChild(box);
+    } else {
+      var nav = document.getElementById("navbarCollapse");
+      if (nav) nav.appendChild(box);
+    }
+  }
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", add);
+  } else { add(); }
+})();
+</script>
 <script id="quarto-html-after-body" type="application/javascript">
   window.document.addEventListener("DOMContentLoaded", function (event) {
     const icon = "";
