@@ -12,6 +12,27 @@ lightbox: true
 
 <div style="text-align: justify">
 
+### 🔬 Artigo 4  
+**Vigilância epidemiogenômica da tuberculose drogarresistente na Amazônia brasileira**
+
+Ribeiro LR, Marcon DJ, Corrêa dos Santos DK, Souza AB, Furlaneto IP, Sharma A, Gouveia MIM, Castro AFB, Guimarães RJPS, Amador EO, Alberio CAA, Andrade VGD, Monteiro LHMT, Bessa TCB, Frota CC, de Oliveira T, Warren RM, Sagica FES, Suffys PN, Lima KVB, Conceição EC.
+*Epidemiogenomic surveillance reveals ongoing transmission and resistance-associated variants to newer drugs in drug-resistant Mycobacterium tuberculosis in the Brazilian Amazon*. *BMC Microbiology*. 2026. doi: [10.1186/s12866-026-05879-8](https://doi.org/10.1186/s12866-026-05879-8)
+
+O estudo analisou 158 genomas de *Mycobacterium tuberculosis* drogarresistente do Pará, coletados entre 2021 e 2024 pela rede REVIGET. Quase metade dos isolados era multirresistente (MDR-TB), e 41% formavam clusters genômicos, sobretudo na Região Metropolitana de Belém, o que sugere transmissão contínua. O trabalho também identificou variantes associadas à resistência à bedaquilina e à linezolida, medicamentos centrais nos esquemas atuais de tratamento.
+
+🔗 [Acesse o artigo](https://link.springer.com/article/10.1186/s12866-026-05879-8)
+
+![Figura 3 — Distribuição espacial dos isolados de *M. tuberculosis* drogarresistentes e dos clusters genômicos de transmissão no Pará. Fonte: Ribeiro et al., BMC Microbiol 2026 ([CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/)).](figs/2026_BMCMicrobiol_Fig3.jpg){.pub-figure fig-alt="Figura 3 — Mapa do Pará com a distribuição dos isolados de tuberculose drogarresistente e os clusters genômicos de transmissão."}
+
+</div>
+
+---
+
+<hr>
+
+
+<div style="text-align: justify">
+
 ### 📘 Artigo 3  
 **Dez regras simples para construir capacidade em genômica na rotina laboratorial do Sul Global**
 

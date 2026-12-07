@@ -202,7 +202,7 @@ Original em alta resolução: Drive `REVIGEN 46-2024 / 10_modelos_templates_marc
 
 ## Publicações
 
-- Os artigos são numerados em ordem cronológica: o mais novo recebe o maior número e fica no topo. O próximo será o Artigo 4.
+- Os artigos são numerados em ordem cronológica: o mais novo recebe o maior número e fica no topo. O próximo será o Artigo 5.
 
 ## Botão de inglês (🇬🇧 EN)
 

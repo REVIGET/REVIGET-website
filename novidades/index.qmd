@@ -19,6 +19,19 @@ Aqui valorizamos quem faz ciência, saúde pública e vigilância genômica acon
 
 ## 2026
 
+## NOVO ARTIGO NA BMC MICROBIOLOGY 📄
+::: {.card}
+**Data: 30-11-2026**
+
+Saiu na *BMC Microbiology* o artigo da rede sobre a vigilância epidemiogenômica da tuberculose drogarresistente no Pará, liderado por Layana Rufino Ribeiro.
+
+Com 158 genomas sequenciados entre 2021 e 2024, o estudo mostra sinais de transmissão contínua de cepas resistentes, sobretudo na Região Metropolitana de Belém, e identifica variantes associadas à resistência à bedaquilina e à linezolida.
+
+🔗 [Leia o artigo](https://doi.org/10.1186/s12866-026-05879-8) · [Veja todas as publicações](../publications/index.qmd)
+:::
+
+---
+
 ## THE UNION 2026 – RIO DE JANEIRO 🫁
 ::: {.card}
 **Data: 17-11-2026**
