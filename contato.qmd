@@ -22,9 +22,9 @@ title: "Fale conosco e nos siga :)"
 
 #### {{< fa brands twitter >}} &nbsp; [@reviget](https://x.com/reviget)
 
-#### {{< fa brands linkedin >}} &nbsp; [linkedin.com/company/reviget](https://www.linkedin.com/company/reviget)
+#### {{< fa brands linkedin >}} &nbsp; [REVIGEN Brasil](https://www.linkedin.com/company/104752971/)
 
-#### {{< fa brands instagram >}} &nbsp; [@revigetbrasil](https://www.instagram.com/revigetbrasil/)
+#### {{< fa brands instagram >}} &nbsp; [@revigenbrasil](https://www.instagram.com/revigenbrasil/)
 
 </div>
 
