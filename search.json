@@ -686,32 +686,32 @@
     "text": "Bem-vindo ao site da Rede REVIGEN!\n\nA REVIGEN integra genômica, dados clínicos e epidemiológicos para apoiar a medicina de precisão e a vigilância em saúde no SUS.\n\n\n\n Sequenciamento multipatógeno\nSequenciamento de nova geração (NGS) de bactérias, vírus, fungos e parasitas de alta prevalência nas regiões Norte e Nordeste.\n\n\n Bioinformática e dados integrados\nPipelines padronizados e uma plataforma digital que integra dados genômicos, clínicos e epidemiológicos à RNDS.\n\n\n Formação e engajamento\nCapacitação de profissionais do SUS, turma especial de pós-graduação e participação da sociedade civil.\n\n\n\nInstituto Nacional de Ciência e Tecnologia (INCT) apoiado pela Chamada MCTI/CNPq/MS/CAPES/FAPs nº 46/2024. Consórcio: Instituto Evandro Chagas (IEC/SVSA/MS), Universidade do Estado do Pará (UEPA), Stellenbosch University (África do Sul) e London School of Hygiene & Tropical Medicine (Reino Unido).\nA REVIGEN amplia a experiência da Rede REVIGET, dedicada à vigilância genômica da tuberculose."
   },
   {
-    "objectID": "dmref/publications/index.html",
-    "href": "dmref/publications/index.html",
-    "title": "\nNSF DMREF Publications\n",
+    "objectID": "contato.html",
+    "href": "contato.html",
+    "title": "Fale conosco e nos siga :)",
     "section": "",
-    "text": "NSF DMREF Publications\n\n\n\n\n\n\n\n    \n      \n      \n    \n\n\n    \n    \n\nNenhum item correspondente"
+    "text": "Para falar com a Rede REVIGEN, envie um e-mail ou contate a coordenadora geral - Dra. Karla Lima:\n\n   revigenbrasil@gmail.com\n\n\n   +55 91 3214-2116\n\n\n   Instituto Evandro Chagas - Seção de Bacteriologia e Micologia, Rodovia BR-316 km 7 s/n - Levilândia, Ananindeua, PA, 67030-000, Brasil.\n\n\n   gov.br/iec\n\nSiga a rede nas redes sociais e acompanhe nossas atividades:\n\n\n   @reviget\n\n\n   REVIGEN Brasil\n\n\n   @revigenbrasil"
   },
   {
-    "objectID": "dmref/index.html",
-    "href": "dmref/index.html",
-    "title": "\nNSF DMREF\n",
-    "section": "",
-    "text": "NSF DMREF\n\n\nA National Science Foundation-funded collaboration between\n\n\n\n\n\n\nWelcome\n\nThermal energy, or heat, flows naturally from hot to cold, making it difficult to create localized thermal “hot spots” even when heat is applied to a single spot. Touching a hot pan’s lid provides a simple and all too familiar example of such thermal conduction. As a material’s size is reduced to 10-100s of nanometers, or about 1,000 times smaller than a human hair, depositing and maintaining thermal energy within a small region of space becomes even more challenging. Yet the ability to control heat flow and thus temperature at nanoscopic dimensions has important implications for applications ranging from data storage and local chemical reaction control to photothermal therapies for disease treatment and pain management through ion channel stimulation.\nWith support from the National Science Foundation Designing Materials to Revolutionize and Engineer our Future (DMREF) Program, Professor David J. Masiello from the University of Washington, Professor Katherine A. Willets from Temple University, and Professor Stephan Link from Rice University are developing methods to theoretically design and experimentally realize a new class of materials capable of controllably directing temperature increases to nanoscale regions of space using light. Beyond impacting a wide variety of applications, the project is also facilitating the interdisciplinary training of students and postdoctoral researchers through student exchange between the three research groups."
+    "objectID": "capacitacao/index.html#capacitações-da-revigen-em-2026",
+    "href": "capacitacao/index.html#capacitações-da-revigen-em-2026",
+    "title": "Capacitação",
+    "section": "Capacitações da REVIGEN em 2026",
+    "text": "Capacitações da REVIGEN em 2026\n\n\n\n\n\n\n\n\n\n\nData\nCapacitação\nFormato\nMinistrantes\nPúblico\n\n\n\n\n21, 22, 28 e 29 de maio\nSistema REDCap – Introdução e Conceitos para Gestores (com o Setor de Tecnologia, Inovação e Comunicação do IEC)\nPresencial e EAD\nMSc. Davi Marcon\nSubcoordenações do projeto\n\n\n1 a 12 de junho\n1ª Capacitação em Sequenciamento de Genoma Completo (WGS): teoria, prática de laboratório e bioinformática\nPresencial, IEC\nMSc. Danna Santos, MSc. Layana Rufino, MSc. Alex Brito e MSc. Davi Marcon\nLACEN-AP e Universidade Federal do Ceará\n\n\n13 e 14 de agosto\nWorkshop REDCap – 2ª edição\nOn-line\nMSc. Davi Marcon\nMembros da rede\n\n\n3 e 4 de novembro\nRevisão Sistemática da Literatura: da pergunta ao PRISMA (com o PPGBPA/UEPA)\nPresencial (CCBS/UEPA) e on-line\nDra. Emilyn Costa Conceição\nPós-graduandos e pesquisadores\n\n\n9 e 10 de novembro\nNTM Genomics and NTM-Profiler: From Sequencing Data to Genomic Interpretation (com o CESUPA)\nPresencial (CESUPA)\nDra. Emilyn Costa Conceição e Dr. Jody Phelan, com apoio da Dra. Ismari Perini\nProfissionais e pesquisadores em genômica de micobactérias\n\n\n\nVeja fotos e mais detalhes de cada atividade em Novidades."
   },
   {
-    "objectID": "dmref/codes/index.html",
-    "href": "dmref/codes/index.html",
-    "title": "\nComputer Codes\n",
-    "section": "",
-    "text": "Computer Codes\n\n\nRelevant GitHub repositories:\n\n\nT-DDA: Thermal Discrete Dipole Approximation\nThis code calculates the steady-state temperature distribution of nanoparticles on a semi-infinite substrate, embedded in a semi-infinite background medium by solving the discretized steady-state heat diffusion equation.\nConfocal Photothermal Image Pipeline\nThis set of files creates confocal photothermal images by calculating the light scattered by metallic nanoparticle assemblies."
+    "objectID": "capacitacao/index.html#em-planejamento-turma-especial-de-pós-graduação",
+    "href": "capacitacao/index.html#em-planejamento-turma-especial-de-pós-graduação",
+    "title": "Capacitação",
+    "section": "Em planejamento: Turma Especial de Pós-Graduação",
+    "text": "Em planejamento: Turma Especial de Pós-Graduação\n\nA REVIGEN está estruturando uma Turma Especial de Mestrado e Doutorado no Programa de Pós-Graduação em Biologia Parasitária na Amazônia (PPGBPA – UEPA/IEC). A turma é voltada a profissionais de instituições de saúde, principalmente das regiões Norte e Nordeste. Acompanhe em Participe."
   },
   {
-    "objectID": "codes/index.html",
-    "href": "codes/index.html",
-    "title": "Masiello Group Codes",
-    "section": "",
-    "text": "See our Github site for relevant group codes:\n\nT-DDA: Thermal Discrete Dipole Approximation\nThis code calculates the steady-state temperature distribution of nanoparticles on a semi-infinite substrate, embedded in a semi-infinite background medium by solving the discretized steady-state heat diffusion equation.\ne-DDA: Electron Beam Driven Discrete Dipole Approximation\nThis code is a modified version of Draine’s Discrete Dipole Approximation (DDA) code version 7.1. We have modified the code to to allow for an electron beam excitation source. The code computes the electron energy loss spectroscopy (EELS) and angle-resolved cathodoluminescence (CL) for both aloof and internal geometries.\nConfocal Photothermal Image Pipeline\nThis set of files creates confocal photothermal images by calculating the light scattered by metallic nanoparticle assemblies."
+    "objectID": "capacitacao/index.html#programa-de-bioinformática-da-reviget-20242025",
+    "href": "capacitacao/index.html#programa-de-bioinformática-da-reviget-20242025",
+    "title": "Capacitação",
+    "section": "Programa de Bioinformática da REVIGET (2024–2025)",
+    "text": "Programa de Bioinformática da REVIGET (2024–2025)\nCapacitando talentos em bioinformática para a vigilância genômica da tuberculose.\nO programa de capacitação do REVIGET N/NE em Bioinformática é uma jornada de formação de longo prazo, pensada para fortalecer as competências técnicas e analíticas de profissionais que atuam na linha de frente da vigilância genômica da tuberculose no Brasil. O programa começou em 2024 com um encontro presencial e seguiu ao longo de 2025 com 24 encontros virtuais, promovendo o aprendizado contínuo e colaborativo. Essa experiência é a base das capacitações da REVIGEN.\nAo todo, 29 profissionais participaram dessa trajetória de formação, representando quatro estados estratégicos das regiões Norte e Nordeste: Amazonas (8), Pará (8), Ceará (7) e Bahia (6). Cada um traz sua experiência, saberes e perspectivas, contribuindo para a construção de uma rede regional sólida e comprometida com a inovação em saúde pública.\nConheça abaixo o perfil dos trainees — protagonistas dessa transformação!"
   },
   {
     "objectID": "about.html#por-que-a-revigen",
@@ -763,60 +763,11 @@
     "text": "Origem\nA REVIGEN nasceu da experiência da Rede de Vigilância Genômica da Tuberculose (REVIGET), que implantou o sequenciamento genômico de micobactérias em LACENs do Norte e Nordeste. A REVIGEN amplia esse modelo para outros patógenos de relevância em saúde pública."
   },
   {
-    "objectID": "capacitacao/index.html#capacitações-da-revigen-em-2026",
-    "href": "capacitacao/index.html#capacitações-da-revigen-em-2026",
-    "title": "Capacitação",
-    "section": "Capacitações da REVIGEN em 2026",
-    "text": "Capacitações da REVIGEN em 2026\n\n\n\n\n\n\n\n\n\n\nData\nCapacitação\nFormato\nMinistrantes\nPúblico\n\n\n\n\n21, 22, 28 e 29 de maio\nSistema REDCap – Introdução e Conceitos para Gestores (com o Setor de Tecnologia, Inovação e Comunicação do IEC)\nPresencial e EAD\nMSc. Davi Marcon\nSubcoordenações do projeto\n\n\n1 a 12 de junho\n1ª Capacitação em Sequenciamento de Genoma Completo (WGS): teoria, prática de laboratório e bioinformática\nPresencial, IEC\nMSc. Danna Santos, MSc. Layana Rufino, MSc. Alex Brito e MSc. Davi Marcon\nLACEN-AP e Universidade Federal do Ceará\n\n\n13 e 14 de agosto\nWorkshop REDCap – 2ª edição\nOn-line\nMSc. Davi Marcon\nMembros da rede\n\n\n3 e 4 de novembro\nRevisão Sistemática da Literatura: da pergunta ao PRISMA (com o PPGBPA/UEPA)\nPresencial (CCBS/UEPA) e on-line\nDra. Emilyn Costa Conceição\nPós-graduandos e pesquisadores\n\n\n9 e 10 de novembro\nNTM Genomics and NTM-Profiler: From Sequencing Data to Genomic Interpretation (com o CESUPA)\nPresencial (CESUPA)\nDra. Emilyn Costa Conceição e Dr. Jody Phelan, com apoio da Dra. Ismari Perini\nProfissionais e pesquisadores em genômica de micobactérias\n\n\n\nVeja fotos e mais detalhes de cada atividade em Novidades."
-  },
-  {
-    "objectID": "capacitacao/index.html#em-planejamento-turma-especial-de-pós-graduação",
-    "href": "capacitacao/index.html#em-planejamento-turma-especial-de-pós-graduação",
-    "title": "Capacitação",
-    "section": "Em planejamento: Turma Especial de Pós-Graduação",
-    "text": "Em planejamento: Turma Especial de Pós-Graduação\n\nA REVIGEN está estruturando uma Turma Especial de Mestrado e Doutorado no Programa de Pós-Graduação em Biologia Parasitária na Amazônia (PPGBPA – UEPA/IEC). A turma é voltada a profissionais de instituições de saúde, principalmente das regiões Norte e Nordeste. Acompanhe em Participe."
-  },
-  {
-    "objectID": "capacitacao/index.html#programa-de-bioinformática-da-reviget-20242025",
-    "href": "capacitacao/index.html#programa-de-bioinformática-da-reviget-20242025",
-    "title": "Capacitação",
-    "section": "Programa de Bioinformática da REVIGET (2024–2025)",
-    "text": "Programa de Bioinformática da REVIGET (2024–2025)\nCapacitando talentos em bioinformática para a vigilância genômica da tuberculose.\nO programa de capacitação do REVIGET N/NE em Bioinformática é uma jornada de formação de longo prazo, pensada para fortalecer as competências técnicas e analíticas de profissionais que atuam na linha de frente da vigilância genômica da tuberculose no Brasil. O programa começou em 2024 com um encontro presencial e seguiu ao longo de 2025 com 24 encontros virtuais, promovendo o aprendizado contínuo e colaborativo. Essa experiência é a base das capacitações da REVIGEN.\nAo todo, 29 profissionais participaram dessa trajetória de formação, representando quatro estados estratégicos das regiões Norte e Nordeste: Amazonas (8), Pará (8), Ceará (7) e Bahia (6). Cada um traz sua experiência, saberes e perspectivas, contribuindo para a construção de uma rede regional sólida e comprometida com a inovação em saúde pública.\nConheça abaixo o perfil dos trainees — protagonistas dessa transformação!"
-  },
-  {
-    "objectID": "contato.html",
-    "href": "contato.html",
-    "title": "Fale conosco e nos siga :)",
+    "objectID": "codes/index.html",
+    "href": "codes/index.html",
+    "title": "Masiello Group Codes",
     "section": "",
-    "text": "Para falar com a Rede REVIGEN, envie um e-mail ou contate a coordenadora geral - Dra. Karla Lima:\n\n   revigenbrasil@gmail.com\n\n\n   +55 91 3214-2116\n\n\n   Instituto Evandro Chagas - Seção de Bacteriologia e Micologia, Rodovia BR-316 km 7 s/n - Levilândia, Ananindeua, PA, 67030-000, Brasil.\n\n\n   gov.br/iec\n\nSiga a rede nas redes sociais e acompanhe nossas atividades:\n\n\n   @reviget\n\n\n   REVIGEN Brasil\n\n\n   @revigenbrasil"
-  },
-  {
-    "objectID": "dmref/data/index.html",
-    "href": "dmref/data/index.html",
-    "title": "\nDMREF Team Data\n",
-    "section": "",
-    "text": "DMREF Team Data\n\n\n\n\n\n\nTemperature dependent refractive index data for gold"
-  },
-  {
-    "objectID": "dmref/people/index.html#principal-investigators",
-    "href": "dmref/people/index.html#principal-investigators",
-    "title": "\nThe NSF DMREF Team\n",
-    "section": "Principal Investigators",
-    "text": "Principal Investigators\n\n\n\n\n  \n\n    \n\n\n\n\nNenhum item correspondente"
-  },
-  {
-    "objectID": "dmref/people/index.html#postdoctoral-fellows",
-    "href": "dmref/people/index.html#postdoctoral-fellows",
-    "title": "\nThe NSF DMREF Team\n",
-    "section": "Postdoctoral Fellows",
-    "text": "Postdoctoral Fellows\n\n\n\n\n  \n\n    \n\n\n\n\nNenhum item correspondente"
-  },
-  {
-    "objectID": "dmref/people/index.html#graduate-students",
-    "href": "dmref/people/index.html#graduate-students",
-    "title": "\nThe NSF DMREF Team\n",
-    "section": "Graduate Students",
-    "text": "Graduate Students\n\n\n\n\n  \n\n    \n\n\n\n\nNenhum item correspondente"
+    "text": "See our Github site for relevant group codes:\n\nT-DDA: Thermal Discrete Dipole Approximation\nThis code calculates the steady-state temperature distribution of nanoparticles on a semi-infinite substrate, embedded in a semi-infinite background medium by solving the discretized steady-state heat diffusion equation.\ne-DDA: Electron Beam Driven Discrete Dipole Approximation\nThis code is a modified version of Draine’s Discrete Dipole Approximation (DDA) code version 7.1. We have modified the code to to allow for an electron beam excitation source. The code computes the electron energy loss spectroscopy (EELS) and angle-resolved cathodoluminescence (CL) for both aloof and internal geometries.\nConfocal Photothermal Image Pipeline\nThis set of files creates confocal photothermal images by calculating the light scattered by metallic nanoparticle assemblies."
   },
   {
     "objectID": "eventos/index.html#section",
@@ -1194,7 +1145,14 @@
     "href": "publications/index.html",
     "title": "Publicações",
     "section": "",
-    "text": "Vigilância epidemiogenômica da tuberculose drogarresistente na Amazônia brasileira\nRibeiro LR, Marcon DJ, Corrêa dos Santos DK, Souza AB, Furlaneto IP, Sharma A, Gouveia MIM, Castro AFB, Guimarães RJPS, Amador EO, Alberio CAA, Andrade VGD, Monteiro LHMT, Bessa TCB, Frota CC, de Oliveira T, Warren RM, Sagica FES, Suffys PN, Lima KVB, Conceição EC. Epidemiogenomic surveillance reveals ongoing transmission and resistance-associated variants to newer drugs in drug-resistant Mycobacterium tuberculosis in the Brazilian Amazon. BMC Microbiology. 2026. doi: 10.1186/s12866-026-05879-8\nO estudo analisou 158 genomas de Mycobacterium tuberculosis drogarresistente do Pará, coletados entre 2021 e 2024 pela rede REVIGET. Quase metade dos isolados era multirresistente (MDR-TB), e 41% formavam clusters genômicos, sobretudo na Região Metropolitana de Belém, o que sugere transmissão contínua. O trabalho também identificou variantes associadas à resistência à bedaquilina e à linezolida, medicamentos centrais nos esquemas atuais de tratamento.\n🔗 Acesse o artigo\n\n\n\nFigura 3 — Distribuição espacial dos isolados de M. tuberculosis drogarresistentes e dos clusters genômicos de transmissão no Pará. Fonte: Ribeiro et al., BMC Microbiol 2026 (CC BY-NC-ND 4.0).\n\n\n\n\n\n\n\nDez regras simples para construir capacidade em genômica na rotina laboratorial do Sul Global\nConceição EC, Sharma A, Marcon DJ, Ribeiro LR, dos Santos DKC, Freitas LEdO, Souza AB, de Jesus HNR, Lourenço MCS, Andrade VGD, de Oliveira MAA, Ramos TCA, Cavalcante IJM, et al.; REVIGET Consortium. Ten simple rules to build genomics capacity for routine laboratory practice in the Global South. PLOS Computational Biology. 2026;22(10):e1014863. doi: 10.1371/journal.pcbi.1014863\nA partir das experiências da REVIGET, da REVIGEN e da GenPath Africa, o artigo propõe dez regras práticas para implantar e manter a genômica na rotina de laboratórios de saúde pública e clínicos de países de baixa e média renda. As regras destacam o contexto local, o planejamento, a formação contínua e a colaboração equitativa.\n🔗 Acesse o artigo\n\n\n\nFig. 1 — As dez regras e exemplos práticos das redes REVIGET, REVIGEN e GenPath Africa. Fonte: Conceição et al., PLOS Comput Biol 2026 (CC BY 4.0).\n\n\n\n\n\n\n\nProtocolo da rede REVIGET para vigilância epidemiológico-genômica da tuberculose\nConceição EC, Lima KVB, Frota CC, Bessa TCB, Ferreira AA, Sharma A, Marcon DJ, Ribeiro LR, Souza AB, Santos DKC, Alberio CAA, Guimarães RJPS, Furlaneto IP, Freitas LEO, Amador EO, Jesus HNR, Barreto LBPF, Lourenço MCS, de Oliveira T, Warren RM, e consórcio REVIGET. Consolidation of a genomic epidemiological surveillance network for tuberculosis (REVIGET) in northern and northeastern Brazil: a study protocol. Frontiers in Public Health. 2025;13:1668926. doi: 10.3389/fpubh.2025.1668926\nEste protocolo apresenta a consolidação da rede REVIGET no Norte e Nordeste do Brasil, integrando vigilância genômica, dados epidemiológicos e fortalecimento institucional para apoiar o controle da tuberculose e a tomada de decisão em saúde pública.\n🔗 Acesse o artigo\n\n\n\nFigura 2 — Fluxo do protocolo da rede REVIGET, da coleta da amostra à análise dos dados. Fonte: Conceição et al., Front Public Health 2025 (CC BY 4.0).\n\n\n\n\n\n\n\nVigilância genômica de tuberculose extensivamente resistente no Pará\nMarcon DJ, Sharma A, Souza AB, Barros RB, Andrade VDGD, Guimarães RJPS, Lima LNG, Monteiro LHMT, Quaresma AJPG, Ribeiro LR, Suffys PN, Warren RM, Alberio CAA, Lima KVB, Conceição EC. Comprehensive genomic surveillance reveals transmission profiles of extensively drug-resistant tuberculosis cases in Pará, Brazil. Frontiers in Microbiology. 2025;15:1514862. doi: 10.3389/fmicb.2024.1514862\nEste estudo descreve perfis de transmissão de casos de tuberculose extensivamente resistente no Pará, destacando o papel da vigilância genômica na compreensão da disseminação de cepas de alto impacto em saúde pública.\n🔗 Acesse o artigo\n\n\n\nFigura 4 — Rede de transmissão (A) e distribuição geográfica dos casos por cluster genômico (B) e perfil de resistência (C) no Pará. Fonte: Marcon et al., Front Microbiol 2025 (CC BY 4.0)."
+    "text": "A REVIGEN compartilha seus dados, materiais e códigos em repositórios públicos, para que outras equipes possam reutilizá-los e reproduzir as análises.\n\n GitHub — código-fonte deste site: github.com/REVIGET/REVIGET-website\n Zenodo — comunidade REVIGET, com os registros da rede e seus DOIs: zenodo.org/communities/reviget\n NCBI BioProject PRJNA1568081 — projeto guarda-chuva da REVIGEN, com os dados brutos de sequenciamento genômico (SRA): ncbi.nlm.nih.gov/bioproject/1568081\n\n\n\n\n\n\n\n\nVigilância epidemiogenômica da tuberculose drogarresistente na Amazônia brasileira\nRibeiro LR, Marcon DJ, Corrêa dos Santos DK, Souza AB, Furlaneto IP, Sharma A, Gouveia MIM, Castro AFB, Guimarães RJPS, Amador EO, Alberio CAA, Andrade VGD, Monteiro LHMT, Bessa TCB, Frota CC, de Oliveira T, Warren RM, Sagica FES, Suffys PN, Lima KVB, Conceição EC. Epidemiogenomic surveillance reveals ongoing transmission and resistance-associated variants to newer drugs in drug-resistant Mycobacterium tuberculosis in the Brazilian Amazon. BMC Microbiology. 2026. doi: 10.1186/s12866-026-05879-8\nO estudo analisou 158 genomas de Mycobacterium tuberculosis drogarresistente do Pará, coletados entre 2021 e 2024 pela rede REVIGET. Quase metade dos isolados era multirresistente (MDR-TB), e 41% formavam clusters genômicos, sobretudo na Região Metropolitana de Belém, o que sugere transmissão contínua. O trabalho também identificou variantes associadas à resistência à bedaquilina e à linezolida, medicamentos centrais nos esquemas atuais de tratamento.\n🔗 Acesse o artigo\n\n\n\nFigura 3 — Distribuição espacial dos isolados de M. tuberculosis drogarresistentes e dos clusters genômicos de transmissão no Pará. Fonte: Ribeiro et al., BMC Microbiol 2026 (CC BY-NC-ND 4.0).\n\n\n\n\n\n\n\nDez regras simples para construir capacidade em genômica na rotina laboratorial do Sul Global\nConceição EC, Sharma A, Marcon DJ, Ribeiro LR, dos Santos DKC, Freitas LEdO, Souza AB, de Jesus HNR, Lourenço MCS, Andrade VGD, de Oliveira MAA, Ramos TCA, Cavalcante IJM, et al.; REVIGET Consortium. Ten simple rules to build genomics capacity for routine laboratory practice in the Global South. PLOS Computational Biology. 2026;22(10):e1014863. doi: 10.1371/journal.pcbi.1014863\nA partir das experiências da REVIGET, da REVIGEN e da GenPath Africa, o artigo propõe dez regras práticas para implantar e manter a genômica na rotina de laboratórios de saúde pública e clínicos de países de baixa e média renda. As regras destacam o contexto local, o planejamento, a formação contínua e a colaboração equitativa.\n🔗 Acesse o artigo\n\n\n\nFig. 1 — As dez regras e exemplos práticos das redes REVIGET, REVIGEN e GenPath Africa. Fonte: Conceição et al., PLOS Comput Biol 2026 (CC BY 4.0).\n\n\n\n\n\n\n\nProtocolo da rede REVIGET para vigilância epidemiológico-genômica da tuberculose\nConceição EC, Lima KVB, Frota CC, Bessa TCB, Ferreira AA, Sharma A, Marcon DJ, Ribeiro LR, Souza AB, Santos DKC, Alberio CAA, Guimarães RJPS, Furlaneto IP, Freitas LEO, Amador EO, Jesus HNR, Barreto LBPF, Lourenço MCS, de Oliveira T, Warren RM, e consórcio REVIGET. Consolidation of a genomic epidemiological surveillance network for tuberculosis (REVIGET) in northern and northeastern Brazil: a study protocol. Frontiers in Public Health. 2025;13:1668926. doi: 10.3389/fpubh.2025.1668926\nEste protocolo apresenta a consolidação da rede REVIGET no Norte e Nordeste do Brasil, integrando vigilância genômica, dados epidemiológicos e fortalecimento institucional para apoiar o controle da tuberculose e a tomada de decisão em saúde pública.\n🔗 Acesse o artigo\n\n\n\nFigura 2 — Fluxo do protocolo da rede REVIGET, da coleta da amostra à análise dos dados. Fonte: Conceição et al., Front Public Health 2025 (CC BY 4.0).\n\n\n\n\n\n\n\nVigilância genômica de tuberculose extensivamente resistente no Pará\nMarcon DJ, Sharma A, Souza AB, Barros RB, Andrade VDGD, Guimarães RJPS, Lima LNG, Monteiro LHMT, Quaresma AJPG, Ribeiro LR, Suffys PN, Warren RM, Alberio CAA, Lima KVB, Conceição EC. Comprehensive genomic surveillance reveals transmission profiles of extensively drug-resistant tuberculosis cases in Pará, Brazil. Frontiers in Microbiology. 2025;15:1514862. doi: 10.3389/fmicb.2024.1514862\nEste estudo descreve perfis de transmissão de casos de tuberculose extensivamente resistente no Pará, destacando o papel da vigilância genômica na compreensão da disseminação de cepas de alto impacto em saúde pública.\n🔗 Acesse o artigo\n\n\n\nFigura 4 — Rede de transmissão (A) e distribuição geográfica dos casos por cluster genômico (B) e perfil de resistência (C) no Pará. Fonte: Marcon et al., Front Microbiol 2025 (CC BY 4.0)."
+  },
+  {
+    "objectID": "publications/index.html#dados-e-códigos-abertos",
+    "href": "publications/index.html#dados-e-códigos-abertos",
+    "title": "Publicações",
+    "section": "",
+    "text": "A REVIGEN compartilha seus dados, materiais e códigos em repositórios públicos, para que outras equipes possam reutilizá-los e reproduzir as análises.\n\n GitHub — código-fonte deste site: github.com/REVIGET/REVIGET-website\n Zenodo — comunidade REVIGET, com os registros da rede e seus DOIs: zenodo.org/communities/reviget\n NCBI BioProject PRJNA1568081 — projeto guarda-chuva da REVIGEN, com os dados brutos de sequenciamento genômico (SRA): ncbi.nlm.nih.gov/bioproject/1568081"
   },
   {
     "objectID": "publications/index.html#produção-científica",
