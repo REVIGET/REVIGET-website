@@ -4,6 +4,7 @@ project:
     - "**/*.qmd"
     - "!publications/_template/"
     - "!people/_template/"
+    - "!dmref/"
 
 website:
   title: "REVIGEN"

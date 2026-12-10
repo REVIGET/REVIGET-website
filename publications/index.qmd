@@ -8,6 +8,20 @@ lightbox: true
 
 <div style="text-align: justify">
 
+## Dados e códigos abertos
+
+<div style="text-align: justify">
+
+A REVIGEN compartilha seus dados, materiais e códigos em repositórios públicos, para que outras equipes possam reutilizá-los e reproduzir as análises.
+
+- {{< fa brands github >}} **GitHub** — código-fonte deste site: [github.com/REVIGET/REVIGET-website](https://github.com/REVIGET/REVIGET-website)
+- {{< fa database >}} **Zenodo** — comunidade REVIGET, com os registros da rede e seus DOIs: [zenodo.org/communities/reviget](https://zenodo.org/communities/reviget/records?q=&l=list&p=1&s=10&sort=newest)
+- {{< fa dna >}} **NCBI BioProject PRJNA1568081** — projeto guarda-chuva da REVIGEN, com os dados brutos de sequenciamento genômico (SRA): [ncbi.nlm.nih.gov/bioproject/1568081](https://www.ncbi.nlm.nih.gov/bioproject/1568081)
+
+</div>
+
+---
+
 ## Produção Científica
 
 <div style="text-align: justify">
