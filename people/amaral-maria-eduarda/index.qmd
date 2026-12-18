@@ -4,7 +4,7 @@ last: Amaral
 first: Maria Eduarda
 people_group: "revigen"
 group: "equipe"
-subtitle: "Graduanda em Ciências Biológicas | Universidade do Estado do Pará"
+subtitle: "Graduanda em Ciências Biológicas (UEPA) | Bolsista PIBIC IEC/CNPq no Instituto Evandro Chagas"
 description: ""
 image: avatar.jpg
 listing:
@@ -24,6 +24,13 @@ about:
   template: trestles
   image-shape: round
   image: avatar.jpg
+  links:
+    - icon: mortarboard
+      text: Lattes
+      href: https://lattes.cnpq.br/8667023903719232
+    - icon: mortarboard
+      text: ORCID
+      href: https://orcid.org/0009-0006-3783-6719
 ---
 
 <hr>
@@ -32,7 +39,7 @@ about:
 
 <div style="text-align: justify">
 
-Maria Eduarda é graduanda em Ciências Biológicas na Universidade do Estado do Pará (UEPA), com experiência em divulgação científica, análises de bioinformática e técnicas de laboratório.
+Maria Eduarda é graduanda em Ciências Biológicas pela Universidade do Estado do Pará (UEPA) e bolsista de iniciação científica (PIBIC IEC/CNPq) na Seção de Bacteriologia do Instituto Evandro Chagas. Tem experiência em divulgação científica, análises de bioinformática e técnicas de laboratório. Na REVIGEN, cria recursos visuais e posts de divulgação científica.
 
 </div>
 

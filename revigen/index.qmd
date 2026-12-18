@@ -12,6 +12,43 @@ Quer acompanhar ou participar das atividades da Rede REVIGEN? Veja abaixo as for
 
 ---
 
+## Seleção aberta: Mestrado e Doutorado para o Consórcio REVIGEN
+<div style="text-align: justify">
+
+::: {.card}
+![](images/2026-12-14_EditalPosREVIGEN.jpg){fig-alt="Pós-graduação REVIGEN: Mestrado e Doutorado, PPGBPA, Edital 172/2026"}
+
+**🎓 Edital nº 172/2026 – UEPA**
+
+A Universidade do Estado do Pará abriu a seleção para o Mestrado e o Doutorado do Programa de Pós-Graduação em Biologia Parasitária na Amazônia (PPGBPA – UEPA/IEC), com vagas para profissionais das instituições públicas de saúde do Consórcio REVIGEN. O ingresso é no ano acadêmico de 2027.
+
+- **Vagas:** 8 para o Mestrado e 8 para o Doutorado, com 1 vaga reservada para pessoa com deficiência.
+- **Quem pode se inscrever:** servidores e profissionais de nível superior das instituições públicas de saúde do Consórcio REVIGEN que atuem no SUS no Norte ou no Nordeste. O Doutorado exige mestrado e pelo menos um artigo publicado ou aceito nos últimos 5 anos.
+- **Formato:** aulas on-line e dois encontros presenciais de 15 dias em Belém (UEPA ou IEC).
+- **Seleção:** entrevista remota com apresentação do projeto (peso 2) e análise do Currículo Lattes (peso 1).
+- **Taxa de inscrição:** R$ 150 (Mestrado) e R$ 200 (Doutorado), com isenção para pessoas com deficiência e inscritas no CadÚnico.
+- **Bolsas:** o edital não prevê bolsas de estudo.
+
+| Etapa | Data |
+|:--|:--|
+| Pedido de isenção da taxa | 18 a 23/12/2026 |
+| Inscrições e envio de documentos | 17/12/2026 a 15/01/2027 |
+| Pagamento da taxa | até 18/01/2027 |
+| Inscrições deferidas | 21/01/2027 |
+| Entrevistas com apresentação do projeto | 01 a 03/02/2027 |
+| Análise do Currículo Lattes | 17 a 26/02/2027 |
+| Resultado final | 09/03/2027 |
+| Matrícula | 15 a 19/03/2027 |
+
+📄 [Leia o edital completo (PDF)](edital1722026.pdf) · 📝 [Faça a inscrição no sistema da UEPA](http://sistemas.uepa.br/sgps/selecao/) · ✉️ Dúvidas: [ppgbpa@uepa.br](mailto:ppgbpa@uepa.br)
+
+Confira no edital a lista de orientadores, as linhas de pesquisa e todos os documentos exigidos. Em caso de diferença, vale o texto do edital publicado pela UEPA.
+:::
+
+</div>
+
+---
+
 ## Entre no nosso radar!
 <div style="text-align: justify">
 
@@ -29,25 +66,6 @@ Preencha o formulário para:
 - saber mais sobre a pós-graduação REVIGEN.
 
 📝 **Formulário 1: Frequência e Radar** | 🔗 [Acesse aqui](https://forms.gle/q2jm85YrsYsuAm3Z6)
-:::
-
-</div>
-
----
-
-## Turma Especial de Pós-Graduação (Mestrado/Doutorado)
-<div style="text-align: justify">
-
-::: {.card}
-<img src="images/consultaposgrad.jpeg" style="float: left; width: 50%; margin-right: 15px;" alt="Consulta pública de interesse - Turma Especial de Pós-Graduação" />
-
-**✅ Consulta pública de interesse encerrada**
-
-A Rede REVIGEN realizou uma consulta pública de interesse para mapear profissionais que desejam participar de uma Turma Especial de Pós-Graduação (Mestrado ou Doutorado). A turma será vinculada ao Programa de Pós-Graduação em Biologia Parasitária na Amazônia (PPGBPA - UEPA/IEC) e é voltada a profissionais de instituições de saúde, principalmente das regiões Norte e Nordeste do Brasil.
-
-O prazo para preenchimento encerrou em 06/05/2026. Obrigado a todos que responderam!
-
-📢 O edital do processo seletivo será divulgado em [Novidades](../novidades/index.qmd) e nas redes sociais da REVIGEN.
 :::
 
 </div>

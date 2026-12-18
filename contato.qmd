@@ -10,6 +10,8 @@ title: "Fale conosco e nos siga :)"
 
 #### {{< fa envelope >}} &nbsp; [revigenbrasil@gmail.com](mailto:revigenbrasil@gmail.com)
 
+#### {{< fa user >}} &nbsp; Coordenação: [karlalima@iec.gov.br](mailto:karlalima@iec.gov.br)
+
 #### {{< fa phone >}} &nbsp; [+55 91 3214-2116](tel:+559132142116)
 
 #### {{< fa map-location-dot >}} &nbsp; Instituto Evandro Chagas - Seção de Bacteriologia e Micologia, Rodovia BR-316 km 7 s/n - Levilândia, Ananindeua, PA, 67030-000, Brasil.

@@ -73,22 +73,34 @@ Parceiro em capacitação em bioinformática
 
 :::
 
-## Instituições brasileiras da rede (em consolidação)
+## Instituições brasileiras da rede
 
 <div style="text-align: justify">
 
-A REVIGEN parte das instituições que construíram a [Rede REVIGET](../reviget.qmd):
+Estas instituições assinaram a anuência institucional para participar da REVIGEN. Outras instituições do Norte e do Nordeste estão em articulação com a rede.
 
-- Laboratório Central do Amazonas.
-- Laboratório Central da Bahia.
-- Laboratório Central do Ceará.
-- Laboratório Central do Pará.
-- Fundação Oswaldo Cruz, Instituto Gonçalo Moniz, Salvador, Bahia, Brasil.
-- Fundação Oswaldo Cruz, Instituto Nacional de Infectologia, Rio de Janeiro, Rio de Janeiro, Brasil.
-- Fundação Oswaldo Cruz, Instituto Oswaldo Cruz, Rio de Janeiro, Rio de Janeiro, Brasil.
-- Universidade Federal do Ceará, Fortaleza, Ceará, Brasil.
-- Universidade Federal do Pará, Hospital Universitário João de Barros Barreto, Belém, Pará, Brasil.
-- Secretaria do Estado do Pará, Belém, Pará, Brasil.
+| Região | Instituição | Local |
+|:------|:------------------------|:----------|
+| Norte | Laboratório Central de Saúde Pública do Acre (LACEN-AC) | Rio Branco (AC) |
+| Norte | Laboratório Central de Saúde Pública do Amapá (LACEN-AP) | Macapá (AP) |
+| Norte | Laboratório Central de Saúde Pública do Amazonas (LACEN-AM) | Manaus (AM) |
+| Norte | Laboratório Central do Estado do Pará (LACEN-PA) | Belém (PA) |
+| Norte | Laboratório Central de Saúde Pública de Rondônia (LACEN-RO) | Porto Velho (RO) |
+| Norte | Centro Universitário do Estado do Pará (CESUPA) | Belém (PA) |
+| Norte | Hospital Universitário João de Barros Barreto (HUJBB/UFPA) | Belém (PA) |
+| Norte | Secretaria de Estado de Saúde Pública do Pará (SESPA) | Belém (PA) |
+| Nordeste | Laboratório Central de Saúde Pública de Alagoas (LACEN-AL) | Maceió (AL) |
+| Nordeste | Laboratório Central de Saúde Pública da Bahia (LACEN-BA) | Salvador (BA) |
+| Nordeste | Laboratório Central de Saúde Pública do Maranhão (LACEN-MA) | São Luís (MA) |
+| Nordeste | Laboratório Central de Saúde Pública do Piauí (LACEN-PI) | Teresina (PI) |
+| Nordeste | Laboratório Central de Saúde Pública de Sergipe (LACEN-SE) | Aracaju (SE) |
+| Nordeste | Universidade Federal do Ceará (UFC) | Fortaleza (CE) |
+| Sudeste | Instituto Nacional de Infectologia Evandro Chagas (INI/Fiocruz) | Rio de Janeiro (RJ) |
+| Sudeste | Instituto Oswaldo Cruz (IOC/Fiocruz) | Rio de Janeiro (RJ) |
+| Sudeste | Instituto Todos pela Saúde (ITpS) | São Paulo (SP) |
+| Centro-Oeste | Coordenação-Geral de Laboratórios de Saúde Pública (CGLAB/Ministério da Saúde) | Brasília (DF) |
+
+A REVIGEN amplia a experiência das instituições que construíram a [Rede REVIGET](../reviget.qmd).
 
 </div>
 

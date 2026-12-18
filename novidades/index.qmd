@@ -19,6 +19,21 @@ Aqui valorizamos quem faz ciência, saúde pública e vigilância genômica acon
 
 ## 2026
 
+## EDITAL DE MESTRADO E DOUTORADO PARA O CONSÓRCIO REVIGEN 🎓
+::: {.card}
+**Data: 14-12-2026**
+
+A UEPA publicou o Edital nº 172/2026, com 8 vagas de Mestrado e 8 de Doutorado no Programa de Pós-Graduação em Biologia Parasitária na Amazônia (PPGBPA – UEPA/IEC). As vagas são para profissionais das instituições públicas de saúde do Consórcio REVIGEN, com ingresso em 2027.
+
+As inscrições vão de 17 de dezembro de 2026 a 15 de janeiro de 2027, pelo sistema da UEPA. Veja as datas, os requisitos e o edital completo em [Participe](../revigen/index.qmd).
+
+::: {.news-gallery}
+![](2026-12-14_EditalPosREVIGEN.jpg){fig-alt="Pós-graduação REVIGEN: Mestrado e Doutorado, PPGBPA, Edital 172/2026"}
+:::
+:::
+
+---
+
 ## NOVO ARTIGO NA BMC MICROBIOLOGY 📄
 ::: {.card}
 **Data: 30-11-2026**
